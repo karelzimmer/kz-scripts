@@ -209,7 +209,8 @@ $(gettext 'directory does not exist')"
         * )
             text="$(eval_gettext "Unsupported filesystem '\$fstype' on \
 \$MEDIUM.")
-$(gettext "Supported filesystems include, for example, ext4, XFS, or Btrfs.")"
+$(gettext "Supported Linux filesystems include, for example, ext4, XFS, or \
+Btrfs.")"
             kz.errmsg "$text"
             exit 1
             ;;
