@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAME
-kz_common-pkexec - polkit wrapper script for kz_common
+kz_common-pkexec \- polkit wrapper script for kz_common
 
 .SH SYNOPSIS
 .nf
@@ -19,7 +19,18 @@ kz_common-pkexec - polkit wrapper script for kz_common
 .SH DESCRIPTION
 Execute the fuser command requiring root privileges.
 
+.SH EXIT STATUS
+Normally exit value 0 is returned; if an error occurs, the exit value is not
+equal to 0.
+
+.SH AUTHORS
+Written by Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENSE
+CC0 1.0 (Public domain).
+
 .SH SEE ALSO
+\fBfuser\fR(1),
 \fBkz_common.py\fR(1),
 \fBkz_common.sh\fR(1),
 \fBpkexec\fR(1),

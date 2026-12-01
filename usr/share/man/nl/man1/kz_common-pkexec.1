@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAAM
-kz_common-pkexec - polkit wrapper-script voor kz_common
+kz_common-pkexec \- polkit wrapper-script voor kz_common
 
 .SH SAMENVATTING
 .nf
@@ -19,7 +19,18 @@ kz_common-pkexec - polkit wrapper-script voor kz_common
 .SH BESCHRIJVING
 Voer de opdracht fuser uit waarvoor root-rechten nodig zijn.
 
+.SH STOPSTATUS
+Normaal wordt afsluitwaarde 0 teruggegeven; als er een fout optreedt, is de
+afsluitwaarde ongelijk 0.
+
+.SH AUTEURS
+Geschreven door Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENTIE
+CC0 1.0 (Publiek domein).
+
 .SH ZIE OOK
+\fBfuser\fR(1),
 \fBkz_common.py\fR(1),
 \fBkz_common.sh\fR(1),
 \fBpkexec\fR(1),

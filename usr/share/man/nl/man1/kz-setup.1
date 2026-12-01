@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAAM
-kz-setup - apps instellen
+kz-setup \- apps instellen
 
 .SH SAMENVATTING
 .SY kz\ setup
@@ -140,7 +140,7 @@ Toon de versie, de auteur en het auteursrecht.
 Normaal wordt afsluitwaarde 0 teruggegeven; als er een fout optreedt, is de
 afsluitwaarde ongelijk 0.
 
-.SH FILES
+.SH BESTANDEN
 /usr/bin/kz-setup.sh
 .RS
 Instellingenbestand.
@@ -171,7 +171,7 @@ Opdrachtbestand, bijvoorbeeld kz-setup-SYpGEKVWZI-commands.sh.
 .sp
 /tmp/kz-setup-XXXXXXXXXX-error.log
 .RS
-Foutlogbestand, e.g. kz-setup-agr1ZErXoI-error.log.
+Foutlogbestand, bijvoorbeeld kz-setup-agr1ZErXoI-error.log.
 .RE
 .sp
 /home/GEBRUIKERSNAAM/Settings/avatar.ico
@@ -182,6 +182,20 @@ Back-up van de avatar, indien beschikbaar.
 /home/GEBRUIKERSNAAM/Settings/avatar.txt
 .RS
 Instructies voor het herstellen van de avatar, indien beschikbaar.
+.RE
+
+.SH NOTITIES
+.IP " 1." 4
+Checklist installatie
+.RS 4
+.UR https://karelzimmer.nl/nl
+.UE
+.RE
+.IP " 2." 4
+IaC en Day 1 Operations
+.RS 4
+\fBkz install\fR wordt voornamelijk gebruikt voor \fBIaC\fR en
+\fBDay 1 Operations\fR. Zie \fBkz\fR(1) voor een uitleg.
 .RE
 
 .SH VOORBEELDEN
@@ -227,7 +241,14 @@ uitgevoerd op pc06).
 .RE
 .EE
 
+.SH AUTEURS
+Geschreven door Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENTIE
+CC0 1.0 (Publiek domein).
+
 .SH ZIE OOK
+\fBgpg\fR(1),
 \fBkz\fR(1),
 \fBkz_common.sh\fR(1),
 \fBkz-install\fR(1),
@@ -237,17 +258,3 @@ uitgevoerd op pc06).
 
 .SH KZ
 Onderdeel van het \fBkz\fR(1)-pakket.
-
-.SH NOTITIES
-.IP " 1." 4
-Checklist installatie
-.RS 4
-.UR https://karelzimmer.nl/nl
-.UE
-.RE
-.IP " 2." 4
-IaC en Day 1 Operations
-.RS 4
-\fBkz install\fR wordt voornamelijk gebruikt voor \fBIaC\fR en
-\fBDay 1 Operations\fR. Zie \fBkz\fR(1) voor een uitleg.
-.RE

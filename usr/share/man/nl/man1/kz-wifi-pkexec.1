@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAAM
-kz-wifi-pkexec - polkit wrapper-script voor kz-wifi
+kz-wifi-pkexec \- polkit wrapper-script voor kz-wifi
 
 .SH SAMENVATTING
 .nf
@@ -19,8 +19,19 @@ kz-wifi-pkexec - polkit wrapper-script voor kz-wifi
 .SH BESCHRIJVING
 Voer de opdracht nmcli uit waarvoor root-rechten nodig zijn.
 
+.SH STOPSTATUS
+Normaal wordt afsluitwaarde 0 teruggegeven; als er een fout optreedt, is de
+afsluitwaarde ongelijk 0.
+
+.SH AUTEURS
+Geschreven door Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENTIE
+CC0 1.0 (Publiek domein).
+
 .SH ZIE OOK
 \fBkz-wifi\fR(1),
+\fBnmcli\fR(1),
 \fBpkexec\fR(1),
 \fBpolkit\fR(8)
 

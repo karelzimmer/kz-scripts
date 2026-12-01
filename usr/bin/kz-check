@@ -276,6 +276,7 @@ check_scripts() {
                 check_trailing_spaces
                 ;;
             *.1 | *.5 )
+                check_man_page_correctness
                 check_trailing_spaces
                 check_record_length
                 ;;
@@ -289,7 +290,7 @@ check_scripts() {
                 check_tags
                 check_pycodestyle
                 check_mypy
-                check_man_page
+                check_man_page_exists
                 ;;
             kz_common.sh | *-migrate | *-pkexec )
                 # This includes migration and polkit Polkit wrapper scripts.
@@ -298,19 +299,19 @@ check_scripts() {
                 check_record_length
                 check_bashate
                 check_shellcheck
-                check_man_page
+                check_man_page_exists
                 ;;
             *.sh )
                 check_trailing_spaces
                 check_tags
                 check_shellcheck
-                check_man_page
+                check_man_page_exists
                 ;;
             * )
                 check_trailing_spaces
                 check_tags
                 check_record_length
-                check_man_page
+                check_man_page_exists
                 check_code
                 ;;
         esac
@@ -346,7 +347,7 @@ check_scripts() {
         check_trailing_spaces
         check_tags
         check_shellcheck
-        check_man_page
+        check_man_page_exists
     done
 
     cd "$GITROOT"
@@ -443,12 +444,12 @@ found.")
 
 
 # This function checks the existence of man pages.
-check_man_page() {
-    local dir=''
+check_man_page_exists() {
+    local dir1=''
+    local dir5=''
     local text=''
 
     # Manual page (EN + NL).
-    dir=$scripts_repo/usr/share/man/man
     dir1=$scripts_repo/usr/share/man/man1
     dir5=$scripts_repo/usr/share/man/man5
 
@@ -458,12 +459,26 @@ check_man_page() {
         ERR_FLAG=true
     fi
 
-    dir=$scripts_repo/usr/share/man/nl/man
     dir1=$scripts_repo/usr/share/man/nl/man1
     dir5=$scripts_repo/usr/share/man/nl/man5
 
     if [[ ! -f $dir1/$scriptname.1 && ! -f $dir5/$scriptname.5 ]]; then
         text=$(eval_gettext "Manual \$dir{1,5}/\$scriptname.{1,5} not found.")
+        kz.errmsg "$text"
+        ERR_FLAG=true
+    fi
+}
+
+
+# This function checks the correctness of man pages.
+check_man_page_correctness() {
+    # Manual page (EN + NL).
+    if ! lexgrog --man "$file" 1> /dev/null || ! mandb --test "$file"; then
+        text="
+${BLUE}In $scriptdir / $scriptname:${NORMAL}
+${RED}    $(eval_gettext "lexgrog/mandb: manual is incorrect")${NORMAL}"
+        lexgrog --man "$file"   || true
+        mandb --test "$file"    || true
         kz.errmsg "$text"
         ERR_FLAG=true
     fi
@@ -498,7 +513,7 @@ check_record_length() {
     if grep --quiet --regexp='.\{80\}' "$script"; then
         text="
 ${BLUE}In $scriptdir / $scriptname:${NORMAL}
-${RED}    $(eval_gettext "One or more lines are too long (>79):") ${NORMAL}"
+${RED}    $(eval_gettext "One or more lines are too long (>79):")${NORMAL}"
         kz.infomsg "$text"
         grep --regexp='.\{80\}' "$script" || true
         ERR_FLAG=true

@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAME
-kz-backup - make backup
+kz-backup \- make backup
 
 .SH SYNOPSIS
 .SY kz\ backup
@@ -145,6 +145,20 @@ Exclude file, e.g. kz-backup-4VkzCfrDsU-exclude.list.
 Error log file, e.g. kz-backup-Nndq1y3iFo-error.log.
 .RE
 
+.SH NOTES
+.IP " 1." 4
+Checklist install
+.RS 4
+.UR https://karelzimmer.nl/en
+.UE
+.RE
+.IP " 2." 4
+Day 2 Operations
+.RS 4
+\fBkz backup\fR is mainly used for Day 2 Operations. See \fBkz\fR(1) for an
+explanation.
+.RE
+
 .SH EXAMPLES
 .EX
 .sp
@@ -162,25 +176,18 @@ folder backup_pc-of-karel_karel (this folder will be created as needed).
 .RE
 .EE
 
+.SH AUTHORS
+Written by Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENSE
+CC0 1.0 (Public domain).
+
 .SH SEE ALSO
 \fBkz\fR(1),
 \fBkz_common.sh\fR(1),
 \fBkz-menu\fR(1),
-\fBkz-restore\fR(1)
+\fBkz-restore\fR(1),
+\fBrsync\fR(1)
 
 .SH KZ
 Part of the \fBkz\fR(1) package.
-
-.SH NOTES
-.IP " 1." 4
-Checklist install
-.RS 4
-.UR https://karelzimmer.nl/en
-.UE
-.RE
-.IP " 2." 4
-Day 2 Operations
-.RS 4
-\fBkz backup\fR is mainly used for Day 2 Operations. See \fBkz\fR(1) for an
-explanation.
-.RE

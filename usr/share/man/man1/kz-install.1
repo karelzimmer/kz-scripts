@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAME
-kz-install - install apps
+kz-install \- install apps
 
 .SH SYNOPSIS
 .SY kz\ install
@@ -200,6 +200,26 @@ Error log file, e.g. kz-install-agr1ZErXoI-error.log.
 Instructions for adding additional users.
 .RE
 
+.SH NOTES
+.IP " 1." 4
+Checklist install
+.RS 4
+.UR https://karelzimmer.nl/en
+.UE
+.RE
+.IP " 2." 4
+/home/USERNAME/Settings/apps.txt
+.RS 4
+The apps file contains names of previously installed packages. This file can be
+used to check the installation for completeness.
+.RE
+.IP " 3." 4
+IaC and Day 1 Operations
+.RS 4
+\fBkz install\fR is mainly used for \fBIaC\fR and \fBDay 1 Operations\fR. See
+\fBkz\fR(1) for an explanation.
+.RE
+
 .SH EXAMPLES
 .EX
 .sp
@@ -243,35 +263,23 @@ pc06).
 .RE
 .EE
 
+.SH AUTHORS
+Written by Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENSE
+CC0 1.0 (Public domain).
+
 .SH SEE ALSO
+\fBgpg\fR(1),
 \fBkz_common.sh\fR(1),
 \fBkz-install-pkexec\fR(1),
+\fBkz-install.sh.gpg\fR(5),
+\fBkz-install.sh\fR(5),
 \fBkz-menu\fR(1),
 \fBkz-setup\fR(1),
 \fBkz-update\fR(1),
 \fBkz\fR(1),
-\fBkz-install.sh\fR(5),
-\fBkz-install.sh.gpg\fR(5)
+\fBpkexec\fR(1)
 
 .SH KZ
 Part of the \fBkz\fR(1) package.
-
-.SH NOTES
-.IP " 1." 4
-Checklist install
-.RS 4
-.UR https://karelzimmer.nl/en
-.UE
-.RE
-.IP " 2." 4
-/home/USERNAME/Settings/apps.txt
-.RS 4
-The apps file contains names of previously installed packages. This file can be
-used to check the installation for completeness.
-.RE
-.IP " 3." 4
-IaC and Day 1 Operations
-.RS 4
-\fBkz install\fR is mainly used for \fBIaC\fR and \fBDay 1 Operations\fR. See
-\fBkz\fR(1) for an explanation.
-.RE

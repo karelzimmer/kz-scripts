@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAAM
-kz - voer de kz-opdracht uit
+kz \- voer de kz-opdracht uit
 
 .SH SAMENVATTING
 .SY kz
@@ -53,7 +53,7 @@ Toon de beschikbare opties.
 \fB-v\fR, \fB--version\fR
 Toon de versie, de auteur en het auteursrecht.
 
-.SH OPDRACHT
+.SH KZ-OPDRACHTEN
 .sp
 De opdrachten van \fBkz\fR zijn verdeeld in opdrachten op hoog niveau
 ("porcelein") en opdrachten op laag niveau ("loodgieterswerk").
@@ -133,32 +133,7 @@ Git status van alle lokale branches in de Persoonlijke map.
 Normaal wordt afsluitwaarde 0 teruggegeven; als er een fout optreedt, is de
 afsluitwaarde ongelijk 0.
 
-.SH VOORBEELDEN
-.EX
-\fBkz update\fR
-.RS
-Werk systeem bij.
-.RE
-.sp
-\fBkz install google-chrome\fR
-.RS
-Installeer Google Chrome.
-.RE
-.sp
-\fBkz setup --cat google-chrome\fR
-.RS
-Toon instel-opdrachten voor Google Chrome.
-.RE
-.EE
-
-.SH ZIE OOK
-\fBkz-menu\fR(1)
-
-.SH KZ
-Onderdeel van het \fBkz\fR(1)-pakket.
-
 .SH NOTITIES
-
 .SS Modern
 Pakket \fBkz\fR geeft met de documenten en scripts invulling aan en biedt
 ondersteuning voor:
@@ -178,7 +153,7 @@ programmeerbare infrastructuur)
 Het definiëren en beheren van infrastructuur door middel van code.
 .br
 De opdrachten die meegeleverd worden bij pakket kz zijn idempotent;
-herhaaldelijk utvoeren leidt steeds tot hetzelfde resultaat.
+herhaaldelijk uitvoeren leidt steeds tot hetzelfde resultaat.
 .br
 Herhaalbaarheid (idempotentie) is één van de principes van IaC.
 .br
@@ -272,3 +247,33 @@ Hier gaat de meeste aandacht uit naar het onderhouden, bewaken en optimaliseren
 (maintaining, monitoring, and optimizing) van het systeem.
 .br
 Voorbeelden zijn \fBkz backup\fR en \fBkz update\fR.
+
+.SH VOORBEELDEN
+.EX
+\fBkz update\fR
+.RS
+Werk systeem bij.
+.RE
+.sp
+\fBkz install google-chrome\fR
+.RS
+Installeer Google Chrome.
+.RE
+.sp
+\fBkz setup --cat google-chrome\fR
+.RS
+Toon instel-opdrachten voor Google Chrome.
+.RE
+.EE
+
+.SH AUTEURS
+Geschreven door Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENTIE
+CC0 1.0 (Publiek domein).
+
+.SH ZIE OOK
+\fBkz-menu\fR(1)
+
+.SH KZ
+Onderdeel van het \fBkz\fR(1)-pakket.

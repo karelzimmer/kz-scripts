@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAME
-kz-wifi-pkexec - polkit wrapper script for kz-wifi
+kz-wifi-pkexec \- polkit wrapper script for kz-wifi
 
 .SH SYNOPSIS
 .nf
@@ -19,8 +19,19 @@ kz-wifi-pkexec - polkit wrapper script for kz-wifi
 .SH DESCRIPTION
 Execute the nmcli command requiring root privileges.
 
+.SH EXIT STATUS
+Normally exit value 0 is returned; if an error occurs, the exit value is not
+equal to 0.
+
+.SH AUTHORS
+Written by Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENSE
+CC0 1.0 (Public domain).
+
 .SH SEE ALSO
 \fBkz-wifi\fR(1),
+\fBnmcli\fR(1),
 \fBpkexec\fR(1),
 \fBpolkit\fR(8)
 
