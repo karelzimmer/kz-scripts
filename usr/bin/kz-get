@@ -53,7 +53,7 @@ init() {
             OPTION_DEV=true
             ;;
         * )
-            printf '%s\n' "$0 [-d | --dev]"
+            printf '%s\n' "$PROGRAM_NAME [-d | --dev]"
             exit 0
             ;;
     esac
