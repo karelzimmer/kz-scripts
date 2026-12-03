@@ -50,7 +50,19 @@ HELP_LINES: list[str] = [
     '',
     _('Arguments:'),
     _('  COMMAND        Execute command'),
-    _('  ARGUMENTS      Arguments for command')
+    _('  ARGUMENTS      Arguments for command'),
+    '',
+    _('These are common kz commands:'),
+    _('  backup         Make a backup copy of the Home folder'),
+    _('  install        Install apps and change system settings'),
+    _('  menu           Execute the kz commands through a menu'),
+    _('  restore        Restore a backup copy of the Home folder'),
+    _('  setup          Set up apps and change user settings'),
+    _('  wifi           Show WiFi details'),
+    '',
+    _('Type \'kz help --all\' to list all available kz subcommands.'),
+    _('Type \'kz help COMMAND\' to read about a specific kz subcommand.'),
+    _('Type \'kz help kz\' for an overview of the system.')
     ]
 HELP: str = '\n'.join(HELP_LINES)
 del HELP_LINES

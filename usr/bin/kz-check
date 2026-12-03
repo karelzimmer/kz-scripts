@@ -445,11 +445,13 @@ found.")
 
 # This function checks the existence of man pages.
 check_man_page_exists() {
+    local dir=''
     local dir1=''
     local dir5=''
     local text=''
 
     # Manual page (EN + NL).
+    dir=$scripts_repo/usr/share/man
     dir1=$scripts_repo/usr/share/man/man1
     dir5=$scripts_repo/usr/share/man/man5
 
@@ -459,6 +461,7 @@ check_man_page_exists() {
         ERR_FLAG=true
     fi
 
+    dir=$scripts_repo/usr/share/man
     dir1=$scripts_repo/usr/share/man/nl/man1
     dir5=$scripts_repo/usr/share/man/nl/man5
 
@@ -586,8 +589,7 @@ check_trailing_spaces() {
     if grep --quiet --regexp=' ''$' "$script"; then
         text="
 ${BLUE}In $scriptdir / $scriptname:${NORMAL}
-${RED}    $(gettext 'End spaces found.')${NORMAL}
-"
+${RED}    $(gettext 'End spaces found.')${NORMAL}"
         kz.infomsg "$text"
         grep    --line-number   \
                 --regexp=' ''$' \

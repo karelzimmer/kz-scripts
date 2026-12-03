@@ -1,0 +1,82 @@
+.\"# ##########################################################################
+.\"# SPDX-FileComment: Man page for kz-help
+.\"#
+.\"# SPDX-FileCopyrightText: Karel Zimmer <info@karelzimmer.nl>
+.\"# SPDX-License-Identifier: CC0-1.0
+.\"# ##########################################################################
+
+.TH "KZ-HELP" "1" "4.2.1" "kz" "User commands"
+.ad l
+
+.SH NAME
+kz-help \- display help information about kz
+
+.SH SYNOPSIS
+.SY kz\ help
+[OPTIONS] [\fICOMMAND\fR]
+.YS
+
+.SH DESCRIPTION
+\fBkz help\fR displays help information for kz commands.
+.sp
+Option \fB-a\fR, \fB--all\fR shows all available kz subcommands.
+.sp
+Option \fB-h\fR, \fB--help\fR shows a short description of the available
+options and exits.
+.sp
+Option \fB-u\fR, \fB--usage\fR shows a short usage summary and exits.
+.sp
+Option \fB-v\fR, \fB--version\fR shows the program version, author, and
+copyright, and exits.
+.sp
+Optionally, if a \fICOMMAND\fR argument is provided, the corresponding
+information is displayed.
+
+.SH OPTIONS
+.TP
+\fB-a\fR, \fB--all\fR
+Show all available kz subcommands.
+.TP
+\fB-h\fR, \fB--help\fR
+Show a short description of the available options.
+.TP
+\fB-u\fR, \fB--usage\fR
+Show the available options.
+.TP
+\fB-v\fR, \fB--version\fR
+Show the version, author, and copyright.
+
+.SH EXIT STATUS
+Normally exit value 0 is returned; if an error occurs, the exit value is not
+equal to 0.
+
+.SH EXAMPLES
+.EX
+.sp
+\fBkz help\fR
+.RS
+Display help information about kz.
+.RE
+.sp
+\fBkz help --help install\fR
+.RS
+Display help information about the install command.
+.RE
+.sp
+\fBkz help install\fR
+.RS
+Display help information about the install command.
+.RE
+.EE
+
+.SH AUTHORS
+Written by Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENSE
+CC0 1.0 (Public domain).
+
+.SH SEE ALSO
+\fBkz\fR(1)
+
+.SH KZ
+Part of the \fBkz\fR(1) package.

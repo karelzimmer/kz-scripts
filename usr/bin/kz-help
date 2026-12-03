@@ -1,0 +1,190 @@
+#!/usr/bin/env bash
+# shellcheck source=kz_common.sh
+# #############################################################################
+# SPDX-FileComment: Display help information about kz
+#
+# SPDX-FileCopyrightText: Karel Zimmer <info@karelzimmer.nl>
+# SPDX-License-Identifier: CC0-1.0
+# #############################################################################
+
+
+# #############################################################################
+# Imports
+# #############################################################################
+
+source kz_common.sh as kz
+
+
+# #############################################################################
+# Constants
+# #############################################################################
+
+readonly PROGRAM_NAME='kz-help'
+PROGRAM_DESC=$(gettext 'Display help information about kz')
+readonly PROGRAM_DESC
+readonly PROGRAM_LOGS="systemd-cat --identifier=$PROGRAM_NAME --priority=info"
+
+USAGE="\
+$(gettext 'Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]')
+$(gettext '          [COMMAND]')"
+readonly USAGE
+
+HELP="$(gettext 'Usage: kz [OPTIONS] [COMMAND]')
+
+$PROGRAM_DESC.
+
+$(gettext 'Options:')
+$(gettext '  -a, --all      Show all available kz subcommands')
+$(gettext '  -h, --help     Show this help text')
+$(gettext '  -u, --usage    Show a short usage summary')
+$(gettext '  -v, --version  Show program version')
+
+$(gettext 'Arguments:')
+$(gettext '  COMMAND        Read about a specific kz subcommand.')
+
+$(gettext 'These are common kz commands:')
+$(gettext '  backup         Make a backup copy of the Home folder')
+$(gettext '  install        Install apps and change system settings')
+$(gettext '  menu           Execute the kz commands through a menu')
+$(gettext '  restore        Restore a backup copy of the Home folder')
+$(gettext '  setup          Set up apps and change user settings')
+$(gettext '  wifi           Show WiFi details')
+
+$(gettext "Type 'kz help --all' to list all available kz subcommands.")
+$(gettext "Type 'kz help COMMAND' to read about a specific kz subcommand.")
+$(gettext "Type 'kz help kz' for an overview of the system.")"
+readonly HELP
+
+readonly OPTIONS_SHORT='ahlruv'
+readonly OPTIONS_LONG='all,help,list,reset,usage,version'
+
+
+# #############################################################################
+# Globals
+# #############################################################################
+
+
+# #############################################################################
+# Functions
+# #############################################################################
+
+# This function performs the script actions.
+process() {
+    local text=''
+
+    check_input "$@"
+}
+
+
+# This function checks the script input.
+check_input() {
+    local parsed=''
+    local program_name=${PROGRAM_NAME/kz-/kz }
+
+    parsed=$(
+        getopt  --options       "$OPTIONS_SHORT"    \
+                --longoptions   "$OPTIONS_LONG"     \
+                --name          "$program_name"     \
+                --              "$@"
+        )   ||  {
+                    UI_MODE='cli'
+                    kz.infomsg "$USAGE"
+                    exit 1
+                }
+    eval set -- "$parsed"
+    unset parsed
+
+    process_options "$@"
+}
+
+
+# This function handles the script options and arguments.
+process_options() {
+    local program_name=${PROGRAM_NAME/kz-/kz }
+    local text=''
+
+    while true; do
+        case $1 in
+            -a | --all )
+                text="\
+$(gettext "Type 'kz help COMMAND' to read about a specific kz subcommand.")
+
+$(gettext 'Main kz commands (porcelain)')
+$(gettext "  backup         Make a backup copy of the Home folder")
+$(gettext "  install        Install apps and change system settings")
+$(gettext "  menu           Execute the kz commands through a menu")
+$(gettext "  restore        Restore a backup copy of the Home folder")
+$(gettext "  setup          Set up apps and change user settings")
+$(gettext "  wifi           Show WiFi details")
+
+$(gettext "Low-level kz commands (plumbing)")
+$(gettext "  build          Build website and kz packages")
+$(gettext "  check          Check scripts and website")
+$(gettext "  deploy         Distribute website and kz packages")
+$(gettext "  desktop        Change the GNOME-based desktop")
+$(gettext "  dev            Set up a development environment")
+$(gettext "  get            Download and install package kz")
+$(gettext "  update         Update and cleanup the system")
+$(gettext "  post-migrate   Remove Windows-specific files after migrating to \
+Linux")"
+                UI_MODE='cli'
+                kz.infomsg "$text"
+                exit 0
+                ;;
+            -h | --help )
+                kz.process_option_help
+                ;;
+            -u | --usage )
+                kz.process_option_usage
+                ;;
+            -v | --version )
+                kz --version
+                exit 0
+                ;;
+            -- )
+                shift
+                break
+                ;;
+            * )
+                text="$PROGRAM_NAME: getopt: $(gettext 'internal error')"
+                UI_MODE='cli'
+                kz.errmsg "$text"
+                exit 1
+                ;;
+        esac
+    done
+
+    if [[ -z $* ]]; then
+        UI_MODE='cli'
+        kz.infomsg "$HELP"
+        exit 0
+    fi
+
+    while [[ $* ]]; do
+        if [[ $1 = 'kz' ]]; then
+            man kz
+        elif ! man "kz-$1"; then
+            exit 1
+        fi
+        shift
+    done
+}
+
+
+# This function controls the termination of the script.
+term() {
+    exit 0
+}
+
+
+# #############################################################################
+# Main
+# #############################################################################
+
+main() {
+    kz.init "$@"
+    process "$@"
+    term
+}
+
+main "$@"

@@ -1,0 +1,84 @@
+.\"# ##########################################################################
+.\"# SPDX-FileComment: Man page for kz-help (Dutch)
+.\"#
+.\"# SPDX-FileCopyrightText: Karel Zimmer <info@karelzimmer.nl>
+.\"# SPDX-License-Identifier: CC0-1.0
+.\"# ##########################################################################
+
+.TH "KZ-HELP" "1" "4.2.1" "kz" "Gebruikersopdrachten"
+.ad l
+
+.SH NAAM
+kz-help \- toon hulpinformatie over kz
+
+.SH SAMENVATTING
+.SY kz\ help
+[OPTIES] [\fIOPDRACHT\fR]
+.YS
+
+.SH BESCHRIJVING
+\fBkz help\fR geeft hulp over kz.
+.sp
+Geeft hulp over kz en de beschikbare opdrachten.
+.sp
+Optie \fB-a\fR, \fB--all\fR toont alle beschikbare kz subopdrachten.
+.sp
+Optie \fB-h\fR, \fB--help\fR toont een korte beschrijving van de beschikbare
+opties en sluit af.
+.sp
+Optie \fB-u\fR, \fB--usage\fR toont een korte gebruikssamenvatting en sluit af.
+.sp
+Optie \fB-v\fR, \fB--version\fR toont de programmaversie, auteur en copyright
+en sluit af.
+.sp
+Als argument \fIOPDRACHT\fR is opgegeven wordt de bijbehorende informatie
+getoond.
+
+.SH OPTIES
+.TP
+\fB-a\fR, \fB--all\fR
+Toon alle beschikbare kz subopdrachten.
+.TP
+\fB-h\fR, \fB--help\fR
+Toon een korte omschrijving van de beschikbare opties.
+.TP
+\fB-u\fR, \fB--usage\fR
+Toon de beschikbare opties.
+.TP
+\fB-v\fR, \fB--version\fR
+Toon de versie, de auteur en het auteursrecht.
+
+.SH STOPSTATUS
+Normaal wordt afsluitwaarde 0 teruggegeven; als er een fout optreedt, is de
+afsluitwaarde ongelijk 0.
+
+.SH VOORBEELDEN
+.EX
+.sp
+\fBkz help\fR
+.RS
+Toon hulpinformatie over kz.
+.RE
+.sp
+\fBkz help --help install\fR
+.RS
+Toon hulpinformatie over de install-opdracht.
+.RE
+.sp
+\fBkz help install\fR
+.RS
+Toon hulpinformatie over de install-opdracht.
+.RE
+.EE
+
+.SH AUTEURS
+Geschreven door Karel Zimmer <info@karelzimmer.nl>.
+
+.SH LICENTIE
+CC0 1.0 (Publiek domein).
+
+.SH ZIE OOK
+\fBkz\fR(1)
+
+.SH KZ
+Onderdeel van het \fBkz\fR(1)-pakket.
