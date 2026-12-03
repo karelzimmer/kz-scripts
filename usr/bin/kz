@@ -32,7 +32,7 @@ PROGRAM_DESC: str = _('Execute the kz command')
 
 USAGE_LINES: list[str] = [
     _('Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]'),
-    _('          COMMAND [ARGUMENTS]')
+    _('          COMMAND [ARGUMENTS]'),
     ]
 USAGE: str = '\n'.join(USAGE_LINES)
 del USAGE_LINES
@@ -62,7 +62,7 @@ HELP_LINES: list[str] = [
     '',
     _('Type \'kz help --all\' to list all available kz subcommands.'),
     _('Type \'kz help COMMAND\' to read about a specific kz subcommand.'),
-    _('Type \'kz help kz\' for an overview of the system.')
+    _('Type \'kz help kz\' for an overview of the system.'),
     ]
 HELP: str = '\n'.join(HELP_LINES)
 del HELP_LINES
