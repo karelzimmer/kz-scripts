@@ -22,8 +22,8 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: kz:31
-msgid "Execute the kz command"
-msgstr "Voer de kz-opdracht uit"
+msgid "Install and manage Linux systems"
+msgstr "Installeer en beheer Linux-systemen"
 
 #: kz:34 kz-help:28
 msgid "Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]"
@@ -77,15 +77,15 @@ msgstr "  OPDRACHT       Voer opdracht uit"
 msgid "  ARGUMENTS      Arguments for command"
 msgstr "  ARGUMENTEN     Argumenten voor opdracht"
 
-#: kz:107
+#: kz:106
 msgid "command does not exist"
 msgstr "opdracht bestaat niet"
 
-#: kz:116
+#: kz:115
 msgid "command is required"
 msgstr "opdracht is vereist"
 
-#: kz:125 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
+#: kz:124 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:149 kz-dev:224 kz-dev:239 kz-dev:256 kz-dev:288 kz-dev:320 kz-dev:369
 #: kz-update:81 kz-update:326
 msgid "Program {} has been interrupted."
@@ -97,17 +97,17 @@ msgstr "Programma {} is onderbroken."
 msgid "Program {} encountered an error."
 msgstr "In programma {} is een fout opgetreden."
 
-#: kz:181 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
+#: kz:179 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
 #: kz-dev:126 kz-help:149 kz-install:227 kz-menu:173 kz-restore:149
 #: kz-setup:254 kz-update:135 kz-wifi:141
 msgid "internal error"
 msgstr "interne fout"
 
-#: kz:196
+#: kz:194
 msgid "The following commands are available:"
 msgstr "De volgende opdrachten zijn beschikbaar:"
 
-#: kz:213
+#: kz:211
 msgid "Use \"kz COMMAND [ARGUMENTS]\" to execute a command."
 msgstr "Gebruik \"kz OPDRACHT [ARGUMENTEN]\" om een opdracht uit te voeren."
 

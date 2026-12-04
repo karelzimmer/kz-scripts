@@ -23,7 +23,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: kz:31
-msgid "Execute the kz command"
+msgid "Install and manage Linux systems"
 msgstr ""
 
 #: kz:34 kz-help:28
@@ -78,15 +78,15 @@ msgstr ""
 msgid "  ARGUMENTS      Arguments for command"
 msgstr ""
 
-#: kz:107
+#: kz:106
 msgid "command does not exist"
 msgstr ""
 
-#: kz:116
+#: kz:115
 msgid "command is required"
 msgstr ""
 
-#: kz:125 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
+#: kz:124 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:149 kz-dev:224 kz-dev:239 kz-dev:256 kz-dev:288 kz-dev:320 kz-dev:369
 #: kz-update:81 kz-update:326
 msgid "Program {} has been interrupted."
@@ -98,17 +98,17 @@ msgstr ""
 msgid "Program {} encountered an error."
 msgstr ""
 
-#: kz:181 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
+#: kz:179 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
 #: kz-dev:126 kz-help:149 kz-install:227 kz-menu:173 kz-restore:149
 #: kz-setup:254 kz-update:135 kz-wifi:141
 msgid "internal error"
 msgstr ""
 
-#: kz:196
+#: kz:194
 msgid "The following commands are available:"
 msgstr ""
 
-#: kz:213
+#: kz:211
 msgid "Use \"kz COMMAND [ARGUMENTS]\" to execute a command."
 msgstr ""
 
