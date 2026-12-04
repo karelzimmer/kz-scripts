@@ -901,7 +901,7 @@ msgstr ""
 #: kz-help:52 kz-help:108
 msgid "Type 'kz help COMMAND' to read about a specific kz subcommand."
 msgstr ""
-"Typ 'kz help COMMAND' om informatie over een specifieke kz subopdracht te "
+"Typ 'kz help OPDRACHT' om informatie over een specifieke kz subopdracht te "
 "lezen."
 
 #: kz-help:53
