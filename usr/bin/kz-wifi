@@ -128,15 +128,12 @@ def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str,
             UI_MODE = 'gui'
         elif opt in ('-h', '--help'):
             kz.process_option_help(PROGRAM_NAME, PROGRAM_DESC, HELP)
-            kz.term(PROGRAM_NAME, 0)
         elif opt in ('-T', '--tui'):
             UI_MODE = 'tui'
         elif opt in ('-u', '--usage'):
             kz.process_option_usage(PROGRAM_NAME, PROGRAM_DESC, USAGE)
-            kz.term(PROGRAM_NAME, 0)
         elif opt in ('-v', '--version'):
             kz.process_option_version(PROGRAM_NAME, PROGRAM_DESC)
-            kz.term(PROGRAM_NAME, 0)
         else:
             text = f"{PROGRAM_NAME}: getopt: {_('internal error')}"
             kz.errmsg(PROGRAM_NAME, PROGRAM_DESC, UI_MODE, text)
