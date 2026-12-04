@@ -76,12 +76,6 @@ msgstr "  -u, --usage    Toon een korte gebruikssamenvatting"
 msgid "  -v, --version  Show program version"
 msgstr "  -v, --version  Toon de programmaversie"
 
-#: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
-#: kz_common.py:214 kz_common.py:326 kz-dev:152 kz-dev:227 kz-dev:242
-#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:329
-msgid "Program {} encountered an error."
-msgstr "In programma {} is een fout opgetreden."
-
 #: kz-backup:23 kz-backup.desktop:11
 msgid "Make a backup copy of the Home folder"
 msgstr "Maak een back-up (reservekopie) van de Persoonlijke map"
@@ -597,9 +591,11 @@ msgstr "Gemarkeerde annotatie gevonden."
 msgid "End spaces found."
 msgstr "Eindspaties gevonden."
 
-#: kz-get:103 kz-install:764
-msgid "Already performed by the administrator."
-msgstr "Reeds uitgevoerd door de systeembeheerder."
+#: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
+#: kz_common.py:214 kz_common.py:326 kz-dev:152 kz-dev:227 kz-dev:242
+#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:329
+msgid "Program {} encountered an error."
+msgstr "In programma {} is een fout opgetreden."
 
 #: kz_common.py:236 kz_common.sh:115
 msgid "fatal: no systemd available"
@@ -630,24 +626,6 @@ msgid "License CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0>."
 msgstr ""
 "Licentie CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0/deed.nl>."
 
-#: kz-build:357 kz-deploy:185
-msgid "Check that all repos are on branch main"
-msgstr "Controleer of alle repo's zich op branch main bevinden"
-
-#: kz-build:369 kz-deploy:197
-#, sh-format
-msgid "Repo $repo not on branch main."
-msgstr "Repo $repo staat niet op branch main."
-
-#: kz-build:384 kz-deploy:212
-msgid "Check that all repos are clean"
-msgstr "Controleer of alle repo's schoon zijn"
-
-#: kz-build:401 kz-deploy:229
-#, sh-format
-msgid "Repo $repo is not clean."
-msgstr "Repo $repo is niet schoon."
-
 #: kz_common.sh:225
 #, sh-format
 msgid "Type 'man $program_name' for more information."
@@ -668,14 +646,28 @@ msgstr "kz versie 4.2.1 (gebouwd $build_id)."
 msgid "Program $PROGRAM_NAME encountered an error."
 msgstr "In programma $PROGRAM_NAME is een fout opgetreden."
 
-#: kz-get:227
-msgid "Type 'exit' to close this window."
-msgstr "Typ 'exit' om dit venster te sluiten."
-
 #: kz_common.sh:350
 #, sh-format
 msgid "Program $PROGRAM_NAME has been interrupted."
 msgstr "Programma $PROGRAM_NAME is onderbroken."
+
+#: kz-build:357 kz-deploy:185
+msgid "Check that all repos are on branch main"
+msgstr "Controleer of alle repo's zich op branch main bevinden"
+
+#: kz-build:369 kz-deploy:197
+#, sh-format
+msgid "Repo $repo not on branch main."
+msgstr "Repo $repo staat niet op branch main."
+
+#: kz-build:384 kz-deploy:212
+msgid "Check that all repos are clean"
+msgstr "Controleer of alle repo's schoon zijn"
+
+#: kz-build:401 kz-deploy:229
+#, sh-format
+msgid "Repo $repo is not clean."
+msgstr "Repo $repo is niet schoon."
 
 #: kz-deploy:23
 msgid "Distribute website and kz packages"
@@ -836,6 +828,10 @@ msgstr ""
 "Om de ontwikkelomgeving volledig in te stellen, voert u het volgende "
 "commando uit:"
 
+#: kz-get:103 kz-install:764
+msgid "Already performed by the administrator."
+msgstr "Reeds uitgevoerd door de systeembeheerder."
+
 #: kz-get:219
 msgid "Package kz has been successfully installed."
 msgstr "Pakket kz is succesvol geïnstalleerd."
@@ -843,6 +839,10 @@ msgstr "Pakket kz is succesvol geïnstalleerd."
 #: kz-get:221
 msgid "Now follow the steps as described in the Checklist installation."
 msgstr "Volg nu de stappen zoals beschreven in de Checklist installatie."
+
+#: kz-get:227
+msgid "Type 'exit' to close this window."
+msgstr "Typ 'exit' om dit venster te sluiten."
 
 #: kz-get:223 kz-menu:345
 msgid "Checklist installation can be found on https://karelzimmer.nl/en."

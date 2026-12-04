@@ -77,12 +77,6 @@ msgstr ""
 msgid "  -v, --version  Show program version"
 msgstr ""
 
-#: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
-#: kz_common.py:214 kz_common.py:326 kz-dev:152 kz-dev:227 kz-dev:242
-#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:329
-msgid "Program {} encountered an error."
-msgstr ""
-
 #: kz-backup:23 kz-backup.desktop:11
 msgid "Make a backup copy of the Home folder"
 msgstr ""
@@ -580,8 +574,10 @@ msgstr ""
 msgid "End spaces found."
 msgstr ""
 
-#: kz-get:103 kz-install:764
-msgid "Already performed by the administrator."
+#: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
+#: kz_common.py:214 kz_common.py:326 kz-dev:152 kz-dev:227 kz-dev:242
+#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:329
+msgid "Program {} encountered an error."
 msgstr ""
 
 #: kz_common.py:236 kz_common.sh:115
@@ -612,24 +608,6 @@ msgstr ""
 msgid "License CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0>."
 msgstr ""
 
-#: kz-build:357 kz-deploy:185
-msgid "Check that all repos are on branch main"
-msgstr ""
-
-#: kz-build:369 kz-deploy:197
-#, sh-format
-msgid "Repo $repo not on branch main."
-msgstr ""
-
-#: kz-build:384 kz-deploy:212
-msgid "Check that all repos are clean"
-msgstr ""
-
-#: kz-build:401 kz-deploy:229
-#, sh-format
-msgid "Repo $repo is not clean."
-msgstr ""
-
 #: kz_common.sh:225
 #, sh-format
 msgid "Type 'man $program_name' for more information."
@@ -650,13 +628,27 @@ msgstr ""
 msgid "Program $PROGRAM_NAME encountered an error."
 msgstr ""
 
-#: kz-get:227
-msgid "Type 'exit' to close this window."
-msgstr ""
-
 #: kz_common.sh:350
 #, sh-format
 msgid "Program $PROGRAM_NAME has been interrupted."
+msgstr ""
+
+#: kz-build:357 kz-deploy:185
+msgid "Check that all repos are on branch main"
+msgstr ""
+
+#: kz-build:369 kz-deploy:197
+#, sh-format
+msgid "Repo $repo not on branch main."
+msgstr ""
+
+#: kz-build:384 kz-deploy:212
+msgid "Check that all repos are clean"
+msgstr ""
+
+#: kz-build:401 kz-deploy:229
+#, sh-format
+msgid "Repo $repo is not clean."
 msgstr ""
 
 #: kz-deploy:23
@@ -816,12 +808,20 @@ msgstr ""
 msgid "To complete the set up of the development environment, please run:"
 msgstr ""
 
+#: kz-get:103 kz-install:764
+msgid "Already performed by the administrator."
+msgstr ""
+
 #: kz-get:219
 msgid "Package kz has been successfully installed."
 msgstr ""
 
 #: kz-get:221
 msgid "Now follow the steps as described in the Checklist installation."
+msgstr ""
+
+#: kz-get:227
+msgid "Type 'exit' to close this window."
 msgstr ""
 
 #: kz-get:223 kz-menu:345
