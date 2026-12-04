@@ -25,7 +25,7 @@ readonly PROGRAM_DESC
 readonly PROGRAM_LOGS="systemd-cat --identifier=$PROGRAM_NAME --priority=info"
 
 USAGE="\
-$(gettext 'Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]')
+$(gettext 'Usage: kz [-a|--all] [-h|--help] [-u|--usage] [-v|--version]')
 $(gettext '          [COMMAND]')
 
 $PROGRAM_DESC.
@@ -37,7 +37,7 @@ $(gettext '  -v, --version  Show program version')"
 readonly USAGE
 
 HELP="\
-$(gettext 'Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]')
+$(gettext 'Usage: kz [-a|--all] [-h|--help] [-u|--usage] [-v|--version]')
 $(gettext '          [COMMAND]')
 
 $(gettext 'These are common kz commands:')

@@ -31,7 +31,7 @@ PROGRAM_NAME: str = 'kz'
 PROGRAM_DESC: str = _('Install and manage Linux systems')
 
 USAGE_LINES: list[str] = [
-    _('Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]'),
+    _('Usage: kz [-u|--usage] [-v|--version]'),
     _('          COMMAND [ARGUMENTS]'),
     ]
 USAGE: str = '\n'.join(USAGE_LINES)
