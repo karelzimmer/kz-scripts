@@ -33,83 +33,54 @@ msgstr "Gebruik: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]"
 msgid "          COMMAND [ARGUMENTS]"
 msgstr "            OPDRACHT [ARGUMENTEN]"
 
-#: kz:41
-msgid "Usage: kz [OPTIONS] COMMAND [ARGUMENTS]"
-msgstr "Gebruik: kz [OPTIES] OPDRACHT [ARGUMENTEN]"
-
-#: kz:45 kz-backup:37 kz-build:36 kz-check:34 kz-deploy:36 kz-desktop:37
-#: kz-dev:41 kz-help:36 kz-install:39 kz-menu:35 kz-restore:37 kz-setup:39
-#: kz-update:40 kz-wifi:45
-msgid "Options:"
-msgstr "Opties:"
-
-#: kz:47
-msgid "  -l, --list     Show available commands"
-msgstr "  -l, --list     Toon beschikbare opdrachten"
-
-#: kz:46 kz-backup:43 kz-build:38 kz-check:35 kz-deploy:38 kz-desktop:47
-#: kz-dev:42 kz-help:38 kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49
-#: kz-update:41 kz-wifi:48
-msgid "  -h, --help     Show this help text"
-msgstr "  -h, --help     Toon deze hulptekst"
-
-#: kz:48 kz-backup:47 kz-build:39 kz-check:36 kz-deploy:39 kz-desktop:50
-#: kz-dev:43 kz-help:39 kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54
-#: kz-update:42 kz-wifi:50
-msgid "  -u, --usage    Show a short usage summary"
-msgstr "  -u, --usage    Toon een korte gebruikssamenvatting"
-
-#: kz:49 kz-backup:48 kz-build:40 kz-check:37 kz-deploy:40 kz-desktop:51
-#: kz-dev:44 kz-help:40 kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55
-#: kz-update:43 kz-wifi:51
-msgid "  -v, --version  Show program version"
-msgstr "  -v, --version  Toon de programmaversie"
-
-#: kz:51 kz-help:42 kz-install:57 kz-setup:57
-msgid "Arguments:"
-msgstr "Argumenten:"
-
-#: kz:52
-msgid "  COMMAND        Execute command"
-msgstr "  OPDRACHT       Voer opdracht uit"
-
-#: kz:53
-msgid "  ARGUMENTS      Arguments for command"
-msgstr "  ARGUMENTEN     Argumenten voor opdracht"
-
-#: kz:106
+#: kz:79
 msgid "command does not exist"
 msgstr "opdracht bestaat niet"
 
-#: kz:115
+#: kz:88
 msgid "command is required"
 msgstr "opdracht is vereist"
 
-#: kz:124 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
+#: kz:97 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:149 kz-dev:224 kz-dev:239 kz-dev:256 kz-dev:288 kz-dev:320 kz-dev:369
 #: kz-update:81 kz-update:326
 msgid "Program {} has been interrupted."
 msgstr "Programma {} is onderbroken."
+
+#: kz:145 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
+#: kz-dev:126 kz-help:146 kz-install:227 kz-menu:173 kz-restore:149
+#: kz-setup:254 kz-update:135 kz-wifi:141
+msgid "internal error"
+msgstr "interne fout"
+
+#: kz-backup:37 kz-build:36 kz-check:34 kz-deploy:36 kz-desktop:37 kz-dev:41
+#: kz-install:39 kz-menu:35 kz-restore:37 kz-setup:39 kz-update:40 kz-wifi:45
+msgid "Options:"
+msgstr "Opties:"
+
+#: kz-backup:43 kz-build:38 kz-check:35 kz-deploy:38 kz-desktop:47 kz-dev:42
+#: kz-help:34 kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49 kz-update:41
+#: kz-wifi:48
+msgid "  -h, --help     Show this help text"
+msgstr "  -h, --help     Toon deze hulptekst"
+
+#: kz-backup:47 kz-build:39 kz-check:36 kz-deploy:39 kz-desktop:50 kz-dev:43
+#: kz-help:35 kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54 kz-update:42
+#: kz-wifi:50
+msgid "  -u, --usage    Show a short usage summary"
+msgstr "  -u, --usage    Toon een korte gebruikssamenvatting"
+
+#: kz-backup:48 kz-build:40 kz-check:37 kz-deploy:40 kz-desktop:51 kz-dev:44
+#: kz-help:36 kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55 kz-update:43
+#: kz-wifi:51
+msgid "  -v, --version  Show program version"
+msgstr "  -v, --version  Toon de programmaversie"
 
 #: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
 #: kz_common.py:214 kz_common.py:325 kz-dev:155 kz-dev:230 kz-dev:245
 #: kz-dev:262 kz-dev:294 kz-dev:326 kz-update:87 kz-update:332
 msgid "Program {} encountered an error."
 msgstr "In programma {} is een fout opgetreden."
-
-#: kz:179 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
-#: kz-dev:126 kz-help:149 kz-install:227 kz-menu:173 kz-restore:149
-#: kz-setup:254 kz-update:135 kz-wifi:141
-msgid "internal error"
-msgstr "interne fout"
-
-#: kz:194
-msgid "The following commands are available:"
-msgstr "De volgende opdrachten zijn beschikbaar:"
-
-#: kz:211
-msgid "Use \"kz COMMAND [ARGUMENTS]\" to execute a command."
-msgstr "Gebruik \"kz OPDRACHT [ARGUMENTEN]\" om een opdracht uit te voeren."
 
 #: kz-backup:23 kz-backup.desktop:11
 msgid "Make a backup copy of the Home folder"
@@ -877,6 +848,109 @@ msgstr "Volg nu de stappen zoals beschreven in de Checklist installatie."
 msgid "Checklist installation can be found on https://karelzimmer.nl/en."
 msgstr "Checklist installatie is te vinden op https://karelzimmer.nl/nl."
 
+#: kz-help:23
+msgid "Display help information about kz"
+msgstr "Toon helpinformatie over kz"
+
+#: kz-help:29
+msgid "          [COMMAND]"
+msgstr "            [OPDRACHT]"
+
+#: kz-help:33
+msgid "  -a, --all      Show all available kz subcommands"
+msgstr "  -a, --all      Toon alle beschikbare kz subopdrachten"
+
+#: kz-help:40
+msgid "Usage: kz [OPTIONS] [COMMAND]"
+msgstr "Gebruik: kz [OPTIES] [OPDRACHT]"
+
+#: kz-help:42
+msgid "These are common kz commands:"
+msgstr "Dit zijn veelgebruikte kz-opdrachten:"
+
+#: kz-help:43 kz-help:110
+msgid "  backup         Make a backup copy of the Home folder"
+msgstr ""
+"  backup         Maak een back-up (reservekopie) van de Persoonlijke map"
+
+#: kz-help:44 kz-help:111
+msgid "  install        Install apps and change system settings"
+msgstr "  install        Installeer apps en wijzig systeeminstellingen"
+
+#: kz-help:45 kz-help:112
+msgid "  menu           Execute the kz commands through a menu"
+msgstr "  menu           Voer kz-opdrachten uit via een menu"
+
+#: kz-help:46 kz-help:113
+msgid "  restore        Restore a backup copy of the Home folder"
+msgstr ""
+"  restore        Zet een back-up (reservekopie) van de Persoonlijke map terug"
+
+#: kz-help:47 kz-help:114
+msgid "  setup          Set up apps and change user settings"
+msgstr "  setup          Stel apps in en wijzig gebruikersinstellingen"
+
+#: kz-help:48 kz-help:115
+msgid "  wifi           Show WiFi details"
+msgstr "  wifi           WiFi-details tonen"
+
+#: kz-help:50
+msgid "Type 'kz help --all' to list all available kz subcommands."
+msgstr ""
+"Typ 'kz help --all' om alle beschikbare kz subopdrachten weer te geven."
+
+#: kz-help:51 kz-help:107
+msgid "Type 'kz help COMMAND' to read about a specific kz subcommand."
+msgstr ""
+"Typ 'kz help COMMAND' om informatie over een specifieke kz subopdracht te "
+"lezen."
+
+#: kz-help:52
+msgid "Type 'kz help kz' for an overview of the system."
+msgstr "Typ 'kz help kz' voor een overzicht van het systeem."
+
+#: kz-help:109
+msgid "Main kz commands (porcelain)"
+msgstr "Belangrijkste opdrachten (porselein)"
+
+#: kz-help:117
+msgid "Low-level kz commands (plumbing)"
+msgstr "Laag-niveau kz-opdrachten (loodgieterswerk)"
+
+#: kz-help:118
+msgid "  build          Build website and kz packages"
+msgstr "  build          Bouw website en kz-pakketten"
+
+#: kz-help:119
+msgid "  check          Check scripts and website"
+msgstr "  check          Controleer scripts en website"
+
+#: kz-help:120
+msgid "  deploy         Distribute website and kz packages"
+msgstr "  deploy         Distribueer website en kz-pakketten"
+
+#: kz-help:121
+msgid "  desktop        Change the GNOME-based desktop"
+msgstr "  desktop        Wijzig de GNOME-gebaseerde desktop"
+
+#: kz-help:122
+msgid "  dev            Set up a development environment"
+msgstr "  dev            Zet een ontwikkelomgeving op"
+
+#: kz-help:123
+msgid "  get            Download and install package kz"
+msgstr "  get            Download en installeer pakket kz"
+
+#: kz-help:124
+msgid "  update         Update and cleanup the system"
+msgstr "  update         Het systeem bijwerken en opschonen"
+
+#: kz-help:125
+msgid "  post-migrate   Remove Windows-specific files after migrating to Linux"
+msgstr ""
+"  post-migrate   Verwijder Windows-specifieke bestanden na migratie naar "
+"Linux"
+
 #: kz-install:23
 msgid "Install apps and change system settings"
 msgstr "Installeer apps en wijzig systeeminstellingen"
@@ -932,6 +1006,10 @@ msgstr "  -r, --remove   Verwijder apps"
 #: kz-install:52 kz-setup:52
 msgid "  -s, --select   Select apps"
 msgstr "  -s, --select   Selecteer apps"
+
+#: kz-install:57 kz-setup:57
+msgid "Arguments:"
+msgstr "Argumenten:"
 
 #: kz-install:58 kz-setup:58
 msgid "  APP            Process specified apps"
@@ -1707,110 +1785,3 @@ msgstr "Voer de opdracht nmcli uit waarvoor root-rechten nodig zijn"
 #: kz-update:344
 msgid "Complete!"
 msgstr "Klaar!"
-
-#: kz:55 kz-help:45
-msgid "These are common kz commands:"
-msgstr "Dit zijn veelgebruikte kz-opdrachten:"
-
-#: kz:56 kz-help:46 kz-help:113
-msgid "  backup         Make a backup copy of the Home folder"
-msgstr ""
-"  backup         Maak een back-up (reservekopie) van de Persoonlijke map"
-
-#: kz:57 kz-help:47 kz-help:114
-msgid "  install        Install apps and change system settings"
-msgstr "  install        Installeer apps en wijzig systeeminstellingen"
-
-#: kz:58 kz-help:48 kz-help:115
-msgid "  menu           Execute the kz commands through a menu"
-msgstr "  menu           Voer kz-opdrachten uit via een menu"
-
-#: kz:59 kz-help:49 kz-help:116
-msgid "  restore        Restore a backup copy of the Home folder"
-msgstr ""
-"  restore        Zet een back-up (reservekopie) van de Persoonlijke map terug"
-
-#: kz:60 kz-help:50 kz-help:117
-msgid "  setup          Set up apps and change user settings"
-msgstr "  setup          Stel apps in en wijzig gebruikersinstellingen"
-
-#: kz:61 kz-help:51 kz-help:118
-msgid "  wifi           Show WiFi details"
-msgstr "  wifi           WiFi-details tonen"
-
-#: kz-help:23
-msgid "Display help information about kz"
-msgstr "Toon helpinformatie over kz"
-
-#: kz-help:29
-msgid "          [COMMAND]"
-msgstr "            [OPDRACHT]"
-
-#: kz-help:32
-msgid "Usage: kz [OPTIONS] [COMMAND]"
-msgstr "Gebruik: kz [OPTIES] [OPDRACHT]"
-
-#: kz-help:37
-msgid "  -a, --all      Show all available kz subcommands"
-msgstr "  -a, --all      Toon alle beschikbare kz subopdrachten"
-
-#: kz-help:43
-msgid "  COMMAND        Read about a specific kz subcommand."
-msgstr "  COMMAND        Lees over een specifieke kz subopdracht."
-
-#: kz:63 kz-help:53
-msgid "Type 'kz help --all' to list all available kz subcommands."
-msgstr ""
-"Typ 'kz help --all' om alle beschikbare kz subopdrachten weer te geven."
-
-#: kz:64 kz-help:54 kz-help:110
-msgid "Type 'kz help COMMAND' to read about a specific kz subcommand."
-msgstr ""
-"Typ 'kz help COMMAND' om informatie over een specifieke kz subopdracht te "
-"lezen."
-
-#: kz-help:112
-msgid "Main kz commands (porcelain)"
-msgstr "Belangrijkste opdrachten (porselein)"
-
-#: kz-help:120
-msgid "Low-level kz commands (plumbing)"
-msgstr "Laag-niveau kz-opdrachten (loodgieterswerk)"
-
-#: kz-help:121
-msgid "  build          Build website and kz packages"
-msgstr "  build          Bouw website en kz-pakketten"
-
-#: kz-help:122
-msgid "  check          Check scripts and website"
-msgstr "  check          Controleer scripts en website"
-
-#: kz-help:123
-msgid "  deploy         Distribute website and kz packages"
-msgstr "  deploy         Distribueer website en kz-pakketten"
-
-#: kz-help:124
-msgid "  desktop        Change the GNOME-based desktop"
-msgstr "  desktop        Wijzig de GNOME-gebaseerde desktop"
-
-#: kz-help:125
-msgid "  dev            Set up a development environment"
-msgstr "  dev            Zet een ontwikkelomgeving op"
-
-#: kz-help:126
-msgid "  get            Download and install package kz"
-msgstr "  get            Download en installeer pakket kz"
-
-#: kz-help:127
-msgid "  update         Update and cleanup the system"
-msgstr "  update         Het systeem bijwerken en opschonen"
-
-#: kz-help:128
-msgid "  post-migrate   Remove Windows-specific files after migrating to Linux"
-msgstr ""
-"  post-migrate   Verwijder Windows-specifieke bestanden na migratie naar "
-"Linux"
-
-#: kz:65 kz-help:55
-msgid "Type 'kz help kz' for an overview of the system."
-msgstr "Typ 'kz help kz' voor een overzicht van het systeem."

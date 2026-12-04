@@ -64,7 +64,7 @@ def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> None:
             continue
         if arg_num == 1:
             # Check if the option for kz-help is specified.
-            if sys.argv[arg_num] in ("-h", "--help"):
+            if sys.argv[arg_num] in ('-h', '--h', '--he', '--hel', '--help'):
                 cmd += f'-help'
             # Check if the option for kz is specified.
             elif sys.argv[arg_num].startswith('-'):
