@@ -473,6 +473,24 @@ msgstr "Bouw website..."
 msgid "Generate gettext files.."
 msgstr "Genereer gettext-bestanden.."
 
+#: kz-build:357 kz-deploy:185
+msgid "Check that all repos are on branch main"
+msgstr "Controleer of alle repo's zich op branch main bevinden"
+
+#: kz-build:369 kz-deploy:197
+#, sh-format
+msgid "Repo $repo not on branch main."
+msgstr "Repo $repo staat niet op branch main."
+
+#: kz-build:384 kz-deploy:212
+msgid "Check that all repos are clean"
+msgstr "Controleer of alle repo's schoon zijn"
+
+#: kz-build:401 kz-deploy:229
+#, sh-format
+msgid "Repo $repo is not clean."
+msgstr "Repo $repo is niet schoon."
+
 #: kz-build:414
 msgid "Build Debian package..."
 msgstr "Bouw Debian-pakket..."
@@ -650,24 +668,6 @@ msgstr "In programma $PROGRAM_NAME is een fout opgetreden."
 #, sh-format
 msgid "Program $PROGRAM_NAME has been interrupted."
 msgstr "Programma $PROGRAM_NAME is onderbroken."
-
-#: kz-build:357 kz-deploy:185
-msgid "Check that all repos are on branch main"
-msgstr "Controleer of alle repo's zich op branch main bevinden"
-
-#: kz-build:369 kz-deploy:197
-#, sh-format
-msgid "Repo $repo not on branch main."
-msgstr "Repo $repo staat niet op branch main."
-
-#: kz-build:384 kz-deploy:212
-msgid "Check that all repos are clean"
-msgstr "Controleer of alle repo's schoon zijn"
-
-#: kz-build:401 kz-deploy:229
-#, sh-format
-msgid "Repo $repo is not clean."
-msgstr "Repo $repo is niet schoon."
 
 #: kz-deploy:23
 msgid "Distribute website and kz packages"
@@ -1202,24 +1202,6 @@ msgstr "gast"
 msgid "Guest_user"
 msgstr "Gastgebruiker"
 
-#: kz-post-migrate:56
-#, sh-format
-msgid "Searching Windows-specific files in '$PWD' and subfolders..."
-msgstr "Windows-specifieke bestanden zoeken in '$PWD' en submappen..."
-
-#: kz-post-migrate:62
-msgid ""
-"Press the Enter key to delete the Windows-specific files, or Ctrl-C to stop "
-"[Enter/Ctrl-C]: "
-msgstr ""
-"Druk op de Enter-toets om de Windows-specifieke bestanden te verwijderen, of "
-"Ctrl-C om te stoppen [Enter/Ctrl-C]: "
-
-#: kz-post-migrate:66
-#, sh-format
-msgid "Deleting Windows-specific files in '$PWD' and subfolders..."
-msgstr "Windows-specifieke bestanden verwijderen in '$PWD' en submappen..."
-
 #: kz-menu:22 kz-menu.desktop:11
 msgid "Execute the kz commands through a menu"
 msgstr "Voer kz-opdrachten uit via een menu"
@@ -1381,6 +1363,24 @@ msgstr "Nee"
 #, sh-format
 msgid "$prompt [Y/n]: "
 msgstr "$prompt [J/n]: "
+
+#: kz-post-migrate:56
+#, sh-format
+msgid "Searching Windows-specific files in '$PWD' and subfolders..."
+msgstr "Windows-specifieke bestanden zoeken in '$PWD' en submappen..."
+
+#: kz-post-migrate:62
+msgid ""
+"Press the Enter key to delete the Windows-specific files, or Ctrl-C to stop "
+"[Enter/Ctrl-C]: "
+msgstr ""
+"Druk op de Enter-toets om de Windows-specifieke bestanden te verwijderen, of "
+"Ctrl-C om te stoppen [Enter/Ctrl-C]: "
+
+#: kz-post-migrate:66
+#, sh-format
+msgid "Deleting Windows-specific files in '$PWD' and subfolders..."
+msgstr "Windows-specifieke bestanden verwijderen in '$PWD' en submappen..."
 
 #: kz-restore:23 kz-restore.desktop:11
 msgid "Restore a backup copy of the Home folder"
