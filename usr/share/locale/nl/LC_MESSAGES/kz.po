@@ -48,7 +48,7 @@ msgid "Program {} has been interrupted."
 msgstr "Programma {} is onderbroken."
 
 #: kz:142 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
-#: kz-dev:123 kz-help:147 kz-install:227 kz-menu:173 kz-restore:149
+#: kz-dev:123 kz-help:146 kz-install:227 kz-menu:173 kz-restore:149
 #: kz-setup:254 kz-update:132 kz-wifi:138
 msgid "internal error"
 msgstr "interne fout"

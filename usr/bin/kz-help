@@ -53,8 +53,8 @@ $(gettext "Type 'kz help COMMAND' to read about a specific kz subcommand.")
 $(gettext "Type 'kz help kz' for an overview of the system.")"
 readonly HELP
 
-readonly OPTIONS_SHORT='ahlruv'
-readonly OPTIONS_LONG='all,help,list,reset,usage,version'
+readonly OPTIONS_SHORT='ahuv'
+readonly OPTIONS_LONG='all,help,usage,version'
 
 
 # #############################################################################
@@ -136,8 +136,7 @@ Linux")"
                 kz.process_option_usage
                 ;;
             -v | --version )
-                kz --version
-                exit 0
+                kz.process_option_version
                 ;;
             -- )
                 shift
