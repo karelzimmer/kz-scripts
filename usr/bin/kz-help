@@ -37,7 +37,8 @@ $(gettext '  -v, --version  Show program version')"
 readonly USAGE
 
 HELP="\
-$(gettext 'Usage: kz [OPTIONS] [COMMAND]')
+$(gettext 'Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]')
+$(gettext '          [COMMAND]')
 
 $(gettext 'These are common kz commands:')
 $(gettext '  backup         Make a backup copy of the Home folder')
