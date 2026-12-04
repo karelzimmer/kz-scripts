@@ -17,12 +17,21 @@ kz-help \- display help information about kz
 .YS
 
 .SH DESCRIPTION
-\fBkz help\fR displays help information for kz commands.
+With no options and no \fICOMMAND\fR given, the synopsis of the kz command and
+a list of the most commonly used kz commands are printed on the standard
+output.
 .sp
-Option \fB-a\fR, \fB--all\fR shows all available kz subcommands.
+If the option \fB--all\fR or \fB-a\fR is given then all available commands are
+printed.
 .sp
-Option \fB-h\fR, \fB--help\fR shows a short description of the available
-options and exits.
+If a command is given, the relevant manual page will be brought up.
+.sp
+Note that \fBkz --help ...\fR is identical to \fBkz help ...\fR because the
+former is internally converted into the latter.
+.sp
+To display the \fBkz(1)\fR man page, use \fBkz help kz\fR.
+.sp
+This page can be displayed with \fBkz help help\fR or \fBkz help --help\fR.
 .sp
 Option \fB-u\fR, \fB--usage\fR shows a short usage summary and exits.
 .sp

@@ -17,19 +17,28 @@ kz-help \- toon hulpinformatie over kz
 .YS
 
 .SH BESCHRIJVING
-\fBkz help\fR geeft hulp over kz.
+Als er geen opties en geen \fIOPDRACHT\fR is opgegeven, wordt de samenvatting
+van de kz-opdracht en een lijst van de meest gebruikte kz-opdrachten op de
+standaarduitvoer weergegeven.
 .sp
-Geeft hulp over kz en de beschikbare opdrachten.
+Als de optie \fB--all\fR of \fB-a\fR wordt opgegeven, worden alle beschikbare
+opdrachten weergegeven.
 .sp
-Optie \fB-a\fR, \fB--all\fR toont alle beschikbare kz subopdrachten.
+Als er een opdracht is opgegeven, wordt de relevante manpagina weergegeven.
 .sp
-Optie \fB-h\fR, \fB--help\fR toont een korte beschrijving van de beschikbare
-opties en sluit af.
+Merk op dat \fBkz --help ...\fR identiek is aan \fBkz help ...\fR omdat het
+eerste intern wordt omgezet in het laatste.
 .sp
-Optie \fB-u\fR, \fB--usage\fR toont een korte gebruikssamenvatting en sluit af.
+Om de \fBkz(1)\fR manpagina weer te geven, gebruikt u \fBkz help kz\fR.
+.sp
+Deze pagina kan worden weergegeven met \fBkz help help\fR of
+\fBkz help --help\fR.
+.sp
+Optie \fB-u\fR, \fB--usage\fR toont een korte gebruikssamenvatting van
+\fBkz\fR en sluit af.
 .sp
 Optie \fB-v\fR, \fB--version\fR toont de programmaversie, auteur en copyright
-en sluit af.
+van \fBkz\fR en sluit af.
 .sp
 Als argument \fIOPDRACHT\fR is opgegeven wordt de bijbehorende informatie
 getoond.
