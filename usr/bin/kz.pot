@@ -26,7 +26,8 @@ msgstr ""
 msgid "Install and manage Linux systems"
 msgstr ""
 
-msgid "Usage: kz [-u|--usage] [-v|--version]"
+#: kz:34
+msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
 msgstr ""
 
 #: kz:35
@@ -1709,11 +1710,4 @@ msgstr ""
 #: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:387 kz-post-migrate:71
 #: kz-update:341
 msgid "Complete!"
-msgstr ""
-
-#: kz:34
-msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
-msgstr ""
-
-msgid "          COMMAND [ARGUMENTS] PIPO"
 msgstr ""

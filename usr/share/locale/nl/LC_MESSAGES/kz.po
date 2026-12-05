@@ -25,8 +25,9 @@ msgstr ""
 msgid "Install and manage Linux systems"
 msgstr "Installeer en beheer Linux-systemen"
 
-msgid "Usage: kz [-u|--usage] [-v|--version]"
-msgstr "Gebruik: kz [-u|--usage] [-v|--version]"
+#: kz:34
+msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
+msgstr "Gebruik: kz [-h|--help] [-u|--usage] [-v|--version]"
 
 #: kz:35
 msgid "          COMMAND [ARGUMENTS]"
@@ -1783,14 +1784,3 @@ msgstr "Voer de opdracht nmcli uit waarvoor root-rechten nodig zijn"
 #: kz-update:341
 msgid "Complete!"
 msgstr "Klaar!"
-
-#: kz:34
-#, fuzzy
-#| msgid "Usage: kz dev [-h|--help] [-u|--usage] [-v|--version]"
-msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
-msgstr "Gebruik: kz dev [-h|--help] [-u|--usage] [-v|--version]"
-
-#, fuzzy
-#| msgid "          COMMAND [ARGUMENTS]"
-msgid "          COMMAND [ARGUMENTS] PIPO"
-msgstr "            OPDRACHT [ARGUMENTEN]"
