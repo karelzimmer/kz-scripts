@@ -26,11 +26,11 @@ msgstr ""
 msgid "Install and manage Linux systems"
 msgstr ""
 
-#: kz:34 kz-help:28 kz-help:39
+#: kz:34 kz-help:28 kz-help:33
 msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
 msgstr ""
 
-#: kz:35 kz-help:29 kz-help:40
+#: kz:35 kz-help:29 kz-help:34
 msgid "          COMMAND [ARGUMENTS]"
 msgstr ""
 
@@ -45,7 +45,7 @@ msgid "Program {} has been interrupted."
 msgstr ""
 
 #: kz:144 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
-#: kz-dev:123 kz-help:145 kz-install:227 kz-menu:173 kz-restore:149
+#: kz-dev:123 kz-help:139 kz-install:227 kz-menu:173 kz-restore:149
 #: kz-setup:254 kz-update:132 kz-wifi:138
 msgid "internal error"
 msgstr ""
@@ -56,20 +56,17 @@ msgid "Options:"
 msgstr ""
 
 #: kz-backup:43 kz-build:38 kz-check:35 kz-deploy:38 kz-desktop:47 kz-dev:42
-#: kz-help:33 kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49 kz-update:41
-#: kz-wifi:48
+#: kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49 kz-update:41 kz-wifi:48
 msgid "  -h, --help     Show this help text"
 msgstr ""
 
 #: kz-backup:47 kz-build:39 kz-check:36 kz-deploy:39 kz-desktop:50 kz-dev:43
-#: kz-help:34 kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54 kz-update:42
-#: kz-wifi:50
+#: kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54 kz-update:42 kz-wifi:50
 msgid "  -u, --usage    Show a short usage summary"
 msgstr ""
 
 #: kz-backup:48 kz-build:40 kz-check:37 kz-deploy:40 kz-desktop:51 kz-dev:44
-#: kz-help:35 kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55 kz-update:43
-#: kz-wifi:51
+#: kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55 kz-update:43 kz-wifi:51
 msgid "  -v, --version  Show program version"
 msgstr ""
 
@@ -828,83 +825,83 @@ msgstr ""
 msgid "Display help information about kz"
 msgstr ""
 
-#: kz-help:42
+#: kz-help:36
 msgid "These are common kz commands:"
 msgstr ""
 
-#: kz-help:43 kz-help:110
+#: kz-help:37 kz-help:104
 msgid "  backup         Make a backup copy of the Home folder"
 msgstr ""
 
-#: kz-help:44 kz-help:111
+#: kz-help:38 kz-help:105
 msgid "  install        Install apps and change system settings"
 msgstr ""
 
-#: kz-help:45 kz-help:112
+#: kz-help:39 kz-help:106
 msgid "  menu           Execute the kz commands through a menu"
 msgstr ""
 
-#: kz-help:46 kz-help:113
+#: kz-help:40 kz-help:107
 msgid "  restore        Restore a backup copy of the Home folder"
 msgstr ""
 
-#: kz-help:47 kz-help:114
+#: kz-help:41 kz-help:108
 msgid "  setup          Set up apps and change user settings"
 msgstr ""
 
-#: kz-help:48 kz-help:115
+#: kz-help:42 kz-help:109
 msgid "  wifi           Show WiFi details"
 msgstr ""
 
-#: kz-help:50
+#: kz-help:44
 msgid "Type 'kz help --all' to list all available kz subcommands."
 msgstr ""
 
-#: kz-help:51 kz-help:107
+#: kz-help:45 kz-help:101
 msgid "Type 'kz help COMMAND' to read about a specific kz subcommand."
 msgstr ""
 
-#: kz-help:52
+#: kz-help:46
 msgid "Type 'kz help kz' for an overview of the system."
 msgstr ""
 
-#: kz-help:109
+#: kz-help:103
 msgid "Main kz commands (porcelain)"
 msgstr ""
 
-#: kz-help:117
+#: kz-help:111
 msgid "Low-level kz commands (plumbing)"
 msgstr ""
 
-#: kz-help:118
+#: kz-help:112
 msgid "  build          Build website and kz packages"
 msgstr ""
 
-#: kz-help:119
+#: kz-help:113
 msgid "  check          Check scripts and website"
 msgstr ""
 
-#: kz-help:120
+#: kz-help:114
 msgid "  deploy         Distribute website and kz packages"
 msgstr ""
 
-#: kz-help:121
+#: kz-help:115
 msgid "  desktop        Change the GNOME-based desktop"
 msgstr ""
 
-#: kz-help:122
+#: kz-help:116
 msgid "  dev            Set up a development environment"
 msgstr ""
 
-#: kz-help:123
+#: kz-help:117
 msgid "  get            Download and install package kz"
 msgstr ""
 
-#: kz-help:124
+#: kz-help:118
 msgid "  update         Update and cleanup the system"
 msgstr ""
 
-#: kz-help:125
+#: kz-help:119
 msgid "  post-migrate   Remove Windows-specific files after migrating to Linux"
 msgstr ""
 
