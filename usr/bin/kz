@@ -128,10 +128,11 @@ def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str,
             # kz -h|--help -> kz-help
             return '-help'
         elif opt in ('-u', '--usage'):
+            # kz -u|--usage -> kz-help --usage
             return '-help --usage'
         elif opt in ('-v', '--version'):
-            kz.process_option_version(PROGRAM_NAME, PROGRAM_DESC)
-            kz.term(PROGRAM_NAME, 0)
+            # kz -v|--version -> kz-help --version
+            return '-help --version'
         else:
             text = f"{PROGRAM_NAME}: getopt: {_('internal error')}"
             kz.errmsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
