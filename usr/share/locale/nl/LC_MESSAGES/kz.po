@@ -28,24 +28,21 @@ msgstr "Installeer en beheer Linux-systemen"
 msgid "Usage: kz [-u|--usage] [-v|--version]"
 msgstr "Gebruik: kz [-u|--usage] [-v|--version]"
 
+#: kz:35
 msgid "          COMMAND [ARGUMENTS]"
 msgstr "            OPDRACHT [ARGUMENTEN]"
 
-#: kz:77
+#: kz:75
 msgid "command does not exist"
 msgstr "opdracht bestaat niet"
 
-#: kz:93
-msgid "command is required"
-msgstr "opdracht is vereist"
-
-#: kz:102 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
+#: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
 #: kz-update:81 kz-update:323
 msgid "Program {} has been interrupted."
 msgstr "Programma {} is onderbroken."
 
-#: kz:155 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
+#: kz:144 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
 #: kz-dev:123 kz-help:146 kz-install:227 kz-menu:173 kz-restore:149
 #: kz-setup:254 kz-update:132 kz-wifi:138
 msgid "internal error"
@@ -1787,13 +1784,12 @@ msgstr "Voer de opdracht nmcli uit waarvoor root-rechten nodig zijn"
 msgid "Complete!"
 msgstr "Klaar!"
 
-#: kz:35
+#: kz:34
 #, fuzzy
 #| msgid "Usage: kz dev [-h|--help] [-u|--usage] [-v|--version]"
 msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
 msgstr "Gebruik: kz dev [-h|--help] [-u|--usage] [-v|--version]"
 
-#: kz:36
 #, fuzzy
 #| msgid "          COMMAND [ARGUMENTS]"
 msgid "          COMMAND [ARGUMENTS] PIPO"
