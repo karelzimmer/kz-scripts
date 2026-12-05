@@ -25,20 +25,19 @@ readonly PROGRAM_DESC
 readonly PROGRAM_LOGS="systemd-cat --identifier=$PROGRAM_NAME --priority=info"
 
 USAGE="\
-$(gettext 'Usage: kz [-a|--all] [-h|--help] [-u|--usage] [-v|--version]')
-$(gettext '          [COMMAND]')
+$(gettext 'Usage: kz [-h|--help] [-u|--usage] [-v|--version]')
+$(gettext '          COMMAND [ARGUMENTS]')
 
 $PROGRAM_DESC.
 
-$(gettext '  -a, --all      Show all available kz subcommands')
 $(gettext '  -h, --help     Show this help text')
 $(gettext '  -u, --usage    Show a short usage summary')
 $(gettext '  -v, --version  Show program version')"
 readonly USAGE
 
 HELP="\
-$(gettext 'Usage: kz [-a|--all] [-h|--help] [-u|--usage] [-v|--version]')
-$(gettext '          [COMMAND]')
+$(gettext 'Usage: kz [-h|--help] [-u|--usage] [-v|--version]')
+$(gettext '          COMMAND [ARGUMENTS]')
 
 $(gettext 'These are common kz commands:')
 $(gettext '  backup         Make a backup copy of the Home folder')
