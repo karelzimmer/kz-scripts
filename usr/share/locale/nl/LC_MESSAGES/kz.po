@@ -25,14 +25,6 @@ msgstr ""
 msgid "Install and manage Linux systems"
 msgstr "Installeer en beheer Linux-systemen"
 
-#: kz-help:28 kz-help:33
-msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
-msgstr "Gebruik: kz [-h|--help] [-u|--usage] [-v|--version]"
-
-#: kz-help:29 kz-help:34
-msgid "          COMMAND [ARGUMENTS]"
-msgstr "            OPDRACHT [ARGUMENTEN]"
-
 #: kz:68
 msgid "is not a kz command. See 'kz --help'."
 msgstr "is geen kz-opdracht. Zie 'kz --help'."
@@ -844,6 +836,14 @@ msgstr "Checklist installatie is te vinden op https://karelzimmer.nl/nl."
 #: kz-help:23
 msgid "Display help information about kz"
 msgstr "Toon helpinformatie over kz"
+
+#: kz-help:28 kz-help:33
+msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
+msgstr "Gebruik: kz [-h|--help] [-u|--usage] [-v|--version]"
+
+#: kz-help:29 kz-help:34
+msgid "          COMMAND [ARGUMENTS]"
+msgstr "            OPDRACHT [ARGUMENTEN]"
 
 #: kz-help:36
 msgid "These are common kz commands:"

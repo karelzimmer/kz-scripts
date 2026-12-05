@@ -26,14 +26,6 @@ msgstr ""
 msgid "Install and manage Linux systems"
 msgstr ""
 
-#: kz-help:28 kz-help:33
-msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
-msgstr ""
-
-#: kz-help:29 kz-help:34
-msgid "          COMMAND [ARGUMENTS]"
-msgstr ""
-
 #: kz:68
 msgid "is not a kz command. See 'kz --help'."
 msgstr ""
@@ -823,6 +815,14 @@ msgstr ""
 
 #: kz-help:23
 msgid "Display help information about kz"
+msgstr ""
+
+#: kz-help:28 kz-help:33
+msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
+msgstr ""
+
+#: kz-help:29 kz-help:34
+msgid "          COMMAND [ARGUMENTS]"
 msgstr ""
 
 #: kz-help:36
