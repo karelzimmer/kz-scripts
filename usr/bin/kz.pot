@@ -26,7 +26,6 @@ msgstr ""
 msgid "Install and manage Linux systems"
 msgstr ""
 
-#: kz:34
 msgid "Usage: kz [-u|--usage] [-v|--version]"
 msgstr ""
 
@@ -34,21 +33,21 @@ msgstr ""
 msgid "          COMMAND [ARGUMENTS]"
 msgstr ""
 
-#: kz:78
+#: kz:76
 msgid "command does not exist"
 msgstr ""
 
-#: kz:87
+#: kz:92
 msgid "command is required"
 msgstr ""
 
-#: kz:96 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
+#: kz:101 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
 #: kz-update:81 kz-update:323
 msgid "Program {} has been interrupted."
 msgstr ""
 
-#: kz:142 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
+#: kz:154 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
 #: kz-dev:123 kz-help:146 kz-install:227 kz-menu:173 kz-restore:149
 #: kz-setup:254 kz-update:132 kz-wifi:138
 msgid "internal error"
@@ -1714,4 +1713,8 @@ msgstr ""
 #: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:387 kz-post-migrate:71
 #: kz-update:341
 msgid "Complete!"
+msgstr ""
+
+#: kz:34
+msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
 msgstr ""
