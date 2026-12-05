@@ -29,25 +29,24 @@ msgstr ""
 msgid "Usage: kz [-u|--usage] [-v|--version]"
 msgstr ""
 
-#: kz:35
 msgid "          COMMAND [ARGUMENTS]"
 msgstr ""
 
-#: kz:76
+#: kz:77
 msgid "command does not exist"
 msgstr ""
 
-#: kz:92
+#: kz:93
 msgid "command is required"
 msgstr ""
 
-#: kz:101 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
+#: kz:102 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
 #: kz-update:81 kz-update:323
 msgid "Program {} has been interrupted."
 msgstr ""
 
-#: kz:154 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
+#: kz:155 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
 #: kz-dev:123 kz-help:146 kz-install:227 kz-menu:173 kz-restore:149
 #: kz-setup:254 kz-update:132 kz-wifi:138
 msgid "internal error"
@@ -1715,6 +1714,10 @@ msgstr ""
 msgid "Complete!"
 msgstr ""
 
-#: kz:34
+#: kz:35
 msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
+msgstr ""
+
+#: kz:36
+msgid "          COMMAND [ARGUMENTS] PIPO"
 msgstr ""

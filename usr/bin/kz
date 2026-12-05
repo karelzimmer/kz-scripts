@@ -30,9 +30,10 @@ _ = gettext.gettext
 PROGRAM_NAME: str = 'kz'
 PROGRAM_DESC: str = _('Install and manage Linux systems')
 
+#FIXME: switch naar kz-help --help, ook kz --usage -> kz-help --usage :-)
 USAGE_LINES: list[str] = [
     _('Usage: kz [-h|--help] [-u|--usage] [-v|--version]'),
-    _('          COMMAND [ARGUMENTS]'),
+    _('          COMMAND [ARGUMENTS] PIPO'),
     ]
 USAGE: str = '\n'.join(USAGE_LINES)
 del USAGE_LINES
@@ -147,9 +148,9 @@ def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
         if opt in ('-h', '--help'):
             subcmd = '-help'
         elif opt in ('-u', '--usage'):
-            kz.process_option_usage(PROGRAM_NAME, PROGRAM_DESC, USAGE)
+            subcmd = '-help --usage'
         elif opt in ('-v', '--version'):
-            kz.process_option_version(PROGRAM_NAME, PROGRAM_DESC)
+            subcmd = '-help --version'
         else:
             text = f"{PROGRAM_NAME}: getopt: {_('internal error')}"
             kz.errmsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
