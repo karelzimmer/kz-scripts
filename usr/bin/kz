@@ -81,7 +81,7 @@ def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> None:
             # Build kz-COMMAND ARGUMENTS.
             cmd += f' {sys.argv[arg_num]}'
 
-    # FIXME: switch naar kz-help --help
+    # FIXME: switch naar kz-help --help, ook kz --usage -> kz-help --usage :-)
     # if cmd == '/usr/bin/kz':
     #     text = f"{PROGRAM_NAME}: {_('command is required')}\n{USAGE}"
     #     kz.infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
