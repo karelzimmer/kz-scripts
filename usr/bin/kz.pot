@@ -35,7 +35,7 @@ msgid "          COMMAND [ARGUMENTS]"
 msgstr ""
 
 #: kz:75
-msgid "command does not exist"
+msgid "is not a kz command. See 'kz --help'."
 msgstr ""
 
 #: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205

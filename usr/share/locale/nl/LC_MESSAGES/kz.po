@@ -34,8 +34,8 @@ msgid "          COMMAND [ARGUMENTS]"
 msgstr "            OPDRACHT [ARGUMENTEN]"
 
 #: kz:75
-msgid "command does not exist"
-msgstr "opdracht bestaat niet"
+msgid "is not a kz command. See 'kz --help'."
+msgstr "is geen kz-opdracht. Zie 'kz --help'."
 
 #: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
