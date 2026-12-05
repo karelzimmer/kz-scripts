@@ -123,10 +123,14 @@ Linux")"
                 exit 0
                 ;;
             -h | --help )
-                kz.process_option_help
+                UI_MODE='cli'
+                kz.infomsg "$HELP"
+                exit 0
                 ;;
             -u | --usage )
-                kz.process_option_usage
+                UI_MODE='cli'
+                kz.infomsg "$USAGE"
+                exit 0
                 ;;
             -v | --version )
                 kz.process_option_version

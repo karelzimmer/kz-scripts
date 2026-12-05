@@ -30,13 +30,6 @@ _ = gettext.gettext
 PROGRAM_NAME: str = 'kz'
 PROGRAM_DESC: str = _('Install and manage Linux systems')
 
-USAGE_LINES: list[str] = [
-    _('Usage: kz [-h|--help] [-u|--usage] [-v|--version]'),
-    _('          COMMAND [ARGUMENTS]'),
-    ]
-USAGE: str = '\n'.join(USAGE_LINES)
-del USAGE_LINES
-
 OPTIONS_SHORT: str = 'huv'
 OPTIONS_LONG: list[str] = ['help', 'usage', 'version']
 
@@ -50,7 +43,7 @@ OPTIONS_LONG: list[str] = ['help', 'usage', 'version']
 # Functions
 # #############################################################################
 
-def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> None:
+def process(PROGRAM_NAME: str, PROGRAM_DESC: str) -> None:
     """
     This function performs the script actions.
     """
@@ -65,7 +58,7 @@ def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> None:
         if arg_num == 1:
             if sys.argv[arg_num].startswith('-'):
                 # kz -h|--help -> kz-help
-                cmd += check_input(PROGRAM_NAME, PROGRAM_DESC, USAGE)
+                cmd += check_input(PROGRAM_NAME, PROGRAM_DESC)
             else:
                 # Build kz-COMMAND and check if kz-COMMAND exists.
                 cmd += f'-{sys.argv[arg_num]}'
@@ -100,7 +93,7 @@ def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> None:
         term(PROGRAM_NAME)
 
 
-def check_input(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> str:
+def check_input(PROGRAM_NAME: str, PROGRAM_DESC: str) -> str:
     """
     This function checks the script input.
     """
@@ -114,15 +107,15 @@ def check_input(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> str:
         opts, args = getopt.gnu_getopt(sys.argv[1:], OPTIONS_SHORT,
                                        OPTIONS_LONG)
     except getopt.error as err:
-        text = f'{program_name}: {err}\n{USAGE}'
+        text = f'{program_name}: {err}'
         kz.infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
-        kz.term(PROGRAM_NAME, 1)
+        return '-help --usage'
 
     # kz -h|--help -> kz-help
-    return process_options(PROGRAM_NAME, PROGRAM_DESC, USAGE, opts, args)
+    return process_options(PROGRAM_NAME, PROGRAM_DESC, opts, args)
 
 
-def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
+def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str,
                     opts: list[tuple[str, str]], args: list[str]) -> str:
     """
     This function handles the script options and arguments.
@@ -135,8 +128,7 @@ def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
             # kz -h|--help -> kz-help
             return '-help'
         elif opt in ('-u', '--usage'):
-            kz.process_option_usage(PROGRAM_NAME, PROGRAM_DESC, USAGE)
-            kz.term(PROGRAM_NAME, 0)
+            return '-help --usage'
         elif opt in ('-v', '--version'):
             kz.process_option_version(PROGRAM_NAME, PROGRAM_DESC)
             kz.term(PROGRAM_NAME, 0)
@@ -163,5 +155,5 @@ def term(PROGRAM_NAME: str) -> None:
 # #############################################################################
 
 kz.init(PROGRAM_NAME)
-process(PROGRAM_NAME, PROGRAM_DESC, USAGE)
+process(PROGRAM_NAME, PROGRAM_DESC)
 term(PROGRAM_NAME)
