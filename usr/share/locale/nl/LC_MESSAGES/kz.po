@@ -144,7 +144,7 @@ msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 "Ondersteunde Linux-bestandssystemen zijn bijvoorbeeld ext4, XFS of Btrfs."
 
-#: kz-backup:242 kz-backup:885 kz-desktop:290 kz-install:1022 kz-install:1076
+#: kz-backup:242 kz-backup:885 kz-desktop:290 kz-install:1023 kz-install:1077
 #: kz-menu:357 kz-menu:557 kz-restore:322 kz-restore:698 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
@@ -349,7 +349,7 @@ msgstr "Back-up voorbereiden (dit kan even duren)"
 msgid "Writing data from memory (this may take a while)"
 msgstr "Gegevens uit geheugen wegschrijven (dit kan even duren)"
 
-#: kz-backup:857 kz-install:1047 kz-restore:670 kz-setup:960
+#: kz-backup:857 kz-install:1048 kz-restore:670 kz-setup:960
 msgid "Error messages"
 msgstr "Foutmeldingen"
 
@@ -374,12 +374,12 @@ msgstr "sommige bestanden zijn mogelijk niet leesbaar of veranderbaar, of"
 msgid "is there not enough space on $TARGET."
 msgstr "is er te weinig ruimte op $TARGET."
 
-#: kz-backup:839 kz-backup:865 kz-install:1051 kz-restore:651 kz-restore:678
+#: kz-backup:839 kz-backup:865 kz-install:1052 kz-restore:651 kz-restore:678
 #: kz-setup:964
 msgid "Actions to take:"
 msgstr "Te nemen acties:"
 
-#: kz-backup:866 kz-install:1052 kz-restore:679 kz-setup:965
+#: kz-backup:866 kz-install:1053 kz-restore:679 kz-setup:965
 msgid "Check the error messages after this."
 msgstr "Controleer de foutmeldingen hierna."
 
@@ -496,7 +496,7 @@ msgstr "Bouw RPM-pakket..."
 msgid "Install Debian package (this may take a while)..."
 msgstr "Installeer Debian-pakket (dit kan even duren)..."
 
-#: kz-build:646 kz-get:214
+#: kz-build:646 kz-get:215
 msgid "Please note: the development version of the kz package is installed"
 msgstr "Let op: de ontwikkelingsversie van het kz-pakket is geïnstalleerd"
 
@@ -652,7 +652,7 @@ msgstr "Typ '$program_name --help' voor meer informatie."
 msgid "kz version 4.2.1 (built $build_id)."
 msgstr "kz versie 4.2.1 (gebouwd $build_id)."
 
-#: kz_common.sh:306 kz-get:241
+#: kz_common.sh:306 kz-get:242
 #, sh-format
 msgid "Program $PROGRAM_NAME encountered an error."
 msgstr "In programma $PROGRAM_NAME is een fout opgetreden."
@@ -821,23 +821,23 @@ msgstr ""
 "Om de ontwikkelomgeving volledig in te stellen, voert u het volgende "
 "commando uit:"
 
-#: kz-get:103 kz-install:764
+#: kz-get:104 kz-install:765
 msgid "Already performed by the administrator."
 msgstr "Reeds uitgevoerd door de systeembeheerder."
 
-#: kz-get:219
+#: kz-get:220
 msgid "Package kz has been successfully installed."
 msgstr "Pakket kz is succesvol geïnstalleerd."
 
-#: kz-get:221
+#: kz-get:222
 msgid "Now follow the steps as described in the Checklist installation."
 msgstr "Volg nu de stappen zoals beschreven in de Checklist installatie."
 
-#: kz-get:227
+#: kz-get:228
 msgid "Type 'exit' to close this window."
 msgstr "Typ 'exit' om dit venster te sluiten."
 
-#: kz-get:223 kz-menu:345
+#: kz-get:224 kz-menu:345
 msgid "Checklist installation can be found on https://karelzimmer.nl/en."
 msgstr "Checklist installatie is te vinden op https://karelzimmer.nl/nl."
 
@@ -1073,7 +1073,7 @@ msgid "Use \"kz install --browse\" to view all commands and information."
 msgstr ""
 "Gebruik \"kz install --browse\" om alle opdrachten en informatie te bekijken."
 
-#: kz-install:489 kz-install:799 kz-menu:79 kz-install.desktop:10
+#: kz-install:489 kz-install:800 kz-menu:79 kz-install.desktop:10
 #: nl.karelzimmer.kz-install.policy:21
 msgid "Install apps"
 msgstr "Apps installeren"
@@ -1082,7 +1082,7 @@ msgstr "Apps installeren"
 msgid "Select apps to install"
 msgstr "Selecteer apps om te installeren"
 
-#: kz-install:492 kz-install:802
+#: kz-install:492 kz-install:803
 msgid "Remove apps"
 msgstr "Apps verwijderen"
 
@@ -1125,57 +1125,57 @@ msgstr "App '$app_argument' niet gevonden."
 msgid "Selected commands and information"
 msgstr "Geselecteerde opdrachten en informatie"
 
-#: kz-install:786 kz-setup:748
+#: kz-install:787 kz-setup:748
 msgid "No commands to execute."
 msgstr "Geen opdrachten om uit te voeren."
 
-#: kz-install:800 kz-menu:55
+#: kz-install:801 kz-menu:55
 msgid "Prepare installation"
 msgstr "Installatie voorbereiden"
 
-#: kz-install:803
+#: kz-install:804
 msgid "Prepare removal"
 msgstr "Verwijderen voorbereiden"
 
-#: kz-install:927 nl.karelzimmer.kz-install.policy:22
+#: kz-install:928 nl.karelzimmer.kz-install.policy:22
 msgid "Authentication is required to install apps and change system settings"
 msgstr ""
 "Authenticatie is vereist om apps te installeren en systeeminstellingen te "
 "wijzigen"
 
-#: kz-install:837 kz-setup:794
+#: kz-install:838 kz-setup:794
 msgid "NUM/TOT  APP - DESCRIPTION"
 msgstr "NUM/TOT  APP - BESCHRIJVING"
 
-#: kz-install:838 kz-setup:795
+#: kz-install:839 kz-setup:795
 msgid "         COMMAND..."
 msgstr "         OPDRACHT..."
 
-#: kz-install:911 kz-install:938
+#: kz-install:912 kz-install:939
 msgid "Authentication is required to continue."
 msgstr "Authenticatie is vereist om door te gaan."
 
-#: kz-install:1048
+#: kz-install:1049
 msgid "The installation of the following apps contains errors:"
 msgstr "De installatie van de volgende apps bevat fouten:"
 
-#: kz-install:1055
+#: kz-install:1056
 msgid "Try to install the apps again."
 msgstr "Probeer de apps opnieuw te installeren."
 
-#: kz-install:1057
+#: kz-install:1058
 msgid "Try to remove the apps again."
 msgstr "Probeer de apps opnieuw te verwijderen."
 
-#: kz-install:1004
+#: kz-install:1005
 msgid "Apps install completed."
 msgstr "Apps installeren is voltooid."
 
-#: kz-install:1006 kz-install:1010
+#: kz-install:1007 kz-install:1011
 msgid "Apps remove completed."
 msgstr "Apps verwijderen is voltooid."
 
-#: kz-install:1016
+#: kz-install:1017
 msgid ""
 "The computer will now reboot to finish installing the apps and changing "
 "system settings."

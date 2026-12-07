@@ -142,7 +142,7 @@ msgstr ""
 msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 
-#: kz-backup:242 kz-backup:885 kz-desktop:290 kz-install:1022 kz-install:1076
+#: kz-backup:242 kz-backup:885 kz-desktop:290 kz-install:1023 kz-install:1077
 #: kz-menu:357 kz-menu:557 kz-restore:322 kz-restore:698 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
@@ -343,7 +343,7 @@ msgstr ""
 msgid "Writing data from memory (this may take a while)"
 msgstr ""
 
-#: kz-backup:857 kz-install:1047 kz-restore:670 kz-setup:960
+#: kz-backup:857 kz-install:1048 kz-restore:670 kz-setup:960
 msgid "Error messages"
 msgstr ""
 
@@ -368,12 +368,12 @@ msgstr ""
 msgid "is there not enough space on $TARGET."
 msgstr ""
 
-#: kz-backup:839 kz-backup:865 kz-install:1051 kz-restore:651 kz-restore:678
+#: kz-backup:839 kz-backup:865 kz-install:1052 kz-restore:651 kz-restore:678
 #: kz-setup:964
 msgid "Actions to take:"
 msgstr ""
 
-#: kz-backup:866 kz-install:1052 kz-restore:679 kz-setup:965
+#: kz-backup:866 kz-install:1053 kz-restore:679 kz-setup:965
 msgid "Check the error messages after this."
 msgstr ""
 
@@ -485,7 +485,7 @@ msgstr ""
 msgid "Install Debian package (this may take a while)..."
 msgstr ""
 
-#: kz-build:646 kz-get:214
+#: kz-build:646 kz-get:215
 msgid "Please note: the development version of the kz package is installed"
 msgstr ""
 
@@ -634,7 +634,7 @@ msgstr ""
 msgid "kz version 4.2.1 (built $build_id)."
 msgstr ""
 
-#: kz_common.sh:306 kz-get:241
+#: kz_common.sh:306 kz-get:242
 #, sh-format
 msgid "Program $PROGRAM_NAME encountered an error."
 msgstr ""
@@ -801,23 +801,23 @@ msgstr ""
 msgid "To complete the set up of the development environment, please run:"
 msgstr ""
 
-#: kz-get:103 kz-install:764
+#: kz-get:104 kz-install:765
 msgid "Already performed by the administrator."
 msgstr ""
 
-#: kz-get:219
+#: kz-get:220
 msgid "Package kz has been successfully installed."
 msgstr ""
 
-#: kz-get:221
+#: kz-get:222
 msgid "Now follow the steps as described in the Checklist installation."
 msgstr ""
 
-#: kz-get:227
+#: kz-get:228
 msgid "Type 'exit' to close this window."
 msgstr ""
 
-#: kz-get:223 kz-menu:345
+#: kz-get:224 kz-menu:345
 msgid "Checklist installation can be found on https://karelzimmer.nl/en."
 msgstr ""
 
@@ -1034,7 +1034,7 @@ msgstr ""
 msgid "Use \"kz install --browse\" to view all commands and information."
 msgstr ""
 
-#: kz-install:489 kz-install:799 kz-menu:79 kz-install.desktop:10
+#: kz-install:489 kz-install:800 kz-menu:79 kz-install.desktop:10
 #: nl.karelzimmer.kz-install.policy:21
 msgid "Install apps"
 msgstr ""
@@ -1043,7 +1043,7 @@ msgstr ""
 msgid "Select apps to install"
 msgstr ""
 
-#: kz-install:492 kz-install:802
+#: kz-install:492 kz-install:803
 msgid "Remove apps"
 msgstr ""
 
@@ -1083,55 +1083,55 @@ msgstr ""
 msgid "Selected commands and information"
 msgstr ""
 
-#: kz-install:786 kz-setup:748
+#: kz-install:787 kz-setup:748
 msgid "No commands to execute."
 msgstr ""
 
-#: kz-install:800 kz-menu:55
+#: kz-install:801 kz-menu:55
 msgid "Prepare installation"
 msgstr ""
 
-#: kz-install:803
+#: kz-install:804
 msgid "Prepare removal"
 msgstr ""
 
-#: kz-install:927 nl.karelzimmer.kz-install.policy:22
+#: kz-install:928 nl.karelzimmer.kz-install.policy:22
 msgid "Authentication is required to install apps and change system settings"
 msgstr ""
 
-#: kz-install:837 kz-setup:794
+#: kz-install:838 kz-setup:794
 msgid "NUM/TOT  APP - DESCRIPTION"
 msgstr ""
 
-#: kz-install:838 kz-setup:795
+#: kz-install:839 kz-setup:795
 msgid "         COMMAND..."
 msgstr ""
 
-#: kz-install:911 kz-install:938
+#: kz-install:912 kz-install:939
 msgid "Authentication is required to continue."
 msgstr ""
 
-#: kz-install:1048
+#: kz-install:1049
 msgid "The installation of the following apps contains errors:"
 msgstr ""
 
-#: kz-install:1055
+#: kz-install:1056
 msgid "Try to install the apps again."
 msgstr ""
 
-#: kz-install:1057
+#: kz-install:1058
 msgid "Try to remove the apps again."
 msgstr ""
 
-#: kz-install:1004
+#: kz-install:1005
 msgid "Apps install completed."
 msgstr ""
 
-#: kz-install:1006 kz-install:1010
+#: kz-install:1007 kz-install:1011
 msgid "Apps remove completed."
 msgstr ""
 
-#: kz-install:1016
+#: kz-install:1017
 msgid ""
 "The computer will now reboot to finish installing the apps and changing "
 "system settings."
