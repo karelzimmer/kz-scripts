@@ -210,7 +210,9 @@ $USAGE"
 process_option_addaft () {
     if [[ $favorite_apps = '@as []' ]]; then
         gsettings set org.gnome.shell favorite-apps "['$desktopfile']"
-    elif ! printf '%s' "$favorite_apps" | grep --quiet --regexp="$desktopfile"
+    elif ! grep --quiet --regexp="$desktopfile" < <(
+                                                printf '%s' "$favorite_apps"
+                                                )
     then
         gsettings set org.gnome.shell favorite-apps "$(
             printf '%s' "$favorite_apps" |
@@ -224,7 +226,9 @@ process_option_addaft () {
 process_option_addbef () {
     if [[ $favorite_apps = '@as []' ]]; then
         gsettings set org.gnome.shell favorite-apps "['$desktopfile']"
-    elif ! printf '%s' "$favorite_apps" | grep --quiet --regexp="$desktopfile"
+    elif ! grep --quiet --regexp="$desktopfile" < <(
+                                                printf '%s' "$favorite_apps"
+                                                )
     then
         gsettings set org.gnome.shell favorite-apps "['$desktopfile', $(
                 printf '%s' "$favorite_apps" | cut --delimiter='[' --fields=2
