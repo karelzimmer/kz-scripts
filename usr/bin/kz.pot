@@ -142,7 +142,7 @@ msgstr ""
 msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 
-#: kz-backup:242 kz-backup:885 kz-desktop:290 kz-install:1023 kz-install:1077
+#: kz-backup:242 kz-backup:885 kz-desktop:294 kz-install:1023 kz-install:1077
 #: kz-menu:357 kz-menu:557 kz-restore:322 kz-restore:698 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
@@ -744,32 +744,32 @@ msgstr ""
 msgid "No GNOME session found."
 msgstr ""
 
-#: kz-desktop:256
+#: kz-desktop:260
 msgid "Favorite apps:"
 msgstr ""
 
-#: kz-desktop:287
+#: kz-desktop:291
 msgid "Now make the change in the desktop environment."
 msgstr ""
 
-#: kz-desktop:313
+#: kz-desktop:317
 #, sh-format
 msgid "Config database content captured ($fase)."
 msgstr ""
 
-#: kz-desktop:325
+#: kz-desktop:329
 msgid "CHANGEs in the configuration database,"
 msgstr ""
 
-#: kz-desktop:326
+#: kz-desktop:330
 msgid "< is the old setting (A),"
 msgstr ""
 
-#: kz-desktop:327
+#: kz-desktop:331
 msgid "> is the new setting (B):"
 msgstr ""
 
-#: kz-desktop:330
+#: kz-desktop:334
 msgid "Use \"gsettings set CHANGE\" for changes."
 msgstr ""
 

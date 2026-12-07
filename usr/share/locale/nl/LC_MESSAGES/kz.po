@@ -144,7 +144,7 @@ msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 "Ondersteunde Linux-bestandssystemen zijn bijvoorbeeld ext4, XFS of Btrfs."
 
-#: kz-backup:242 kz-backup:885 kz-desktop:290 kz-install:1023 kz-install:1077
+#: kz-backup:242 kz-backup:885 kz-desktop:294 kz-install:1023 kz-install:1077
 #: kz-menu:357 kz-menu:557 kz-restore:322 kz-restore:698 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
@@ -762,32 +762,32 @@ msgstr "  -r, --reset    Stel favorieten in op standaardwaarden"
 msgid "No GNOME session found."
 msgstr "Geen GNOME-sessie gevonden."
 
-#: kz-desktop:256
+#: kz-desktop:260
 msgid "Favorite apps:"
 msgstr "Favorieten:"
 
-#: kz-desktop:287
+#: kz-desktop:291
 msgid "Now make the change in the desktop environment."
 msgstr "Voer nu de wijziging uit in de desktopomgeving."
 
-#: kz-desktop:313
+#: kz-desktop:317
 #, sh-format
 msgid "Config database content captured ($fase)."
 msgstr "Inhoud configuratiedatabase vastgelegd ($fase)."
 
-#: kz-desktop:325
+#: kz-desktop:329
 msgid "CHANGEs in the configuration database,"
 msgstr "WIJZIGINGen in de configuratiedatabase,"
 
-#: kz-desktop:326
+#: kz-desktop:330
 msgid "< is the old setting (A),"
 msgstr "< is de oude   instelling (A),"
 
-#: kz-desktop:327
+#: kz-desktop:331
 msgid "> is the new setting (B):"
 msgstr "> is de nieuwe instelling (B):"
 
-#: kz-desktop:330
+#: kz-desktop:334
 msgid "Use \"gsettings set CHANGE\" for changes."
 msgstr "Gebruik \"gsettings set WIJZIGING\" bij wijzigingen."
 
