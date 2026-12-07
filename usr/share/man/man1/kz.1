@@ -9,7 +9,7 @@
 .ad l
 
 .SH NAME
-kz \- Execute the kz command
+kz \- install and manage Linux systems
 
 .SH SYNOPSIS
 .SY kz
@@ -30,10 +30,14 @@ and is most used), Cinnamon (looks like the widely used Windows and Linux
 Mint), and LXQt (looks like Windows and is suitable for less powerful
 computers).
 .sp
-Option \fB-h\fR, \fB--help\fR shows a short description of the available
-options and exits.
+Option \fB-h\fR, \fB--help\fR prints the synopsis and a list of the most
+commonly used commands.
 .sp
-Use option \fB-l\fR, \fB--list\fR for a list of available commands.
+If a kz command is named this option will bring up the manual page for that
+command.
+.sp
+See \fBkz-help(1)\fR for more information, because \fBkz --help ...\fR  is
+converted internally into \fBkz help ....\fR.
 .sp
 Option \fB-u\fR, \fB--usage\fR shows a short usage summary and exits.
 .sp
@@ -43,16 +47,13 @@ copyright, and exits.
 .SH OPTIONS
 .TP
 \fB-h\fR, \fB--help\fR
-Show a short description of the available options.
-.TP
-\fB-l\fR, \fB--list\fR
-Show the available commands.
+Prints the synopsis and a list of the most commonly used commands.
 .TP
 \fB-u\fR, \fB--usage\fR
-Show the available options.
+Show a short usage summary and exits.
 .TP
 \fB-v\fR, \fB--version\fR
-Show the version, author, and copyright.
+Show the version, author, and copyright, and exits.
 
 .SH KZ COMMANDS
 \fBkz\fR's commands are divided into high-level commands ("porcelain") and
@@ -104,23 +105,11 @@ Set up a development environment.
 \fBkz-get\fR(1)
 Download and install package kz.
 .TP
-\fBkz-update\fR(1)
-Update and cleanup the system.
-.TP
 \fBkz-post-migrate\fR(1)
 Remove Windows-specific files after migrating to Linux.
 .TP
-\fBgitclone\fR
-Git clone of all public remote repos in the home directory.
-.TP
-\fBgitclone\fR
-Git clone of all public remote repos in the home directory.
-.TP
-\fBgitpull\fR
-Git pull (or git clone) of all public remote repos in the home directory.
-.TP
-\fBgitstatus\fR
-Git status of all local branches in the home directory.
+\fBkz-update\fR(1)
+Update and cleanup the system.
 
 
 .SH EXIT STATUS

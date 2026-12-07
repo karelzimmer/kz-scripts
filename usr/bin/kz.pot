@@ -23,93 +23,51 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: kz:31
-msgid "Execute the kz command"
+msgid "Install and manage Linux systems"
 msgstr ""
 
-#: kz:34 kz-help:28
-msgid "Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]"
+#: kz:34 kz-help:33
+msgid "Usage: kz [-h|--help] [-u|--usage] [-v|--version]"
 msgstr ""
 
-#: kz:35
+#: kz:35 kz-help:34
 msgid "          COMMAND [ARGUMENTS]"
 msgstr ""
 
-#: kz:41
-msgid "Usage: kz [OPTIONS] COMMAND [ARGUMENTS]"
+#: kz:75
+msgid "is not a kz command. See 'kz --help'."
 msgstr ""
 
-#: kz:45 kz-backup:37 kz-build:36 kz-check:34 kz-deploy:36 kz-desktop:37
-#: kz-dev:41 kz-help:36 kz-install:39 kz-menu:35 kz-restore:37 kz-setup:39
-#: kz-update:40 kz-wifi:45
-msgid "Options:"
-msgstr ""
-
-#: kz:47
-msgid "  -l, --list     Show available commands"
-msgstr ""
-
-#: kz:46 kz-backup:43 kz-build:38 kz-check:35 kz-deploy:38 kz-desktop:47
-#: kz-dev:42 kz-help:38 kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49
-#: kz-update:41 kz-wifi:48
-msgid "  -h, --help     Show this help text"
-msgstr ""
-
-#: kz:48 kz-backup:47 kz-build:39 kz-check:36 kz-deploy:39 kz-desktop:50
-#: kz-dev:43 kz-help:39 kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54
-#: kz-update:42 kz-wifi:50
-msgid "  -u, --usage    Show a short usage summary"
-msgstr ""
-
-#: kz:49 kz-backup:48 kz-build:40 kz-check:37 kz-deploy:40 kz-desktop:51
-#: kz-dev:44 kz-help:40 kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55
-#: kz-update:43 kz-wifi:51
-msgid "  -v, --version  Show program version"
-msgstr ""
-
-#: kz:51 kz-help:42 kz-install:57 kz-setup:57
-msgid "Arguments:"
-msgstr ""
-
-#: kz:52
-msgid "  COMMAND        Execute command"
-msgstr ""
-
-#: kz:53
-msgid "  ARGUMENTS      Arguments for command"
-msgstr ""
-
-#: kz:107
-msgid "command does not exist"
-msgstr ""
-
-#: kz:116
-msgid "command is required"
-msgstr ""
-
-#: kz:125 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
-#: kz-dev:149 kz-dev:224 kz-dev:239 kz-dev:256 kz-dev:288 kz-dev:320 kz-dev:369
-#: kz-update:81 kz-update:326
+#: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
+#: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
+#: kz-update:81 kz-update:323
 msgid "Program {} has been interrupted."
 msgstr ""
 
-#: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
-#: kz_common.py:214 kz_common.py:325 kz-dev:155 kz-dev:230 kz-dev:245
-#: kz-dev:262 kz-dev:294 kz-dev:326 kz-update:87 kz-update:332
-msgid "Program {} encountered an error."
-msgstr ""
-
-#: kz:181 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
-#: kz-dev:126 kz-help:149 kz-install:227 kz-menu:173 kz-restore:149
-#: kz-setup:254 kz-update:135 kz-wifi:141
+#: kz:145 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
+#: kz-dev:123 kz-help:145 kz-install:227 kz-menu:173 kz-restore:149
+#: kz-setup:254 kz-update:132 kz-wifi:138
 msgid "internal error"
 msgstr ""
 
-#: kz:196
-msgid "The following commands are available:"
+#: kz-backup:37 kz-build:36 kz-check:34 kz-deploy:36 kz-desktop:37 kz-dev:41
+#: kz-install:39 kz-menu:35 kz-restore:37 kz-setup:39 kz-update:40 kz-wifi:45
+msgid "Options:"
 msgstr ""
 
-#: kz:213
-msgid "Use \"kz COMMAND [ARGUMENTS]\" to execute a command."
+#: kz-backup:43 kz-build:38 kz-check:35 kz-deploy:38 kz-desktop:47 kz-dev:42
+#: kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49 kz-update:41 kz-wifi:48
+msgid "  -h, --help     Show this help text"
+msgstr ""
+
+#: kz-backup:47 kz-build:39 kz-check:36 kz-deploy:39 kz-desktop:50 kz-dev:43
+#: kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54 kz-update:42 kz-wifi:50
+msgid "  -u, --usage    Show a short usage summary"
+msgstr ""
+
+#: kz-backup:48 kz-build:40 kz-check:37 kz-deploy:40 kz-desktop:51 kz-dev:44
+#: kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55 kz-update:43 kz-wifi:51
+msgid "  -v, --version  Show program version"
 msgstr ""
 
 #: kz-backup:23 kz-backup.desktop:11
@@ -167,7 +125,7 @@ msgid "too many options"
 msgstr ""
 
 #: kz-backup:157 kz-build:155 kz-check:122 kz-deploy:129 kz-desktop:193
-#: kz-dev:133 kz-menu:182 kz-restore:158 kz-update:142 kz-wifi:148
+#: kz-dev:130 kz-menu:182 kz-restore:158 kz-update:139 kz-wifi:145
 msgid "arguments are not allowed"
 msgstr ""
 
@@ -481,7 +439,7 @@ msgstr ""
 msgid "  -d, --dev      Build the development version of package kz"
 msgstr ""
 
-#: kz-build:86 kz-check:67 kz-deploy:70 kz-dev:171
+#: kz-build:86 kz-check:67 kz-deploy:70 kz-dev:168
 msgid "Must run on a Debian or Debian-based system."
 msgstr ""
 
@@ -495,6 +453,24 @@ msgstr ""
 
 #: kz-build:217
 msgid "Generate gettext files.."
+msgstr ""
+
+#: kz-build:357 kz-deploy:185
+msgid "Check that all repos are on branch main"
+msgstr ""
+
+#: kz-build:369 kz-deploy:197
+#, sh-format
+msgid "Repo $repo not on branch main."
+msgstr ""
+
+#: kz-build:384 kz-deploy:212
+msgid "Check that all repos are clean"
+msgstr ""
+
+#: kz-build:401 kz-deploy:229
+#, sh-format
+msgid "Repo $repo is not clean."
 msgstr ""
 
 #: kz-build:414
@@ -609,8 +585,10 @@ msgstr ""
 msgid "End spaces found."
 msgstr ""
 
-#: kz-get:103 kz-install:764
-msgid "Already performed by the administrator."
+#: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
+#: kz_common.py:214 kz_common.py:326 kz-dev:152 kz-dev:227 kz-dev:242
+#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:329
+msgid "Program {} encountered an error."
 msgstr ""
 
 #: kz_common.py:236 kz_common.sh:115
@@ -625,38 +603,20 @@ msgstr ""
 msgid "Type 'man {}' for more information."
 msgstr ""
 
-#: kz_common.py:302
+#: kz_common.py:303
 msgid "Type '{} --help' for more information."
 msgstr ""
 
-#: kz_common.py:329
+#: kz_common.py:330
 msgid "kz version 4.2.1 (built {})."
 msgstr ""
 
-#: kz_common.py:330 kz_common.sh:260
+#: kz_common.py:331 kz_common.sh:260
 msgid "Written by Karel Zimmer <info@karelzimmer.nl>."
 msgstr ""
 
-#: kz_common.py:331 kz_common.sh:261
+#: kz_common.py:332 kz_common.sh:261
 msgid "License CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0>."
-msgstr ""
-
-#: kz-build:357 kz-deploy:185
-msgid "Check that all repos are on branch main"
-msgstr ""
-
-#: kz-build:369 kz-deploy:197
-#, sh-format
-msgid "Repo $repo not on branch main."
-msgstr ""
-
-#: kz-build:384 kz-deploy:212
-msgid "Check that all repos are clean"
-msgstr ""
-
-#: kz-build:401 kz-deploy:229
-#, sh-format
-msgid "Repo $repo is not clean."
 msgstr ""
 
 #: kz_common.sh:225
@@ -677,10 +637,6 @@ msgstr ""
 #: kz_common.sh:306 kz-get:241
 #, sh-format
 msgid "Program $PROGRAM_NAME encountered an error."
-msgstr ""
-
-#: kz-get:227
-msgid "Type 'exit' to close this window."
 msgstr ""
 
 #: kz_common.sh:350
@@ -716,7 +672,7 @@ msgstr ""
 msgid "Upload website"
 msgstr ""
 
-#: kz-deploy:272 kz-dev:353
+#: kz-deploy:272 kz-dev:350
 msgid "Password for"
 msgstr ""
 
@@ -829,20 +785,24 @@ msgstr ""
 msgid "Usage: kz dev [OPTIONS]"
 msgstr ""
 
-#: kz-dev:186
+#: kz-dev:183
 msgid "First install git, use \"sudo apt install git\"."
 msgstr ""
 
-#: kz-dev:201
+#: kz-dev:198
 msgid "First install lftp, use \"sudo apt install lftp\"."
 msgstr ""
 
-#: kz-dev:374
+#: kz-dev:371
 msgid "Website download failed."
 msgstr ""
 
-#: kz-dev:384
+#: kz-dev:381
 msgid "To complete the set up of the development environment, please run:"
+msgstr ""
+
+#: kz-get:103 kz-install:764
+msgid "Already performed by the administrator."
 msgstr ""
 
 #: kz-get:219
@@ -853,8 +813,104 @@ msgstr ""
 msgid "Now follow the steps as described in the Checklist installation."
 msgstr ""
 
+#: kz-get:227
+msgid "Type 'exit' to close this window."
+msgstr ""
+
 #: kz-get:223 kz-menu:345
 msgid "Checklist installation can be found on https://karelzimmer.nl/en."
+msgstr ""
+
+#: kz-help:23
+msgid "Display help information about kz"
+msgstr ""
+
+#: kz-help:28
+msgid "Usage: kz help [-a|--all] [-h|--help] [-u|--usage] [-v|--version]"
+msgstr ""
+
+#: kz-help:29
+msgid "               COMMAND [ARGUMENTS]"
+msgstr ""
+
+#: kz-help:36
+msgid "These are common kz commands:"
+msgstr ""
+
+#: kz-help:37 kz-help:104
+msgid "  backup         Make a backup copy of the Home folder"
+msgstr ""
+
+#: kz-help:38 kz-help:105
+msgid "  install        Install apps and change system settings"
+msgstr ""
+
+#: kz-help:39 kz-help:106
+msgid "  menu           Execute the kz commands through a menu"
+msgstr ""
+
+#: kz-help:40 kz-help:107
+msgid "  restore        Restore a backup copy of the Home folder"
+msgstr ""
+
+#: kz-help:41 kz-help:108
+msgid "  setup          Set up apps and change user settings"
+msgstr ""
+
+#: kz-help:42 kz-help:109
+msgid "  wifi           Show WiFi details"
+msgstr ""
+
+#: kz-help:44
+msgid "Type 'kz help --all' to list all available kz commands."
+msgstr ""
+
+#: kz-help:45 kz-help:101
+msgid "Type 'kz help COMMAND' to read about a specific kz command."
+msgstr ""
+
+#: kz-help:46
+msgid "Type 'kz help kz' for an overview of the system."
+msgstr ""
+
+#: kz-help:103
+msgid "Main kz commands (porcelain)"
+msgstr ""
+
+#: kz-help:111
+msgid "Low-level kz commands (plumbing)"
+msgstr ""
+
+#: kz-help:112
+msgid "  build          Build website and kz packages"
+msgstr ""
+
+#: kz-help:113
+msgid "  check          Check scripts and website"
+msgstr ""
+
+#: kz-help:114
+msgid "  deploy         Distribute website and kz packages"
+msgstr ""
+
+#: kz-help:115
+msgid "  desktop        Change the GNOME-based desktop"
+msgstr ""
+
+#: kz-help:116
+msgid "  dev            Set up a development environment"
+msgstr ""
+
+#: kz-help:117
+msgid "  get            Download and install package kz"
+msgstr ""
+
+#: kz-help:118
+msgid "  update         Update and cleanup the system"
+msgstr ""
+
+#: kz-help:119
+msgid "  post-migrate   Remove Windows-specific files after migrating to Linux"
 msgstr ""
 
 #: kz-install:23
@@ -911,6 +967,10 @@ msgstr ""
 
 #: kz-install:52 kz-setup:52
 msgid "  -s, --select   Select apps"
+msgstr ""
+
+#: kz-install:57 kz-setup:57
+msgid "Arguments:"
 msgstr ""
 
 #: kz-install:58 kz-setup:58
@@ -1085,22 +1145,6 @@ msgstr ""
 msgid "Guest_user"
 msgstr ""
 
-#: kz-post-migrate:56
-#, sh-format
-msgid "Searching Windows-specific files in '$PWD' and subfolders..."
-msgstr ""
-
-#: kz-post-migrate:62
-msgid ""
-"Press the Enter key to delete the Windows-specific files, or Ctrl-C to stop "
-"[Enter/Ctrl-C]: "
-msgstr ""
-
-#: kz-post-migrate:66
-#, sh-format
-msgid "Deleting Windows-specific files in '$PWD' and subfolders..."
-msgstr ""
-
 #: kz-menu:22 kz-menu.desktop:11
 msgid "Execute the kz commands through a menu"
 msgstr ""
@@ -1260,6 +1304,22 @@ msgstr ""
 #: kz-menu:693 kz-restore:223
 #, sh-format
 msgid "$prompt [Y/n]: "
+msgstr ""
+
+#: kz-post-migrate:56
+#, sh-format
+msgid "Searching Windows-specific files in '$PWD' and subfolders..."
+msgstr ""
+
+#: kz-post-migrate:62
+msgid ""
+"Press the Enter key to delete the Windows-specific files, or Ctrl-C to stop "
+"[Enter/Ctrl-C]: "
+msgstr ""
+
+#: kz-post-migrate:66
+#, sh-format
+msgid "Deleting Windows-specific files in '$PWD' and subfolders..."
 msgstr ""
 
 #: kz-restore:23 kz-restore.desktop:11
@@ -1487,19 +1547,19 @@ msgstr ""
 msgid "Usage: kz update [OPTIONS]"
 msgstr ""
 
-#: kz-update:164 kz-update:179
+#: kz-update:161 kz-update:176
 msgid "[1/3] UPDATE"
 msgstr ""
 
-#: kz-update:167 kz-update:181
+#: kz-update:164 kz-update:178
 msgid "[2/3] UPGRADE"
 msgstr ""
 
-#: kz-update:173 kz-update:188
+#: kz-update:170 kz-update:185
 msgid "[3/3] CLEANUP"
 msgstr ""
 
-#: kz-update:192
+#: kz-update:189
 msgid "fatal: unknown os release"
 msgstr ""
 
@@ -1517,11 +1577,11 @@ msgstr ""
 msgid "Usage: kz wifi [OPTIONS]"
 msgstr ""
 
-#: kz-wifi:163
+#: kz-wifi:160
 msgid "Use this data to connect to the wireless network."
 msgstr ""
 
-#: kz-wifi:173 kz-wifi:183
+#: kz-wifi:170 kz-wifi:180
 msgid "No WiFi device found."
 msgstr ""
 
@@ -1637,107 +1697,7 @@ msgstr ""
 msgid "Execute the nmcli command requiring root privileges"
 msgstr ""
 
-#: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:390 kz-post-migrate:71
-#: kz-update:344
+#: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:387 kz-post-migrate:71
+#: kz-update:341
 msgid "Complete!"
-msgstr ""
-
-#: kz:55 kz-help:45
-msgid "These are common kz commands:"
-msgstr ""
-
-#: kz:56 kz-help:46 kz-help:113
-msgid "  backup         Make a backup copy of the Home folder"
-msgstr ""
-
-#: kz:57 kz-help:47 kz-help:114
-msgid "  install        Install apps and change system settings"
-msgstr ""
-
-#: kz:58 kz-help:48 kz-help:115
-msgid "  menu           Execute the kz commands through a menu"
-msgstr ""
-
-#: kz:59 kz-help:49 kz-help:116
-msgid "  restore        Restore a backup copy of the Home folder"
-msgstr ""
-
-#: kz:60 kz-help:50 kz-help:117
-msgid "  setup          Set up apps and change user settings"
-msgstr ""
-
-#: kz:61 kz-help:51 kz-help:118
-msgid "  wifi           Show WiFi details"
-msgstr ""
-
-#: kz-help:23
-msgid "Display help information about kz"
-msgstr ""
-
-#: kz-help:29
-msgid "          [COMMAND]"
-msgstr ""
-
-#: kz-help:32
-msgid "Usage: kz [OPTIONS] [COMMAND]"
-msgstr ""
-
-#: kz-help:37
-msgid "  -a, --all      Show all available kz subcommands"
-msgstr ""
-
-#: kz-help:43
-msgid "  COMMAND        Read about a specific kz subcommand."
-msgstr ""
-
-#: kz:63 kz-help:53
-msgid "Type 'kz help --all' to list all available kz subcommands."
-msgstr ""
-
-#: kz:64 kz-help:54 kz-help:110
-msgid "Type 'kz help COMMAND' to read about a specific kz subcommand."
-msgstr ""
-
-#: kz-help:112
-msgid "Main kz commands (porcelain)"
-msgstr ""
-
-#: kz-help:120
-msgid "Low-level kz commands (plumbing)"
-msgstr ""
-
-#: kz-help:121
-msgid "  build          Build website and kz packages"
-msgstr ""
-
-#: kz-help:122
-msgid "  check          Check scripts and website"
-msgstr ""
-
-#: kz-help:123
-msgid "  deploy         Distribute website and kz packages"
-msgstr ""
-
-#: kz-help:124
-msgid "  desktop        Change the GNOME-based desktop"
-msgstr ""
-
-#: kz-help:125
-msgid "  dev            Set up a development environment"
-msgstr ""
-
-#: kz-help:126
-msgid "  get            Download and install package kz"
-msgstr ""
-
-#: kz-help:127
-msgid "  update         Update and cleanup the system"
-msgstr ""
-
-#: kz-help:128
-msgid "  post-migrate   Remove Windows-specific files after migrating to Linux"
-msgstr ""
-
-#: kz:65 kz-help:55
-msgid "Type 'kz help kz' for an overview of the system."
 msgstr ""

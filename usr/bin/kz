@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # #############################################################################
-# SPDX-FileComment: Execute the kz command
+# SPDX-FileComment: Install and manage Linux systems
 #
 # SPDX-FileCopyrightText: Karel Zimmer <info@karelzimmer.nl>
 # SPDX-License-Identifier: CC0-1.0
@@ -28,47 +28,17 @@ _ = gettext.gettext
 # #############################################################################
 
 PROGRAM_NAME: str = 'kz'
-PROGRAM_DESC: str = _('Execute the kz command')
+PROGRAM_DESC: str = _('Install and manage Linux systems')
 
 USAGE_LINES: list[str] = [
-    _('Usage: kz [-h|--help] [-l|--list] [-u|--usage] [-v|--version]'),
+    _('Usage: kz [-h|--help] [-u|--usage] [-v|--version]'),
     _('          COMMAND [ARGUMENTS]'),
     ]
 USAGE: str = '\n'.join(USAGE_LINES)
 del USAGE_LINES
 
-HELP_LINES: list[str] = [
-    _('Usage: kz [OPTIONS] COMMAND [ARGUMENTS]'),
-    '',
-    f'{PROGRAM_DESC}.',
-    '',
-    _('Options:'),
-    _('  -h, --help     Show this help text'),
-    _('  -l, --list     Show available commands'),
-    _('  -u, --usage    Show a short usage summary'),
-    _('  -v, --version  Show program version'),
-    '',
-    _('Arguments:'),
-    _('  COMMAND        Execute command'),
-    _('  ARGUMENTS      Arguments for command'),
-    '',
-    _('These are common kz commands:'),
-    _('  backup         Make a backup copy of the Home folder'),
-    _('  install        Install apps and change system settings'),
-    _('  menu           Execute the kz commands through a menu'),
-    _('  restore        Restore a backup copy of the Home folder'),
-    _('  setup          Set up apps and change user settings'),
-    _('  wifi           Show WiFi details'),
-    '',
-    _('Type \'kz help --all\' to list all available kz subcommands.'),
-    _('Type \'kz help COMMAND\' to read about a specific kz subcommand.'),
-    _('Type \'kz help kz\' for an overview of the system.'),
-    ]
-HELP: str = '\n'.join(HELP_LINES)
-del HELP_LINES
-
-OPTIONS_SHORT: str = 'hluv'
-OPTIONS_LONG: list[str] = ['help', 'list', 'usage', 'version']
+OPTIONS_SHORT: str = 'huv'
+OPTIONS_LONG: list[str] = ['help', 'usage', 'version']
 
 
 # #############################################################################
@@ -80,8 +50,7 @@ OPTIONS_LONG: list[str] = ['help', 'list', 'usage', 'version']
 # Functions
 # #############################################################################
 
-def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
-            HELP: str) -> None:
+def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> None:
     """
     This function performs the script actions.
     """
@@ -94,17 +63,16 @@ def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
         if arg_num == 0:
             continue
         if arg_num == 1:
-            # Check if the option for kz is specified.
             if sys.argv[arg_num].startswith('-'):
-                check_input(PROGRAM_NAME, PROGRAM_DESC, USAGE, HELP)
-                term(PROGRAM_NAME)
+                # kz -h|--help -> kz-help
+                cmd += check_input(PROGRAM_NAME, PROGRAM_DESC, USAGE)
             else:
                 # Build kz-COMMAND and check if kz-COMMAND exists.
                 cmd += f'-{sys.argv[arg_num]}'
                 if not os.path.exists(cmd):
                     text = (
-                        f"{PROGRAM_NAME}: {sys.argv[arg_num]}: "
-                        f"{_('command does not exist')}\n{USAGE}"
+                        f"{PROGRAM_NAME}: '{sys.argv[arg_num]}' "
+                        f'{_("is not a kz command. See 'kz --help'.")}'
                         )
                     kz.infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
                     kz.term(PROGRAM_NAME, 1)
@@ -113,28 +81,26 @@ def process(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
             cmd += f' {sys.argv[arg_num]}'
 
     if cmd == '/usr/bin/kz':
-        text = f"{PROGRAM_NAME}: {_('command is required')}\n{USAGE}"
-        kz.infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
-        kz.term(PROGRAM_NAME, 1)
+        # kz -> kz-help
+        cmd += '-help'
+
+    text = f'Start {cmd}...)'
+    kz.logmsg(PROGRAM_NAME, 'info', text)
+    try:
+        subprocess.run(f'{cmd}', shell=True, check=True)
+    except KeyboardInterrupt:
+        text = _('Program {} has been interrupted.').format(PROGRAM_NAME)
+        kz.errmsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
+        kz.term(PROGRAM_NAME, 130)
+    except subprocess.CalledProcessError as exc:
+        text = str(exc)
+        kz.logmsg(PROGRAM_NAME, 'error', text)
+        kz.term(PROGRAM_NAME, exc.returncode)
     else:
-        text = f'Start {cmd}...)'
-        kz.logmsg(PROGRAM_NAME, 'info', text)
-        try:
-            subprocess.run(f'{cmd}', shell=True, check=True)
-        except KeyboardInterrupt:
-            text = _('Program {} has been interrupted.').format(PROGRAM_NAME)
-            kz.errmsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
-            kz.term(PROGRAM_NAME, 130)
-        except subprocess.CalledProcessError as exc:
-            text = str(exc)
-            kz.logmsg(PROGRAM_NAME, 'error', text)
-            kz.term(PROGRAM_NAME, exc.returncode)
-        else:
-            term(PROGRAM_NAME)
+        term(PROGRAM_NAME)
 
 
-def check_input(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
-                HELP: str) -> None:
+def check_input(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str) -> str:
     """
     This function checks the script input.
     """
@@ -148,16 +114,16 @@ def check_input(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
         opts, args = getopt.gnu_getopt(sys.argv[1:], OPTIONS_SHORT,
                                        OPTIONS_LONG)
     except getopt.error as err:
-        text = f'{program_name}: {err}\n{USAGE}'
+        text = f'{program_name}: {err}'
         kz.infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
-        kz.term(PROGRAM_NAME, 1)
+        return '-help --usage'
 
-    process_options(PROGRAM_NAME, PROGRAM_DESC, USAGE, HELP, opts, args)
+    # kz -h|--help -> kz-help
+    return process_options(PROGRAM_NAME, PROGRAM_DESC, USAGE, opts, args)
 
 
 def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
-                    HELP: str, opts: list[tuple[str, str]],
-                    args: list[str]) -> None:
+                    opts: list[tuple[str, str]], args: list[str]) -> str:
     """
     This function handles the script options and arguments.
     """
@@ -166,14 +132,12 @@ def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
 
     for opt, _arg in opts:
         if opt in ('-h', '--help'):
-            kz.process_option_help(PROGRAM_NAME, PROGRAM_DESC, HELP)
-            kz.term(PROGRAM_NAME, 0)
-        elif opt in ('-l', '--list'):
-            process_option_list(PROGRAM_NAME, PROGRAM_DESC)
-            kz.term(PROGRAM_NAME, 0)
+            # kz -h|--help -> kz-help
+            return '-help'
         elif opt in ('-u', '--usage'):
             kz.process_option_usage(PROGRAM_NAME, PROGRAM_DESC, USAGE)
             kz.term(PROGRAM_NAME, 0)
+            return '-help --usage'
         elif opt in ('-v', '--version'):
             kz.process_option_version(PROGRAM_NAME, PROGRAM_DESC)
             kz.term(PROGRAM_NAME, 0)
@@ -183,35 +147,9 @@ def process_options(PROGRAM_NAME: str, PROGRAM_DESC: str, USAGE: str,
             kz.term(PROGRAM_NAME, 1)
 
     if args:
-        return
+        return ''
 
-
-def process_option_list(PROGRAM_NAME: str, PROGRAM_DESC: str) -> None:
-    """
-    This function shows the available commands.
-    """
-    text: str
-    command: str = ''
-
-    text = f"{_('The following commands are available:')}\n"
-    command = r'find    /usr/bin/kz-*               \
-                        -maxdepth 1                 \
-                        -type f                     \
-                        -executable                 \
-                        -readable                   \
-                        -not -name "*-pkexec"       \
-                        -not -name "*~"             \
-                        -printf "%f\n"          |   \
-                sort                            |   \
-                sed     --expression="s/kz-//"  |   \
-                sed     --expression="s/^/  /"'
-    text += subprocess.run(command, shell=True,
-                           stdout=subprocess.PIPE,
-                           stderr=subprocess.DEVNULL,
-                           check=True, text=True).stdout
-    text += '\n'
-    text += _('Use "kz COMMAND [ARGUMENTS]" to execute a command.')
-    kz.infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
+    return ''
 
 
 def term(PROGRAM_NAME: str) -> None:
@@ -226,5 +164,5 @@ def term(PROGRAM_NAME: str) -> None:
 # #############################################################################
 
 kz.init(PROGRAM_NAME)
-process(PROGRAM_NAME, PROGRAM_DESC, USAGE, HELP)
+process(PROGRAM_NAME, PROGRAM_DESC, USAGE)
 term(PROGRAM_NAME)

@@ -288,6 +288,7 @@ def process_option_help(PROGRAM_NAME: str, PROGRAM_DESC: str,
     text = f'{HELP}\n\n'
     text += _("Type 'man {}' for more information.").format(program_name)
     infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
+    term(PROGRAM_NAME, 0)
 
 
 def process_option_usage(PROGRAM_NAME: str, PROGRAM_DESC: str,
@@ -300,8 +301,8 @@ def process_option_usage(PROGRAM_NAME: str, PROGRAM_DESC: str,
 
     text = f'{USAGE}\n\n'
     text += _("Type '{} --help' for more information.").format(program_name)
-
     infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
+    term(PROGRAM_NAME, 0)
 
 
 def process_option_version(PROGRAM_NAME: str, PROGRAM_DESC: str) -> None:
@@ -331,6 +332,7 @@ def process_option_version(PROGRAM_NAME: str, PROGRAM_DESC: str) -> None:
         text += _('License CC0 1.0 ' +
                   '<https://creativecommons.org/publicdomain/zero/1.0>.')
         infomsg(PROGRAM_NAME, PROGRAM_DESC, 'cli', text)
+    term(PROGRAM_NAME, 0)
 
 
 def term(PROGRAM_NAME: str, rc: int, UI_MODE: str = 'cli') -> None:

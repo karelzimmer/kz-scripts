@@ -7,5 +7,7 @@
 # SPDX-License-Identifier: CC0-1.0
 # #############################################################################
 
-declare DASHOPTIONS='-a --all -h --help -u --usage -v --version'
+declare DASHOPTIONS='-a --all -h --help -u --usage -v --version backup build
+    check deploy desktop dev get help install menu post-migrate restore setup
+    update wifi'
 complete -o default -W "$DASHOPTIONS" kz-help
