@@ -818,8 +818,7 @@ msgstr "Downloaden website is mislukt."
 #: kz-dev:381
 msgid "To complete the set up of the development environment, please run:"
 msgstr ""
-"Om de ontwikkelomgeving volledig in te stellen, voert u het volgende "
-"commando uit:"
+"Voer de volgende opdracht uit om de ontwikkelomgeving volledig in te stellen:"
 
 #: kz-get:104 kz-install:765
 msgid "Already performed by the administrator."
