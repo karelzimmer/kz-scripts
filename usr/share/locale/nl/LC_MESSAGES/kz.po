@@ -35,7 +35,7 @@ msgstr "            OPDRACHT [ARGUMENTEN]"
 
 #: kz:75
 msgid "is not a kz command. See 'kz --help'."
-msgstr "is geen kz-opdracht. Zie 'kz --help'."
+msgstr "is geen kz opdracht. Zie 'kz --help'."
 
 #: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
@@ -867,7 +867,7 @@ msgstr "  install        Installeer apps en wijzig systeeminstellingen"
 
 #: kz-help:39 kz-help:106
 msgid "  menu           Execute the kz commands through a menu"
-msgstr "  menu           Voer kz-opdrachten uit via een menu"
+msgstr "  menu           Voer kz opdrachten uit via een menu"
 
 #: kz-help:40 kz-help:107
 msgid "  restore        Restore a backup copy of the Home folder"
@@ -902,7 +902,7 @@ msgstr "Belangrijkste opdrachten (porselein)"
 
 #: kz-help:111
 msgid "Low-level kz commands (plumbing)"
-msgstr "Laag-niveau kz-opdrachten (loodgieterswerk)"
+msgstr "Laag-niveau kz opdrachten (loodgieterswerk)"
 
 #: kz-help:112
 msgid "  build          Build website and kz packages"
@@ -1192,7 +1192,7 @@ msgstr "Gastgebruiker"
 
 #: kz-menu:22 kz-menu.desktop:11
 msgid "Execute the kz commands through a menu"
-msgstr "Voer kz-opdrachten uit via een menu"
+msgstr "Voer kz opdrachten uit via een menu"
 
 #: kz-menu:27
 msgid "Usage: kz menu [-C|--cli] [-G|--gui] [-h|--help] [-T|--tui]"
