@@ -834,7 +834,7 @@ msgid "               COMMAND [ARGUMENTS]"
 msgstr ""
 
 #: kz-help:36
-msgid "These are common kz commands:"
+msgid "Most frequently used commands:"
 msgstr ""
 
 #: kz-help:37 kz-help:104

@@ -33,7 +33,7 @@ HELP="\
 $(gettext 'Usage: kz [-h|--help] [-u|--usage] [-v|--version]')
 $(gettext '          COMMAND [ARGUMENTS]')
 
-$(gettext 'These are common kz commands:')
+$(gettext 'Most frequently used commands:')
 $(gettext '  backup         Make a backup copy of the Home folder')
 $(gettext '  install        Install apps and change system settings')
 $(gettext '  menu           Execute the kz commands through a menu')

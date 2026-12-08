@@ -853,8 +853,8 @@ msgid "               COMMAND [ARGUMENTS]"
 msgstr "                 OPDRACHT [ARGUMENTEN]"
 
 #: kz-help:36
-msgid "These are common kz commands:"
-msgstr "Dit zijn veelgebruikte kz-opdrachten:"
+msgid "Most frequently used commands:"
+msgstr "Meest gebruikte opdrachten:"
 
 #: kz-help:37 kz-help:104
 msgid "  backup         Make a backup copy of the Home folder"
