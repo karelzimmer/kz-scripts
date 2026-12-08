@@ -25,12 +25,12 @@ readonly PROGRAM_DESC
 readonly PROGRAM_LOGS="systemd-cat --identifier=$PROGRAM_NAME --priority=info"
 
 USAGE="\
-$(gettext "Usage: kz backup [-C|--cli] [-G|--gui] [-h|--help]")
-$(gettext "                 [-t|--target DIRECTORY] [-T|--tui] [-u|--usage]")
-$(gettext "                 [-v|--version]")"
+$(gettext 'Usage: kz backup [-C|--cli] [-G|--gui] [-h|--help]')
+$(gettext '                 [-t|--target DIRECTORY] [-T|--tui] [-u|--usage]')
+$(gettext '                 [-v|--version]')"
 readonly USAGE
 
-HELP="$(gettext "Usage: kz backup [OPTIONS]")
+HELP="$(gettext 'Usage: kz backup [OPTIONS]')
 
 $PROGRAM_DESC.
 

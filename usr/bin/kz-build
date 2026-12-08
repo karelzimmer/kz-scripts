@@ -29,7 +29,7 @@ $(gettext 'Usage: kz build [-d|--dev] [-h|--help] [-u|--usage]')
 $(gettext '                [-v|--version]')"
 readonly USAGE
 
-HELP="$(gettext "Usage: kz build [OPTIONS]")
+HELP="$(gettext 'Usage: kz build [OPTIONS]')
 
 $PROGRAM_DESC.
 
