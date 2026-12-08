@@ -586,7 +586,7 @@ msgid "End spaces found."
 msgstr ""
 
 #: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
-#: kz_common.py:214 kz_common.py:326 kz-dev:152 kz-dev:227 kz-dev:242
+#: kz_common.py:214 kz_common.py:327 kz-dev:152 kz-dev:227 kz-dev:242
 #: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:329
 msgid "Program {} encountered an error."
 msgstr ""
@@ -599,23 +599,23 @@ msgstr ""
 msgid "fatal: no os release available"
 msgstr ""
 
-#: kz_common.py:289
+#: kz_common.py:290
 msgid "Type 'man {}' for more information."
 msgstr ""
 
-#: kz_common.py:303
+#: kz_common.py:304
 msgid "Type '{} --help' for more information."
 msgstr ""
 
-#: kz_common.py:330
+#: kz_common.py:331
 msgid "kz version 4.2.1 (built {})."
 msgstr ""
 
-#: kz_common.py:331 kz_common.sh:260
+#: kz_common.py:332 kz_common.sh:260
 msgid "Written by Karel Zimmer <info@karelzimmer.nl>."
 msgstr ""
 
-#: kz_common.py:332 kz_common.sh:261
+#: kz_common.py:333 kz_common.sh:261
 msgid "License CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0>."
 msgstr ""
 
