@@ -243,7 +243,7 @@ def init(PROGRAM_NAME: str) -> None:
         print(f'{RED}{text}{NORMAL}', file=sys.stderr)
         sys.exit(1)
 
-    text = f'{bold}START logging for script {PROGRAM_NAME}{NORMAL}'
+    text = f'{bold}Logging for script {PROGRAM_NAME}{NORMAL}'
     logmsg(PROGRAM_NAME, 'start', text)
     text = f"Started ({' '.join(sys.argv)} as {os.getlogin()})."
     logmsg(PROGRAM_NAME, 'info', text)
@@ -265,11 +265,11 @@ def logmsg(PROGRAM_NAME: str, PRIORITY: str, TEXT: str) -> None:
 
     priority = PRIORITY.upper()
     if priority == 'ERROR':
-        message = f'*** [ERROR] {message} ***'
+        message = f'[ERROR] {message}'
         journal.sendv(f'MESSAGE={message}', f'PRIORITY={journal.LOG_ERR}',
                       f'SYSLOG_IDENTIFIER={PROGRAM_NAME}')
     elif priority in ('START', 'STOP'):
-        message = f'*** [{priority}] {message} ***'
+        message = f'[{priority}] {message}'
         journal.sendv(f'MESSAGE={message}', f'PRIORITY={journal.LOG_NOTICE}',
                       f'SYSLOG_IDENTIFIER={PROGRAM_NAME}')
     else:

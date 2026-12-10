@@ -819,7 +819,7 @@ $(gettext '         COMMAND...')"
 
                 # To correlate possible error messages with app name and
                 # description.
-                printf '*** APP %s\n' "$app_name" >> "$ERROR_LOG"
+                printf '[APP] %s\n' "$app_name" >> "$ERROR_LOG"
                 ;;
             '#'* )
                 # Skip comment record.

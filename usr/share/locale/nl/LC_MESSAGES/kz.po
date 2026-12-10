@@ -212,28 +212,28 @@ msgid "Further reading:"
 msgstr "Verder lezen:"
 
 #: kz-backup:450
-msgid "*** BEGIN list of manual installed packages"
-msgstr "BEGIN lijst van handmatig geïnstalleerde pakketten"
+msgid "[BEGIN] List of manual installed packages"
+msgstr "[BEGIN] Lijst van handmatig geïnstalleerde pakketten"
 
 #: kz-backup:451
-msgid "*** END list of manual installed packages"
-msgstr "EINDE lijst van handmatig geïnstalleerde pakketten"
+msgid "[END] List of manual installed packages"
+msgstr "[EINDE] Lijst van handmatig geïnstalleerde pakketten"
 
 #: kz-backup:452
-msgid "*** BEGIN list of installed snaps"
-msgstr "BEGIN lijst van geïnstalleerde snaps"
+msgid "[BEGIN] List of installed snaps"
+msgstr "[BEGIN] Lijst van geïnstalleerde snaps"
 
 #: kz-backup:453
-msgid "*** END list of installed snaps"
-msgstr "EINDE lijst van geïnstalleerde snaps"
+msgid "[END] List of installed snaps"
+msgstr "[EINDE] Lijst van geïnstalleerde snaps"
 
 #: kz-backup:454
-msgid "*** BEGIN list of installed Flatpak apps"
-msgstr "BEGIN lijst van geïnstalleerde flatpak-apps"
+msgid "[BEGIN] List of installed Flatpak apps"
+msgstr "[BEGIN] Lijst van geïnstalleerde flatpak-apps"
 
 #: kz-backup:455
-msgid "*** END list of installed Flatpak apps"
-msgstr "EINDE lijst van geïnstalleerde flatpak-apps"
+msgid "[END] List of installed Flatpak apps"
+msgstr "[EINDE] Lijst van geïnstalleerde flatpak-apps"
 
 #: kz-backup:512
 msgid "USERNAME|UID|GID|USER"

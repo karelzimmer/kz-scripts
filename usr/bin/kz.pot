@@ -210,27 +210,27 @@ msgid "Further reading:"
 msgstr ""
 
 #: kz-backup:450
-msgid "*** BEGIN list of manual installed packages"
+msgid "[BEGIN] List of manual installed packages"
 msgstr ""
 
 #: kz-backup:451
-msgid "*** END list of manual installed packages"
+msgid "[END] List of manual installed packages"
 msgstr ""
 
 #: kz-backup:452
-msgid "*** BEGIN list of installed snaps"
+msgid "[BEGIN] List of installed snaps"
 msgstr ""
 
 #: kz-backup:453
-msgid "*** END list of installed snaps"
+msgid "[END] List of installed snaps"
 msgstr ""
 
 #: kz-backup:454
-msgid "*** BEGIN list of installed Flatpak apps"
+msgid "[BEGIN] List of installed Flatpak apps"
 msgstr ""
 
 #: kz-backup:455
-msgid "*** END list of installed Flatpak apps"
+msgid "[END] List of installed Flatpak apps"
 msgstr ""
 
 #: kz-backup:512

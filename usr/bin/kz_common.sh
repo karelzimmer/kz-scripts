@@ -171,19 +171,19 @@ kz.logmsg() {
     case "${priority^^}" in
         ERROR )
             printf      '%b\n'                          \
-                        "*** [ERROR] $message"          |
+                        "[ERROR] $message"              |
             systemd-cat --identifier="$PROGRAM_NAME"    \
                         --priority=err
             ;;
         START | STOP )
             printf      '%b\n'                          \
-                        "*** [${priority^^}] $message"  |
+                        "[${priority^^}] $message"      |
             systemd-cat --identifier="$PROGRAM_NAME"    \
                         --priority=notice
             ;;
         *)
             printf      '%b\n'                          \
-                        "*** [${priority^^}] $message"  |
+                        "[${priority^^}] $message"      |
             systemd-cat --identifier="$PROGRAM_NAME"    \
                         --priority=info
             ;;
