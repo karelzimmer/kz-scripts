@@ -115,11 +115,9 @@ process() {
                 --regexp='debian'   \
                 /etc/os-release     &&
         [[ $INSTALL = 'install' ]]; then
-        printf '%s\n' "#|install|update|*|refresh package lists *** automatica\
-lly added ***
-# -----------------------------------------------------------------------------
-# To minimize the risk of errors caused by outdated Debian package lists.
-# -----------------------------------------------------------------------------
+        # Minimize the risk of errors caused by outdated Debian package lists.
+        printf '%s\n' "#|install|update|*|refresh package lists (automatically\
+ added)
 sudo apt-get update
 "       > "$command_file"
     fi
