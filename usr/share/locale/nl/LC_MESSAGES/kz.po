@@ -1617,27 +1617,27 @@ msgstr "Gebruik: kz update [-h|--help] [-u|--usage] [-v|--version]"
 msgid "Usage: kz update [OPTIONS]"
 msgstr "Gebruik: kz update [OPTIES]"
 
-#: kz-update:160
+#: kz-update:225
 msgid "[0/4] GITPULL"
 msgstr "[0/4] GITPULL"
 
-#: kz-update:163
+#: kz-update:161
 msgid "[1/4] INSTALL KZ"
 msgstr "[1/4] KZ INSTALLEREN"
 
-#: kz-update:170 kz-update:185
+#: kz-update:168 kz-update:183
 msgid "[2/4] UPDATE"
 msgstr "[2/4] BIJWERKEN"
 
-#: kz-update:173 kz-update:187
+#: kz-update:171 kz-update:185
 msgid "[3/4] UPGRADE"
 msgstr "[3/4] OPWAARDEREN"
 
-#: kz-update:179 kz-update:194
+#: kz-update:177 kz-update:192
 msgid "[4/4] CLEANUP"
 msgstr "[4/4] OPRUIMEN"
 
-#: kz-update:198
+#: kz-update:196
 msgid "fatal: unknown os release"
 msgstr "fataal: onbekende os-release"
 
