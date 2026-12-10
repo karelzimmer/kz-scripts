@@ -201,7 +201,7 @@ def perform_update(PROGRAM_NAME: str, PROGRAM_DESC: str) -> None:
 
 
 def perform_install_kz(PROGRAM_NAME: str, PROGRAM_DESC: str,
-                     custom_env: dict[str, str]) -> None:
+                       custom_env: dict[str, str]) -> None:
     """
     This function downloads and installs the latest version of kz using wget.
     """
