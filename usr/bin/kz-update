@@ -205,7 +205,7 @@ def perform_install_kz(PROGRAM_NAME: str, PROGRAM_DESC: str,
     """
     This function downloads and installs the latest version of kz using wget.
     """
-    command1: list[str] = ['wget', 'karelzimmer.nl/getkz', '--no-verbose',
+    command1: list[str] = ['wget', 'karelzimmer.nl/getkz',
                            '--output-document=/tmp/getkz']
     command2: list[str] = ['bash', '/tmp/getkz']
 
