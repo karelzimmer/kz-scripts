@@ -40,7 +40,7 @@ msgstr ""
 
 #: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
-#: kz-update:81 kz-update:342
+#: kz-update:81 kz-update:341
 msgid "Program {} has been interrupted."
 msgstr ""
 
@@ -587,7 +587,7 @@ msgstr ""
 
 #: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
 #: kz_common.py:214 kz_common.py:327 kz-dev:152 kz-dev:227 kz-dev:242
-#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:348
+#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:347
 msgid "Program {} encountered an error."
 msgstr ""
 
@@ -1698,7 +1698,7 @@ msgid "Execute the nmcli command requiring root privileges"
 msgstr ""
 
 #: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:387 kz-post-migrate:71
-#: kz-update:360
+#: kz-update:359
 msgid "Complete!"
 msgstr ""
 

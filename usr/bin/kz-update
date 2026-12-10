@@ -195,7 +195,6 @@ def perform_update(PROGRAM_NAME: str, PROGRAM_DESC: str) -> None:
         kz.term(PROGRAM_NAME, 1)
 
 
-
 def perform_git_pull(PROGRAM_NAME: str, PROGRAM_DESC: str,
                      custom_env: dict[str, str]) -> None:
     """
