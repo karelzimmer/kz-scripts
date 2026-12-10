@@ -39,7 +39,7 @@ msgstr "is geen kz opdracht. Zie 'kz --help'."
 
 #: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
-#: kz-update:81 kz-update:323
+#: kz-update:81 kz-update:342
 msgid "Program {} has been interrupted."
 msgstr "Programma {} is onderbroken."
 
@@ -604,7 +604,7 @@ msgstr "Eindspaties gevonden."
 
 #: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
 #: kz_common.py:214 kz_common.py:327 kz-dev:152 kz-dev:227 kz-dev:242
-#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:329
+#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:348
 msgid "Program {} encountered an error."
 msgstr "In programma {} is een fout opgetreden."
 
@@ -1617,19 +1617,19 @@ msgstr "Gebruik: kz update [-h|--help] [-u|--usage] [-v|--version]"
 msgid "Usage: kz update [OPTIONS]"
 msgstr "Gebruik: kz update [OPTIES]"
 
-#: kz-update:161 kz-update:176
+#: kz-update:165 kz-update:180
 msgid "[1/3] UPDATE"
 msgstr "[1/3] BIJWERKEN"
 
-#: kz-update:164 kz-update:178
+#: kz-update:168 kz-update:182
 msgid "[2/3] UPGRADE"
 msgstr "[2/3] OPWAARDEREN"
 
-#: kz-update:170 kz-update:185
+#: kz-update:174 kz-update:189
 msgid "[3/3] CLEANUP"
 msgstr "[3/3] OPRUIMEN"
 
-#: kz-update:189
+#: kz-update:193
 msgid "fatal: unknown os release"
 msgstr "fataal: onbekende os-release"
 
@@ -1769,6 +1769,10 @@ msgid "Execute the nmcli command requiring root privileges"
 msgstr "Voer de opdracht nmcli uit waarvoor root-rechten nodig zijn"
 
 #: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:387 kz-post-migrate:71
-#: kz-update:341
+#: kz-update:360
 msgid "Complete!"
 msgstr "Klaar!"
+
+#: kz-update:158
+msgid "[0/3] GITPULL"
+msgstr ""
