@@ -40,33 +40,33 @@ msgstr ""
 
 #: kz:92 kz_common.py:100 kz_common.py:128 kz_common.py:177 kz_common.py:205
 #: kz-dev:146 kz-dev:221 kz-dev:236 kz-dev:253 kz-dev:285 kz-dev:317 kz-dev:366
-#: kz-update:81 kz-update:341
+#: kz-update:83 kz-update:360
 msgid "Program {} has been interrupted."
 msgstr ""
 
 #: kz:144 kz-backup:148 kz-build:146 kz-check:113 kz-deploy:120 kz-desktop:184
 #: kz-dev:123 kz-help:145 kz-install:227 kz-menu:173 kz-restore:149
-#: kz-setup:254 kz-update:132 kz-wifi:138
+#: kz-setup:254 kz-update:134 kz-wifi:138
 msgid "internal error"
 msgstr ""
 
 #: kz-backup:37 kz-build:36 kz-check:34 kz-deploy:36 kz-desktop:37 kz-dev:41
-#: kz-install:39 kz-menu:35 kz-restore:37 kz-setup:39 kz-update:40 kz-wifi:45
+#: kz-install:39 kz-menu:35 kz-restore:37 kz-setup:39 kz-update:42 kz-wifi:45
 msgid "Options:"
 msgstr ""
 
 #: kz-backup:43 kz-build:38 kz-check:35 kz-deploy:38 kz-desktop:47 kz-dev:42
-#: kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49 kz-update:41 kz-wifi:48
+#: kz-install:49 kz-menu:38 kz-restore:43 kz-setup:49 kz-update:43 kz-wifi:48
 msgid "  -h, --help     Show this help text"
 msgstr ""
 
 #: kz-backup:47 kz-build:39 kz-check:36 kz-deploy:39 kz-desktop:50 kz-dev:43
-#: kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54 kz-update:42 kz-wifi:50
+#: kz-install:54 kz-menu:40 kz-restore:47 kz-setup:54 kz-update:44 kz-wifi:50
 msgid "  -u, --usage    Show a short usage summary"
 msgstr ""
 
 #: kz-backup:48 kz-build:40 kz-check:37 kz-deploy:40 kz-desktop:51 kz-dev:44
-#: kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55 kz-update:43 kz-wifi:51
+#: kz-install:55 kz-menu:41 kz-restore:48 kz-setup:55 kz-update:45 kz-wifi:51
 msgid "  -v, --version  Show program version"
 msgstr ""
 
@@ -125,7 +125,7 @@ msgid "too many options"
 msgstr ""
 
 #: kz-backup:157 kz-build:155 kz-check:122 kz-deploy:129 kz-desktop:193
-#: kz-dev:130 kz-menu:182 kz-restore:158 kz-update:139 kz-wifi:145
+#: kz-dev:130 kz-menu:182 kz-restore:158 kz-update:141 kz-wifi:145
 msgid "arguments are not allowed"
 msgstr ""
 
@@ -587,7 +587,7 @@ msgstr ""
 
 #: kz_common.py:106 kz_common.py:134 kz_common.py:183 kz_common.py:211
 #: kz_common.py:214 kz_common.py:327 kz-dev:152 kz-dev:227 kz-dev:242
-#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:87 kz-update:347
+#: kz-dev:259 kz-dev:291 kz-dev:323 kz-update:89 kz-update:366
 msgid "Program {} encountered an error."
 msgstr ""
 
@@ -1535,31 +1535,39 @@ msgstr ""
 msgid "Log out of the computer yourself."
 msgstr ""
 
-#: kz-update:31
+#: kz-update:33
 msgid "Update and cleanup the system"
 msgstr ""
 
-#: kz-update:33
+#: kz-update:35
 msgid "Usage: kz update [-h|--help] [-u|--usage] [-v|--version]"
 msgstr ""
 
-#: kz-update:36
+#: kz-update:38
 msgid "Usage: kz update [OPTIONS]"
 msgstr ""
 
-#: kz-update:165 kz-update:180
-msgid "[1/3] UPDATE"
+#: kz-update:160
+msgid "[0/4] GITPULL"
 msgstr ""
 
-#: kz-update:168 kz-update:182
-msgid "[2/3] UPGRADE"
+#: kz-update:163
+msgid "[1/4] INSTALL KZ"
 msgstr ""
 
-#: kz-update:174 kz-update:189
-msgid "[3/3] CLEANUP"
+#: kz-update:170 kz-update:185
+msgid "[2/4] UPDATE"
 msgstr ""
 
-#: kz-update:193
+#: kz-update:173 kz-update:187
+msgid "[3/4] UPGRADE"
+msgstr ""
+
+#: kz-update:179 kz-update:194
+msgid "[4/4] CLEANUP"
+msgstr ""
+
+#: kz-update:198
 msgid "fatal: unknown os release"
 msgstr ""
 
@@ -1698,10 +1706,6 @@ msgid "Execute the nmcli command requiring root privileges"
 msgstr ""
 
 #: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:387 kz-post-migrate:71
-#: kz-update:359
+#: kz-update:378
 msgid "Complete!"
-msgstr ""
-
-#: kz-update:158
-msgid "[0/3] GITPULL"
 msgstr ""
