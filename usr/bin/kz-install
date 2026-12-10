@@ -116,8 +116,8 @@ process() {
                 /etc/os-release     &&
         [[ $INSTALL = 'install' ]]; then
         # Minimize the risk of errors caused by outdated Debian package lists.
-        printf '%s\n' "#|install|update|*|refresh package lists (automatically\
- added)
+        printf '%s\n' "#|install|update|*|refresh package lists \
+(automatically added)
 sudo apt-get update
 "       > "$command_file"
     fi
