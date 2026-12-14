@@ -13,8 +13,6 @@
 
 import getopt
 import gettext
-
-from click import command
 import kz_common as kz
 import os
 import subprocess
