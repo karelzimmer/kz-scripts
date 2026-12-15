@@ -57,10 +57,10 @@ if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --as
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes ansible-core; fi
 
 #|install|apport-settings|#none|apport settings
-if grep --quiet --regexp='Ubuntu' /etc/os-release; then sudo systemctl disable --now apport.service && sudo sed --in-place --expression='s/enabled=.*$/enabled=0/' /etc/default/apport && sudo rm --force --verbose /var/crash/*; fi
+if grep --quiet --regexp='Ubuntu' /etc/os-release; then sudo systemctl disable --now apport.service && sudo systemctl mask apport.service && sudo sed --in-place --expression='s/enabled=.*$/enabled=0/' /etc/default/apport && sudo rm --force --verbose /var/crash/*; fi
 
 #|remove|apport-settings|#none|apport settings
-if grep --quiet --regexp='Ubuntu' /etc/os-release; then sudo sed --in-place --expression='s/enabled=.*$/enabled=1/' /etc/default/apport && systemctl enable --now apport.service; fi
+if grep --quiet --regexp='Ubuntu' /etc/os-release; then sudo sed --in-place --expression='s/enabled=.*$/enabled=1/' /etc/default/apport && sudo systemctl unmask apport.service && sudo systemctl enable --now apport.service; fi
 
 #|install|backintime|#none|backup & snapshot system
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes backintime-qt; fi
