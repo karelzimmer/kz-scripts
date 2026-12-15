@@ -79,9 +79,8 @@ process() {
             --regexp='debian'   \
             /etc/os-release; then
         process_kz_deb_package
-    elif grep   --quiet                 \
-                --regexp='fedora|rhel'  \
-                --extended-regexp       \
+    elif grep   --quiet             \
+                --regexp='fedora'   \
                 /etc/os-release; then
         process_kz_rpm_package
     else

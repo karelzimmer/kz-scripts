@@ -174,10 +174,9 @@ check_target() {
     local text=''
     local usb_mount_point=/media/$USER
 
-    # Correct mouint point for Red Hat and Fedora systems.
-    if grep --quiet                 \
-            --regexp='fedora|rhel'  \
-            --extended-regexp       \
+    # Correct mouint point for Fedora systems.
+    if grep --quiet             \
+            --regexp='fedora'   \
             /etc/os-release; then
         usb_mount_point=/run/media/$USER
     fi
@@ -567,7 +566,7 @@ $(gettext "sudo useradd --create-home --comment '[USER]' [USERNAME]")
 $(gettext '# Administrator:')
 $(gettext '# Debian or Debian-based:')
 $(gettext 'sudo usermod --append --groups adm,sudo [USERNAME]')
-$(gettext '# Red Hat or Red Hat-based:')
+$(gettext '# Fedora or Fedora-based:')
 $(gettext 'sudo usermod --append --groups wheel [USERNAME]')
 $(gettext '# User sets password on first login:')
 $(gettext 'sudo passwd --delete --expire [USERNAME]')
@@ -792,10 +791,9 @@ term() {
     local text=''
     local usb_mount_point=/media/$USER
 
-    # Correct mouint point for Red Hat and Fedora systems.
-    if grep --quiet                 \
-            --regexp='fedora|rhel'  \
-            --extended-regexp       \
+    # Correct mouint point for Fedora systems.
+    if grep --quiet             \
+            --regexp='fedora'   \
             /etc/os-release; then
         usb_mount_point=/run/media/$USER
     fi

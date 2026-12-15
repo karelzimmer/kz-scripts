@@ -44,12 +44,12 @@ def check_debian_package_manager(PROGRAM_NAME: str) -> int:
     """
     check_debian_package_manager: list[str] = ['pkexec',
                                                '/usr/bin/kz_common-pkexec']
-    check_rhel: list[str] = ['grep', '--quiet', '--regexp=fedora|rhel',
-                             '--extended-regexp', '/etc/os-release']
+    check_fedora: list[str] = ['grep', '--quiet', '--regexp=fedora',
+                               '/etc/os-release']
     sleep: int = 5
     text: str = f'Wait {sleep}s for another package manager to finish...'
 
-    if subprocess.run(check_rhel,
+    if subprocess.run(check_fedora,
                       stdout=subprocess.DEVNULL,
                       stderr=subprocess.DEVNULL).returncode == 0:
         return 0

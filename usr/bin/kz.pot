@@ -129,293 +129,293 @@ msgstr ""
 msgid "arguments are not allowed"
 msgstr ""
 
-#: kz-backup:188 kz-restore:259
+#: kz-backup:187 kz-restore:258
 msgid "directory does not exist"
 msgstr ""
 
-#: kz-backup:210
+#: kz-backup:209
 #, sh-format
 msgid "Unsupported filesystem '$fstype' on $MEDIUM."
 msgstr ""
 
-#: kz-backup:212
+#: kz-backup:211
 msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 
-#: kz-backup:242 kz-backup:885 kz-desktop:294 kz-install:1021 kz-install:1075
-#: kz-menu:357 kz-menu:557 kz-restore:322 kz-restore:698 kz-setup:918
+#: kz-backup:241 kz-backup:883 kz-desktop:294 kz-install:1021 kz-install:1075
+#: kz-menu:357 kz-menu:557 kz-restore:321 kz-restore:696 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
 msgstr ""
 
-#: kz-backup:235 kz-restore:315
+#: kz-backup:234 kz-restore:314
 #, sh-format
 msgid "No usb medium found on $usb_mount_point."
 msgstr ""
 
-#: kz-backup:237 kz-restore:317
+#: kz-backup:236 kz-restore:316
 msgid "Connect a usb medium."
 msgstr ""
 
-#: kz-backup:270 kz-backup:279 kz-restore:280 kz-restore:289
+#: kz-backup:269 kz-backup:278 kz-restore:279 kz-restore:288
 msgid "The backup has to be renamed!"
 msgstr ""
 
-#: kz-backup:271 kz-backup:280 kz-restore:281 kz-restore:290
+#: kz-backup:270 kz-backup:279 kz-restore:280 kz-restore:289
 #, sh-format
 msgid "From: $old"
 msgstr ""
 
-#: kz-backup:272 kz-backup:281
+#: kz-backup:271 kz-backup:280
 #, sh-format
 msgid "to  : $TARGET"
 msgstr ""
 
-#: kz-backup:296 kz-backup:372 kz-restore:353 kz-restore:429
+#: kz-backup:295 kz-backup:371 kz-restore:352 kz-restore:428
 msgid "Select a USB medium:"
 msgstr ""
 
-#: kz-backup:307 kz-restore:364
+#: kz-backup:306 kz-restore:363
 msgid "No USB medium selected."
 msgstr ""
 
-#: kz-backup:329 kz-backup:350 kz-install:551 kz-install:574 kz-menu:203
-#: kz-menu:239 kz-menu:410 kz-menu:446 kz-restore:386 kz-restore:407
+#: kz-backup:328 kz-backup:349 kz-install:551 kz-install:574 kz-menu:203
+#: kz-menu:239 kz-menu:410 kz-menu:446 kz-restore:385 kz-restore:406
 #: kz-setup:534 kz-setup:557
 msgid "Continue"
 msgstr ""
 
-#: kz-backup:330 kz-install:552 kz-restore:387 kz-setup:535
+#: kz-backup:329 kz-install:552 kz-restore:386 kz-setup:535
 msgid "SELECT"
 msgstr ""
 
-#: kz-backup:331 kz-restore:388
+#: kz-backup:330 kz-restore:387
 msgid "MEDIUM"
 msgstr ""
 
-#: kz-backup:369 kz-restore:426
+#: kz-backup:368 kz-restore:425
 msgid "More than one USB medium is connected."
 msgstr ""
 
-#: kz-backup:492
+#: kz-backup:491
 msgid "This folder contains files created by kz-backup."
 msgstr ""
 
-#: kz-backup:493
+#: kz-backup:492
 msgid "These files are used by kz-restore and others."
 msgstr ""
 
-#: kz-backup:495
+#: kz-backup:494
 msgid "Further reading:"
 msgstr ""
 
-#: kz-backup:450
+#: kz-backup:449
 msgid "[BEGIN] List of manual installed packages"
 msgstr ""
 
-#: kz-backup:451
+#: kz-backup:450
 msgid "[END] List of manual installed packages"
 msgstr ""
 
-#: kz-backup:452
+#: kz-backup:451
 msgid "[BEGIN] List of installed snaps"
 msgstr ""
 
-#: kz-backup:453
+#: kz-backup:452
 msgid "[END] List of installed snaps"
 msgstr ""
 
-#: kz-backup:454
+#: kz-backup:453
 msgid "[BEGIN] List of installed Flatpak apps"
 msgstr ""
 
-#: kz-backup:455
+#: kz-backup:454
 msgid "[END] List of installed Flatpak apps"
 msgstr ""
 
-#: kz-backup:512
+#: kz-backup:511
 msgid "USERNAME|UID|GID|USER"
 msgstr ""
 
-#: kz-backup:547 kz-backup:563
+#: kz-backup:546 kz-backup:562
 msgid "Additional users can be added manually:"
 msgstr ""
 
-#: kz-backup:549 kz-backup:597
+#: kz-backup:548 kz-backup:596
 msgid ""
 "1. Press the Super key[1], type 'user' and click behind Settings on Users."
 msgstr ""
 
-#: kz-backup:551
+#: kz-backup:550
 msgid "2. Click on Unlock and then Add User."
 msgstr ""
 
-#: kz-backup:552
+#: kz-backup:551
 msgid "3. Enter Name [USER] and Username [USERNAME]."
 msgstr ""
 
-#: kz-backup:554 kz-backup:604 kz-backup:655
+#: kz-backup:553 kz-backup:603 kz-backup:654
 msgid "[1] Windows, command, or magnifying glass key."
 msgstr ""
 
-#: kz-backup:565
+#: kz-backup:564
 msgid "# Standard user:"
 msgstr ""
 
-#: kz-backup:566
+#: kz-backup:565
 msgid "sudo useradd --create-home --comment '[USER]' [USERNAME]"
 msgstr ""
 
-#: kz-backup:567
+#: kz-backup:566
 msgid "# Administrator:"
 msgstr ""
 
-#: kz-backup:568
+#: kz-backup:567
 msgid "# Debian or Debian-based:"
 msgstr ""
 
-#: kz-backup:569
+#: kz-backup:568
 msgid "sudo usermod --append --groups adm,sudo [USERNAME]"
 msgstr ""
 
-#: kz-backup:570
-msgid "# Red Hat or Red Hat-based:"
+#: kz-backup:569
+msgid "# Fedora or Fedora-based:"
 msgstr ""
 
-#: kz-backup:571
+#: kz-backup:570
 msgid "sudo usermod --append --groups wheel [USERNAME]"
 msgstr ""
 
-#: kz-backup:572
+#: kz-backup:571
 msgid "# User sets password on first login:"
 msgstr ""
 
-#: kz-backup:573
+#: kz-backup:572
 msgid "sudo passwd --delete --expire [USERNAME]"
 msgstr ""
 
-#: kz-backup:595
+#: kz-backup:594
 msgid "To set the users avatar:"
 msgstr ""
 
-#: kz-backup:599
+#: kz-backup:598
 msgid "2. Click on Change avatar (pencil icon)."
 msgstr ""
 
-#: kz-backup:600
+#: kz-backup:599
 msgid "3. Click Select a file."
 msgstr ""
 
-#: kz-backup:601
+#: kz-backup:600
 msgid "4. Select avatar.ico in Personal folder / Settings,"
 msgstr ""
 
-#: kz-backup:602
+#: kz-backup:601
 msgid "   or another picture file."
 msgstr ""
 
-#: kz-backup:649
+#: kz-backup:648
 msgid "To set the desktop background:"
 msgstr ""
 
-#: kz-backup:651
+#: kz-backup:650
 msgid "1.  Press the Super key[1], type 'file' and click on Files."
 msgstr ""
 
-#: kz-backup:652
+#: kz-backup:651
 msgid "2.  Right-click on desktop.ico in Personal folder / Settings,"
 msgstr ""
 
-#: kz-backup:653
+#: kz-backup:652
 msgid "    or another picture file, and choose Set as Background."
 msgstr ""
 
-#: kz-backup:295 kz-backup:686 kz-menu:77 kz-backup.desktop:10
+#: kz-backup:294 kz-backup:685 kz-menu:77 kz-backup.desktop:10
 msgid "Make backup"
 msgstr ""
 
-#: kz-backup:687
+#: kz-backup:686
 msgid "Preparing backup (this may take a while)"
 msgstr ""
 
-#: kz-backup:721 kz-backup:755 kz-backup:781 kz-restore:501 kz-restore:532
-#: kz-restore:555
+#: kz-backup:720 kz-backup:754 kz-backup:780 kz-restore:500 kz-restore:531
+#: kz-restore:554
 msgid "Writing data from memory (this may take a while)"
 msgstr ""
 
-#: kz-backup:857 kz-install:1046 kz-restore:670 kz-setup:960
+#: kz-backup:855 kz-install:1046 kz-restore:668 kz-setup:960
 msgid "Error messages"
 msgstr ""
 
-#: kz-backup:858
+#: kz-backup:856
 msgid "Backup ended with errors."
 msgstr ""
 
-#: kz-backup:834 kz-backup:860 kz-restore:646 kz-restore:673
+#: kz-backup:832 kz-backup:858 kz-restore:644 kz-restore:671
 msgid "Possible causes:"
 msgstr ""
 
-#: kz-backup:861
+#: kz-backup:859
 msgid "Were any files added or deleted during the backup, or"
 msgstr ""
 
-#: kz-backup:862 kz-restore:675
+#: kz-backup:860 kz-restore:673
 msgid "some files may not be readable or changeable, or"
 msgstr ""
 
-#: kz-backup:863
+#: kz-backup:861
 #, sh-format
 msgid "is there not enough space on $TARGET."
 msgstr ""
 
-#: kz-backup:839 kz-backup:865 kz-install:1050 kz-restore:651 kz-restore:678
+#: kz-backup:837 kz-backup:863 kz-install:1050 kz-restore:649 kz-restore:676
 #: kz-setup:964
 msgid "Actions to take:"
 msgstr ""
 
-#: kz-backup:866 kz-install:1051 kz-restore:679 kz-setup:965
+#: kz-backup:864 kz-install:1051 kz-restore:677 kz-setup:965
 msgid "Check the error messages after this."
 msgstr ""
 
-#: kz-backup:867
+#: kz-backup:865
 msgid "Try creating the back up again."
 msgstr ""
 
-#: kz-backup:820
+#: kz-backup:818
 msgid "The backup has been made."
 msgstr ""
 
-#: kz-backup:828 kz-restore:640
+#: kz-backup:826 kz-restore:638
 #, sh-format
 msgid "The USB medium $volume_name can be removed."
 msgstr ""
 
-#: kz-backup:832 kz-restore:644
+#: kz-backup:830 kz-restore:642
 #, sh-format
 msgid "The USB medium $volume_name could not be detached."
 msgstr ""
 
-#: kz-backup:835 kz-restore:647
+#: kz-backup:833 kz-restore:645
 msgid "A USB medium cannot be detached when it is 'busy' - for example,"
 msgstr ""
 
-#: kz-backup:836 kz-restore:648
+#: kz-backup:834 kz-restore:646
 msgid ""
 "when there are open files on it, or when some process has its working "
 "directory there."
 msgstr ""
 
-#: kz-backup:840 kz-restore:652
+#: kz-backup:838 kz-restore:650
 #, sh-format
 msgid "Leave the $MEDIUM folder."
 msgstr ""
 
-#: kz-backup:841 kz-restore:653
+#: kz-backup:839 kz-restore:651
 #, sh-format
 msgid "Close apps and windows related to the $volume_name medium."
 msgstr ""
 
-#: kz-backup:843 kz-restore:655
+#: kz-backup:841 kz-restore:653
 msgid "Remember to safely(!) remove the USB medium."
 msgstr ""
 
@@ -485,7 +485,7 @@ msgstr ""
 msgid "Install Debian package (this may take a while)..."
 msgstr ""
 
-#: kz-build:646 kz-get:215
+#: kz-build:646 kz-get:214
 msgid "Please note: the development version of the kz package is installed"
 msgstr ""
 
@@ -591,11 +591,11 @@ msgstr ""
 msgid "Program {} encountered an error."
 msgstr ""
 
-#: kz_common.py:236 kz_common.sh:115
+#: kz_common.py:236 kz_common.sh:114
 msgid "fatal: no systemd available"
 msgstr ""
 
-#: kz_common.py:242 kz_common.sh:122
+#: kz_common.py:242 kz_common.sh:121
 msgid "fatal: no os release available"
 msgstr ""
 
@@ -611,35 +611,35 @@ msgstr ""
 msgid "kz version 4.2.1 (built {})."
 msgstr ""
 
-#: kz_common.py:332 kz_common.sh:260
+#: kz_common.py:332 kz_common.sh:259
 msgid "Written by Karel Zimmer <info@karelzimmer.nl>."
 msgstr ""
 
-#: kz_common.py:333 kz_common.sh:261
+#: kz_common.py:333 kz_common.sh:260
 msgid "License CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0>."
 msgstr ""
 
-#: kz_common.sh:225
+#: kz_common.sh:224
 #, sh-format
 msgid "Type 'man $program_name' for more information."
 msgstr ""
 
-#: kz_common.sh:243
+#: kz_common.sh:242
 #, sh-format
 msgid "Type '$program_name --help' for more information."
 msgstr ""
 
-#: kz_common.sh:258
+#: kz_common.sh:257
 #, sh-format
 msgid "kz version 4.2.1 (built $build_id)."
 msgstr ""
 
-#: kz_common.sh:306 kz-get:242
+#: kz_common.sh:305 kz-get:241
 #, sh-format
 msgid "Program $PROGRAM_NAME encountered an error."
 msgstr ""
 
-#: kz_common.sh:350
+#: kz_common.sh:349
 #, sh-format
 msgid "Program $PROGRAM_NAME has been interrupted."
 msgstr ""
@@ -801,23 +801,23 @@ msgstr ""
 msgid "To complete the set up of the development environment, please run:"
 msgstr ""
 
-#: kz-get:104 kz-install:763
+#: kz-get:103 kz-install:763
 msgid "Already performed by the administrator."
 msgstr ""
 
-#: kz-get:220
+#: kz-get:219
 msgid "Package kz has been successfully installed."
 msgstr ""
 
-#: kz-get:222
+#: kz-get:221
 msgid "Now follow the steps as described in the Checklist installation."
 msgstr ""
 
-#: kz-get:228
+#: kz-get:227
 msgid "Type 'exit' to close this window."
 msgstr ""
 
-#: kz-get:224 kz-menu:345
+#: kz-get:223 kz-menu:345
 msgid "Checklist installation can be found on https://karelzimmer.nl/en."
 msgstr ""
 
@@ -1181,11 +1181,11 @@ msgstr ""
 msgid "Command menu"
 msgstr ""
 
-#: kz-backup:379 kz-menu:60 kz-menu:204 kz-menu:240 kz-restore:436
+#: kz-backup:378 kz-menu:60 kz-menu:204 kz-menu:240 kz-restore:435
 msgid "Exit"
 msgstr ""
 
-#: kz-backup:383 kz-restore:440
+#: kz-backup:382 kz-restore:439
 #, sh-format
 msgid "Select number [1-$max_choices]: "
 msgstr ""
@@ -1218,7 +1218,7 @@ msgstr ""
 msgid "Show WiFi details"
 msgstr ""
 
-#: kz-menu:80 kz-restore:173 kz-restore:352 kz-restore:469
+#: kz-menu:80 kz-restore:173 kz-restore:351 kz-restore:468
 #: kz-restore.desktop:10
 msgid "Restore backup"
 msgstr ""
@@ -1354,38 +1354,38 @@ msgstr ""
 msgid "The backup will be restored"
 msgstr ""
 
-#: kz-restore:282 kz-restore:291
+#: kz-restore:281 kz-restore:290
 #, sh-format
 msgid "to  : $SOURCE"
 msgstr ""
 
-#: kz-restore:297
+#: kz-restore:296
 #, sh-format
 msgid "No backup_${HOSTNAME}_$USER found in $MEDIUM."
 msgstr ""
 
-#: kz-restore:470
+#: kz-restore:469
 msgid "Preparing restore (this can take a while)"
 msgstr ""
 
-#: kz-restore:671
+#: kz-restore:669
 msgid "Restore ended with errors."
 msgstr ""
 
-#: kz-restore:674
+#: kz-restore:672
 msgid "Were any files added or deleted during the restore, or"
 msgstr ""
 
-#: kz-restore:676
+#: kz-restore:674
 #, sh-format
 msgid "is there not enough space on $HOME."
 msgstr ""
 
-#: kz-restore:680
+#: kz-restore:678
 msgid "Try restoring the back up again."
 msgstr ""
 
-#: kz-restore:632
+#: kz-restore:630
 #, sh-format
 msgid "The backup has been restored."
 msgstr ""

@@ -10,7 +10,8 @@
 # kz-scripts
 
 Scripts for installing and managing Debian and Debian-based systems such as
-Ubuntu, and Red Hat and Red Hat-based systems such as Rocky Linux.
+Ubuntu and Linux Mint, and Fedora and Fedora-based systems such as Rocky Linux
+and AlmaLinux.
 
 Part of Debian and RPM package *kz*, named after its creator, Karel Zimmer.
 

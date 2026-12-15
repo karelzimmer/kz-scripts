@@ -37,9 +37,8 @@ kz.check_debian_package_manager() {
     local -i sleep=5
     local text="Wait ${sleep}s for another package manager to finish..."
 
-    if grep --quiet                 \
-            --regexp='fedora|rhel'  \
-            --extended-regexp       \
+    if grep --quiet             \
+            --regexp='fedora'   \
             /etc/os-release; then
         return 0
     fi
