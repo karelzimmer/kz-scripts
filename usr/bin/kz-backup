@@ -679,7 +679,6 @@ $(find "$HOME" -type d -name ".git" -printf "%P\n" | sed 's|/.git||')
 .gvfs/
 .local/share/flatpak/
 .local/share/gvfs-metadata/
-.local/share/Trash/
 .thumbnails/
 .var/app/*/cache/
 /.Private
