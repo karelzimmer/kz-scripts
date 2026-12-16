@@ -489,7 +489,7 @@ msgstr ""
 msgid "Please note: the development version of the kz package is installed"
 msgstr ""
 
-#: kz-build:652 kz-check:608 kz-deploy:324
+#: kz-build:652 kz-check:607 kz-deploy:324
 msgid "Please check all the messages above and fix them."
 msgstr ""
 
@@ -536,52 +536,52 @@ msgstr ""
 msgid "Check scripts (this may take a while)..."
 msgstr ""
 
-#: kz-check:379
+#: kz-check:378
 msgid "Unknown script. Function check_code cannot check script code."
 msgstr ""
 
-#: kz-check:403
+#: kz-check:402
 #, sh-format
 msgid "Script $scriptname --usage returned an error."
 msgstr ""
 
-#: kz-check:415
+#: kz-check:414
 #, sh-format
 msgid "Desktop configuration file $dir/$scriptname.desktop not found."
 msgstr ""
 
-#: kz-check:426
+#: kz-check:425
 #, sh-format
 msgid "Tab completion script $dir/$scriptname not found."
 msgstr ""
 
-#: kz-check:437
+#: kz-check:436
 #, sh-format
 msgid ""
 "Polkit action definition file $dir/nl.karelzimmer.$scriptname.policy not "
 "found."
 msgstr ""
 
-#: kz-check:459 kz-check:469
+#: kz-check:458 kz-check:468
 #, sh-format
 msgid "Manual $dir{1,5}/$scriptname.{1,5} not found."
 msgstr ""
 
-#: kz-check:482
+#: kz-check:481
 #, sh-format
 msgid "lexgrog/mandb: manual is incorrect"
 msgstr ""
 
-#: kz-check:519
+#: kz-check:518
 #, sh-format
 msgid "One or more lines are too long (>79):"
 msgstr ""
 
-#: kz-check:573
+#: kz-check:572
 msgid "Flagged annotation found."
 msgstr ""
 
-#: kz-check:592
+#: kz-check:591
 msgid "End spaces found."
 msgstr ""
 
@@ -1697,7 +1697,7 @@ msgstr ""
 msgid "Execute the nmcli command requiring root privileges"
 msgstr ""
 
-#: kz-build:656 kz-check:612 kz-deploy:328 kz-dev:387 kz-post-migrate:71
+#: kz-build:656 kz-check:611 kz-deploy:328 kz-dev:387 kz-post-migrate:71
 #: kz-update:341
 msgid "Complete!"
 msgstr ""
