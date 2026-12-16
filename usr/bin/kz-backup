@@ -670,10 +670,45 @@ create_backup() {
         )
 
     cat <<EOF > "$exclude_file"
-# Exclude cache files
-.cache/
-# Exclude Git-managed directories
+# --- Git-managed directories ---
 $(find "$HOME" -type d -name ".git" -printf "%P\n" | sed 's|/.git||')
+
+# --- System & Desktop ---
+.cache/
+.dbus/
+.gvfs/
+.local/share/flatpak/
+.local/share/gvfs-metadata/
+.local/share/Trash/
+.thumbnails/
+.var/app/*/cache/
+/.Private
+snap/
+
+# --- Browsers ---
+.config/chromium/*/Cache*
+.config/google-chrome/*/Cache*
+.config/google-chrome/*/Code Cache*
+.mozilla/firefox/*/Cache*
+.mozilla/firefox/*/storage/default/
+
+# --- VS Code ---
+.config/Code/Cache/
+.config/Code/CachedData/
+.config/Code/CachedExtensionVSIXs/
+.config/Code/Code Cache/
+.config/Code/Crashpad/
+.config/Code/GPUCache/
+.config/Code/logs/
+.config/Code/Service Worker/
+.config/Code/User/globalStorage/
+.config/Code/User/workspaceStorage/
+.vscode/extensions/
+
+# --- Temp & Swap ---
+*.swp
+*.tmp
+*~
 EOF
 
     ERROR_LOG=$(
