@@ -537,7 +537,7 @@ ${BLUE}$scriptdir / $scriptname${NORMAL}"
 # This function checks Shell script code.
 check_bashate() {
     cd "$scriptdir"
-    bashate --max-line-length 79 "$scriptname" || ERR_FLAG=true
+    bashate --max-line-length=79 "$scriptname" || ERR_FLAG=true
     cd "$scripts_repo"
 }
 
