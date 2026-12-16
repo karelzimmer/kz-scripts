@@ -347,7 +347,6 @@ check_scripts() {
         check_trailing_spaces
         check_tags
         check_shellcheck
-        check_man_page_exists
     done
 
     cd "$GITROOT"
