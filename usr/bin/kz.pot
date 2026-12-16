@@ -142,7 +142,7 @@ msgstr ""
 msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 
-#: kz-backup:241 kz-backup:883 kz-desktop:294 kz-install:1021 kz-install:1075
+#: kz-backup:241 kz-backup:918 kz-desktop:294 kz-install:1021 kz-install:1075
 #: kz-menu:357 kz-menu:557 kz-restore:321 kz-restore:696 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
@@ -330,92 +330,92 @@ msgstr ""
 msgid "    or another picture file, and choose Set as Background."
 msgstr ""
 
-#: kz-backup:294 kz-backup:685 kz-menu:77 kz-backup.desktop:10
+#: kz-backup:294 kz-backup:720 kz-menu:77 kz-backup.desktop:10
 msgid "Make backup"
 msgstr ""
 
-#: kz-backup:686
+#: kz-backup:721
 msgid "Preparing backup (this may take a while)"
 msgstr ""
 
-#: kz-backup:720 kz-backup:754 kz-backup:780 kz-restore:500 kz-restore:531
+#: kz-backup:755 kz-backup:789 kz-backup:815 kz-restore:500 kz-restore:531
 #: kz-restore:554
 msgid "Writing data from memory (this may take a while)"
 msgstr ""
 
-#: kz-backup:855 kz-install:1046 kz-restore:668 kz-setup:960
+#: kz-backup:890 kz-install:1046 kz-restore:668 kz-setup:960
 msgid "Error messages"
 msgstr ""
 
-#: kz-backup:856
+#: kz-backup:891
 msgid "Backup ended with errors."
 msgstr ""
 
-#: kz-backup:832 kz-backup:858 kz-restore:644 kz-restore:671
+#: kz-backup:867 kz-backup:893 kz-restore:644 kz-restore:671
 msgid "Possible causes:"
 msgstr ""
 
-#: kz-backup:859
+#: kz-backup:894
 msgid "Were any files added or deleted during the backup, or"
 msgstr ""
 
-#: kz-backup:860 kz-restore:673
+#: kz-backup:895 kz-restore:673
 msgid "some files may not be readable or changeable, or"
 msgstr ""
 
-#: kz-backup:861
+#: kz-backup:896
 #, sh-format
 msgid "is there not enough space on $TARGET."
 msgstr ""
 
-#: kz-backup:837 kz-backup:863 kz-install:1050 kz-restore:649 kz-restore:676
+#: kz-backup:872 kz-backup:898 kz-install:1050 kz-restore:649 kz-restore:676
 #: kz-setup:964
 msgid "Actions to take:"
 msgstr ""
 
-#: kz-backup:864 kz-install:1051 kz-restore:677 kz-setup:965
+#: kz-backup:899 kz-install:1051 kz-restore:677 kz-setup:965
 msgid "Check the error messages after this."
 msgstr ""
 
-#: kz-backup:865
+#: kz-backup:900
 msgid "Try creating the back up again."
 msgstr ""
 
-#: kz-backup:818
+#: kz-backup:853
 msgid "The backup has been made."
 msgstr ""
 
-#: kz-backup:826 kz-restore:638
+#: kz-backup:861 kz-restore:638
 #, sh-format
 msgid "The USB medium $volume_name can be removed."
 msgstr ""
 
-#: kz-backup:830 kz-restore:642
+#: kz-backup:865 kz-restore:642
 #, sh-format
 msgid "The USB medium $volume_name could not be detached."
 msgstr ""
 
-#: kz-backup:833 kz-restore:645
+#: kz-backup:868 kz-restore:645
 msgid "A USB medium cannot be detached when it is 'busy' - for example,"
 msgstr ""
 
-#: kz-backup:834 kz-restore:646
+#: kz-backup:869 kz-restore:646
 msgid ""
 "when there are open files on it, or when some process has its working "
 "directory there."
 msgstr ""
 
-#: kz-backup:838 kz-restore:650
+#: kz-backup:873 kz-restore:650
 #, sh-format
 msgid "Leave the $MEDIUM folder."
 msgstr ""
 
-#: kz-backup:839 kz-restore:651
+#: kz-backup:874 kz-restore:651
 #, sh-format
 msgid "Close apps and windows related to the $volume_name medium."
 msgstr ""
 
-#: kz-backup:841 kz-restore:653
+#: kz-backup:876 kz-restore:653
 msgid "Remember to safely(!) remove the USB medium."
 msgstr ""
 
