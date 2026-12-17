@@ -194,7 +194,7 @@ process_kz_rpm_package() {
     fi
 
     # Install kz rpm package.
-    printf '%s' '[1/1] Install...'
+    printf '%s' 'Install...'
     sudo dnf "$install" --assumeyes "$kz_rpm_site_file" |& $PROGRAM_LOGS
 }
 
