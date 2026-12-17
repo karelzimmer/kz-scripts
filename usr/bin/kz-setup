@@ -914,7 +914,7 @@ apps and changing user settings.")"
         fi
         kz.infomsg "$text"
 
-        if [[ -f /tmp/kz-setup-need-logout && $UI_MODE = 'cli' ]]; then
+        if [[ $UI_MODE = 'cli' ]]; then
             prompt=$(gettext 'Press the Enter key to continue [Enter]: ')
             read -rp "$prompt" < /dev/tty
         fi
