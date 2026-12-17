@@ -997,7 +997,7 @@ term() {
 # success.
 term_success() {
     local prompt=''
-    local reboot='systemctl --check-inhibitors=no reboot'
+    local cmd='sudo reboot'
     local text=''
 
     text=$(gettext "Apps install completed.")
@@ -1026,9 +1026,9 @@ changing system settings.")"
         if [[ $UI_MODE = 'gui' ]]; then
             pkexec  /usr/bin/kz-install-pkexec  \
                     "${XDG_CURRENT_DESKTOP-}"   \
-                    "$reboot"
+                    "$cmd"
         else
-            eval "$reboot"
+            eval "$cmd"
         fi
     fi
 
