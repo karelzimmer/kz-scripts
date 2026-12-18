@@ -145,7 +145,7 @@ msgstr ""
 "Ondersteunde Linux-bestandssystemen zijn bijvoorbeeld ext4, XFS of Btrfs."
 
 #: kz-backup:241 kz-backup:917 kz-desktop:294 kz-install:1022 kz-install:1076
-#: kz-menu:357 kz-menu:562 kz-restore:321 kz-restore:696 kz-setup:918
+#: kz-menu:357 kz-menu:560 kz-restore:321 kz-restore:696 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
 msgstr "Druk op de Enter-toets om door te gaan [Enter]: "
@@ -182,7 +182,7 @@ msgid "No USB medium selected."
 msgstr "Geen USB-medium geselecteerd."
 
 #: kz-backup:328 kz-backup:349 kz-install:551 kz-install:574 kz-menu:203
-#: kz-menu:239 kz-menu:415 kz-menu:451 kz-restore:385 kz-restore:406
+#: kz-menu:239 kz-menu:413 kz-menu:449 kz-restore:385 kz-restore:406
 #: kz-setup:534 kz-setup:557
 msgid "Continue"
 msgstr "Verder"
@@ -1095,7 +1095,7 @@ msgid "APP"
 msgstr "APP"
 
 #: kz-install:381 kz-install:408 kz-install:443 kz-install:554 kz-install:603
-#: kz-menu:208 kz-menu:268 kz-menu:420 kz-menu:480 kz-setup:366 kz-setup:393
+#: kz-menu:208 kz-menu:268 kz-menu:418 kz-menu:478 kz-setup:366 kz-setup:393
 #: kz-setup:427 kz-setup:537 kz-setup:586
 msgid "DESCRIPTION"
 msgstr "BESCHRIJVING"
@@ -1222,7 +1222,7 @@ msgstr "Installatie afronden"
 msgid "Set up user"
 msgstr "Gebruiker inrichten"
 
-#: kz-menu:59 kz-menu:73 kz-menu:445
+#: kz-menu:59 kz-menu:73 kz-menu:443
 msgid "Command menu"
 msgstr "Opdrachtmenu"
 
@@ -1276,23 +1276,23 @@ msgstr "Apps instellen"
 msgid "Go to installation menu"
 msgstr "Ga naar installatiemenu"
 
-#: kz-menu:90 kz-menu:416 kz-menu:452
+#: kz-menu:90 kz-menu:414 kz-menu:450
 msgid "Back"
 msgstr "Terug"
 
-#: kz-menu:202 kz-menu:234 kz-menu:414 kz-menu:446
+#: kz-menu:202 kz-menu:234 kz-menu:412 kz-menu:444
 msgid "Select a choice:"
 msgstr "Selecteer een keuze:"
 
-#: kz-menu:205 kz-menu:417
+#: kz-menu:205 kz-menu:415
 msgid "CHOICE"
 msgstr "KEUZE"
 
-#: kz-menu:206 kz-menu:266 kz-menu:418 kz-menu:478
+#: kz-menu:206 kz-menu:266 kz-menu:416 kz-menu:476
 msgid "NUMBER"
 msgstr "NUMMER"
 
-#: kz-menu:207 kz-menu:267 kz-menu:419 kz-menu:479
+#: kz-menu:207 kz-menu:267 kz-menu:417 kz-menu:477
 msgid "ACTION"
 msgstr "ACTIE"
 
@@ -1326,28 +1326,28 @@ msgstr "3. Start de computer op vanaf deze USB-stick."
 msgid "4. Install Linux."
 msgstr "4. Installeer Linux."
 
-#: kz-menu:489
+#: kz-menu:487
 #, sh-format
 msgid "Run number [1-$MENU2_LINES]: "
 msgstr "Voer uit nummer [1-$MENU2_LINES]: "
 
-#: kz-menu:640
+#: kz-menu:636
 msgid "The following will be executed:"
 msgstr "Het volgende zal worden uitgevoerd:"
 
-#: kz-menu:664 kz-menu:685 kz-menu:702 kz-restore:176
+#: kz-menu:660 kz-menu:681 kz-menu:698 kz-restore:176
 msgid "Proceed?"
 msgstr "Verder gaan?"
 
-#: kz-menu:671 kz-restore:197
+#: kz-menu:667 kz-restore:197
 msgid "Yes"
 msgstr "Ja"
 
-#: kz-menu:672 kz-restore:198
+#: kz-menu:668 kz-restore:198
 msgid "No"
 msgstr "Nee"
 
-#: kz-menu:703 kz-restore:223
+#: kz-menu:699 kz-restore:223
 #, sh-format
 msgid "$prompt [Y/n]: "
 msgstr "$prompt [J/n]: "
