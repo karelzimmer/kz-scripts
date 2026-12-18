@@ -429,12 +429,12 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assume
 # - Microsoft TrueType core fonts like Arial, Times New Roman, and Verdana, and
 # - MS Word fonts like Calibri, Cambria, and Arial, for better compatibility
 # -----------------------------------------------------------------------------
-if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-release; then echo 'ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true' | sudo debconf-set-selections && sudo apt-get install --assume-yes fonts-croscore fonts-crosextra-caladea fonts-crosextra-carlito fonts-recommended libreoffice libreoffice-gtk3 ttf-mscorefonts-installer && sudo fc-cache -fv; fi
-if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes cabextract flatpak fontconfig google-carlito-fonts google-crosextra-caladea-fonts liberation-fonts xorg-x11-font-utils && sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && sudo flatpak install --assumeyes flathub app/org.libreoffice.LibreOffice && rpm --install --nodigest --nosignature https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm && sudo fc-cache -fv; fi
+if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes fonts-croscore fonts-crosextra-caladea fonts-crosextra-carlito fonts-recommended fonts-liberation libreoffice libreoffice-gtk3; fi
+if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes flatpak fontconfig google-carlito-fonts google-crosextra-caladea-fonts liberation-fonts && sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && sudo flatpak install --assumeyes flathub app/org.libreoffice.LibreOffice; fi
 
 #|remove|libreoffice|*|office suite
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes fonts-croscore fonts-crosextra-caladea fonts-crosextra-carlito fonts-recommended libreoffice libreoffice-gtk3 ttf-mscorefonts-installer && sudo fc-cache -fv; fi
-if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes cabextract flatpak fontconfig google-carlito-fonts google-crosextra-caladea-fonts liberation-fonts xorg-x11-font-utils && sudo flatpak uninstall --assumeyes app/org.libreoffice.LibreOffice && sudo dnf remove --assumeyes msttcore-fonts-installer && sudo fc-cache -fv; fi
+if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes flatpak fontconfig google-carlito-fonts google-crosextra-caladea-fonts liberation-fonts && sudo flatpak uninstall --assumeyes app/org.libreoffice.LibreOffice && sudo dnf remove --assumeyes msttcore-fonts-installer && sudo fc-cache -fv; fi
 
 #|install|linters|pc06 pc07|analyse scripts
 # -----------------------------------------------------------------------------
