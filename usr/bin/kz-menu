@@ -380,6 +380,11 @@ process_menu1_choice4() {
     local title="${MENU1_ACTIONS[4]} (${MENU1_DESCS[4]})"
 
     process_commands
+    # If on server, exit after processing the command. User has to logout
+    # manually.
+    if [[ ! ${XDG_CURRENT_DESKTOP-} ]]; then
+        exit 0
+    fi
 }
 
 
@@ -590,6 +595,11 @@ process_menu2_choice5() {
     local title="${MENU2_ACTIONS[5]} (${MENU2_DESCS[5]})"
 
     process_commands
+    # If on server, exit after processing the command. User has to logout
+    # manually.
+    if [[ ! ${XDG_CURRENT_DESKTOP-} ]]; then
+        exit 0
+    fi
 }
 
 

@@ -143,7 +143,7 @@ msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 
 #: kz-backup:241 kz-backup:917 kz-desktop:294 kz-install:1022 kz-install:1076
-#: kz-menu:357 kz-menu:557 kz-restore:321 kz-restore:696 kz-setup:918
+#: kz-menu:357 kz-menu:562 kz-restore:321 kz-restore:696 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
 msgstr ""
@@ -180,7 +180,7 @@ msgid "No USB medium selected."
 msgstr ""
 
 #: kz-backup:328 kz-backup:349 kz-install:551 kz-install:574 kz-menu:203
-#: kz-menu:239 kz-menu:410 kz-menu:446 kz-restore:385 kz-restore:406
+#: kz-menu:239 kz-menu:415 kz-menu:451 kz-restore:385 kz-restore:406
 #: kz-setup:534 kz-setup:557
 msgid "Continue"
 msgstr ""
@@ -1057,7 +1057,7 @@ msgid "APP"
 msgstr ""
 
 #: kz-install:381 kz-install:408 kz-install:443 kz-install:554 kz-install:603
-#: kz-menu:208 kz-menu:268 kz-menu:415 kz-menu:475 kz-setup:366 kz-setup:393
+#: kz-menu:208 kz-menu:268 kz-menu:420 kz-menu:480 kz-setup:366 kz-setup:393
 #: kz-setup:427 kz-setup:537 kz-setup:586
 msgid "DESCRIPTION"
 msgstr ""
@@ -1177,7 +1177,7 @@ msgstr ""
 msgid "Set up user"
 msgstr ""
 
-#: kz-menu:59 kz-menu:73 kz-menu:440
+#: kz-menu:59 kz-menu:73 kz-menu:445
 msgid "Command menu"
 msgstr ""
 
@@ -1231,23 +1231,23 @@ msgstr ""
 msgid "Go to installation menu"
 msgstr ""
 
-#: kz-menu:90 kz-menu:411 kz-menu:447
+#: kz-menu:90 kz-menu:416 kz-menu:452
 msgid "Back"
 msgstr ""
 
-#: kz-menu:202 kz-menu:234 kz-menu:409 kz-menu:441
+#: kz-menu:202 kz-menu:234 kz-menu:414 kz-menu:446
 msgid "Select a choice:"
 msgstr ""
 
-#: kz-menu:205 kz-menu:412
+#: kz-menu:205 kz-menu:417
 msgid "CHOICE"
 msgstr ""
 
-#: kz-menu:206 kz-menu:266 kz-menu:413 kz-menu:473
+#: kz-menu:206 kz-menu:266 kz-menu:418 kz-menu:478
 msgid "NUMBER"
 msgstr ""
 
-#: kz-menu:207 kz-menu:267 kz-menu:414 kz-menu:474
+#: kz-menu:207 kz-menu:267 kz-menu:419 kz-menu:479
 msgid "ACTION"
 msgstr ""
 
@@ -1280,28 +1280,28 @@ msgstr ""
 msgid "4. Install Linux."
 msgstr ""
 
-#: kz-menu:484
+#: kz-menu:489
 #, sh-format
 msgid "Run number [1-$MENU2_LINES]: "
 msgstr ""
 
-#: kz-menu:630
+#: kz-menu:640
 msgid "The following will be executed:"
 msgstr ""
 
-#: kz-menu:654 kz-menu:675 kz-menu:692 kz-restore:176
+#: kz-menu:664 kz-menu:685 kz-menu:702 kz-restore:176
 msgid "Proceed?"
 msgstr ""
 
-#: kz-menu:661 kz-restore:197
+#: kz-menu:671 kz-restore:197
 msgid "Yes"
 msgstr ""
 
-#: kz-menu:662 kz-restore:198
+#: kz-menu:672 kz-restore:198
 msgid "No"
 msgstr ""
 
-#: kz-menu:693 kz-restore:223
+#: kz-menu:703 kz-restore:223
 #, sh-format
 msgid "$prompt [Y/n]: "
 msgstr ""
