@@ -820,7 +820,6 @@ install_apps() {
     else
         process_command_file
     fi
-
 }
 
 
