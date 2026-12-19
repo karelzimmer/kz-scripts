@@ -155,7 +155,7 @@ kz.logmsg() {
     local message=''
     local priority=''
 
-    priority=$1
+    priority=${1^^}
     shift
     message=$*
 
@@ -167,7 +167,7 @@ kz.logmsg() {
     message="${message//$'\r'/[CR]}"
     message="${message//$'\t'/[TAB]}"
 
-    case "${priority^^}" in
+    case "$priority" in
         ERROR )
             printf      '%b\n'                          \
                         "[ERROR] $message"              |
@@ -176,13 +176,13 @@ kz.logmsg() {
             ;;
         START | STOP )
             printf      '%b\n'                          \
-                        "[${priority^^}] $message"      |
+                        "[$priority] $message"      |
             systemd-cat --identifier="$PROGRAM_NAME"    \
                         --priority=notice
             ;;
         *)
             printf      '%b\n'                          \
-                        "[${priority^^}] $message"      |
+                        "[$priority] $message"      |
             systemd-cat --identifier="$PROGRAM_NAME"    \
                         --priority=info
             ;;
