@@ -248,10 +248,10 @@ kz-desktop --addaft=virt-manager
 kz-desktop --delete=virt-manager
 
 #|setup|libreoffice|*|office suite
-kz-desktop --addaft=libreoffice-writer && kz-desktop --addaft=org.libreoffice.LibreOffice.writer
+kz-desktop --addaft=libreoffice-writer
 
 #|reset|libreoffice|*|office suite
-kz-desktop --delete=libreoffice-writer && kz-desktop --delete=org.libreoffice.LibreOffice.writer
+kz-desktop --delete=libreoffice-writer
 
 #|setup|lynis|#none|security auditing & hardening
 git clone https://github.com/CISOfy/lynis.git "$HOME/lynis"
