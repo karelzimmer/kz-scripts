@@ -142,7 +142,7 @@ msgstr ""
 msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 
-#: kz-backup:241 kz-backup:917 kz-desktop:294 kz-install:1022 kz-install:1076
+#: kz-backup:241 kz-backup:917 kz-desktop:294 kz-install:1022 kz-install:1074
 #: kz-menu:357 kz-menu:560 kz-restore:321 kz-restore:696 kz-setup:919
 #: kz-setup:990
 msgid "Press the Enter key to continue [Enter]: "
@@ -343,7 +343,7 @@ msgstr ""
 msgid "Writing data from memory (this may take a while)"
 msgstr ""
 
-#: kz-backup:889 kz-install:1047 kz-restore:668 kz-setup:961
+#: kz-backup:889 kz-install:1045 kz-restore:668 kz-setup:961
 msgid "Error messages"
 msgstr ""
 
@@ -368,12 +368,12 @@ msgstr ""
 msgid "is there not enough space on $TARGET."
 msgstr ""
 
-#: kz-backup:871 kz-backup:897 kz-install:1051 kz-restore:649 kz-restore:676
+#: kz-backup:871 kz-backup:897 kz-install:1049 kz-restore:649 kz-restore:676
 #: kz-setup:965
 msgid "Actions to take:"
 msgstr ""
 
-#: kz-backup:898 kz-install:1052 kz-restore:677 kz-setup:966
+#: kz-backup:898 kz-install:1050 kz-restore:677 kz-setup:966
 msgid "Check the error messages after this."
 msgstr ""
 
@@ -1111,15 +1111,15 @@ msgstr ""
 msgid "Authentication is required to continue."
 msgstr ""
 
-#: kz-install:1048
+#: kz-install:1046
 msgid "The installation of the following apps contains errors:"
 msgstr ""
 
-#: kz-install:1055
+#: kz-install:1053
 msgid "Try to install the apps again."
 msgstr ""
 
-#: kz-install:1057
+#: kz-install:1055
 msgid "Try to remove the apps again."
 msgstr ""
 

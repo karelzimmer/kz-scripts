@@ -1025,9 +1025,7 @@ changing system settings.")"
 
     if [[ -f /tmp/kz-install-need-reboot ]]; then
         if [[ $UI_MODE = 'gui' ]]; then
-            pkexec  /usr/bin/kz-install-pkexec  \
-                    "${XDG_CURRENT_DESKTOP-}"   \
-                    "$cmd"
+            pkexec /usr/bin/kz-install-pkexec "${XDG_CURRENT_DESKTOP-}" "$cmd"
         else
             eval "$cmd"
         fi
