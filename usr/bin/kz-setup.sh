@@ -253,12 +253,12 @@ kz-desktop --addaft=libreoffice-writer
 kz-desktop --delete=libreoffice-writer
 
 #|setup|lynis|#none|security auditing & hardening
-git clone https://github.com/CISOfy/lynis.git "$HOME/lynis"
 # -----------------------------------------------------------------------------
 # Usage:
 # $ cd ~/lynis
 # $ [sudo] ./lynis audit system
 # -----------------------------------------------------------------------------
+git clone https://github.com/CISOfy/lynis.git "$HOME/lynis"
 
 #|reset|lynis|#none|security auditing & hardening
 rm --force --recursive "$HOME/lynis"

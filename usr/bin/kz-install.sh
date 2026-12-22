@@ -174,14 +174,14 @@ if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --as
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes fastfetch; fi
 
 #|install|fdupes|#none|find duplicate files
-if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes fdupes; fi
-if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes fdupes; fi
 # -----------------------------------------------------------------------------
 # Usage:
 # $ fdupes -r   /path/to/folder # Report recursively from /path/to/folder
 # $ fdupes -rd  /path/to/folder # Delete, interactively, from /path/to/folder
 # $ fdupes -rdN /path/to/folder # Delete, from /path/to/folder, keep first dup
 # -----------------------------------------------------------------------------
+if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes fdupes; fi
+if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes fdupes; fi
 
 #|remove|fdupes|#none|find duplicate files
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes fdupes; fi
@@ -197,7 +197,7 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-relea
 
 #|install|firewall|*|firewall
 # -----------------------------------------------------------------------------
-# Install [g]ufw & firewall-config.
+# Install (g)ufw | firewall-config.
 # -----------------------------------------------------------------------------
 if grep --quiet --regexp='debian' /etc/os-release; then if [[ ${XDG_CURRENT_DESKTOP-} ]]; then sudo apt-get install --assume-yes gufw; else sudo apt-get install --assume-yes ufw; fi; sudo ufw enable; fi
 if grep --quiet --regexp='fedora' /etc/os-release && [[ ${XDG_CURRENT_DESKTOP-} ]]; then sudo dnf install --assumeyes firewall-config; fi
@@ -224,9 +224,9 @@ if type gnome-session &> /dev/null && gnome-extensions list --enabled | grep --q
 if type ssh &> /dev/null && systemctl is-enabled --quiet ufw; then sudo ufw delete allow ssh && sudo ufw reload; fi
 if type ssh &> /dev/null && systemctl is-enabled --quiet firewalld; then sudo firewall-cmd --permanent --remove-service=ssh && sudo firewall-cmd --reload; fi
 # -----------------------------------------------------------------------------
-# Remove [g]ufw & firewall-config.
+# Remove (g)ufw | firewall-config.
 # -----------------------------------------------------------------------------
-if grep --quiet --regexp='debian' /etc/os-release; then sudo ufw disable && sudo apt-get remove --assume-yes ufw; fi
+if grep --quiet --regexp='debian' /etc/os-release; then sudo ufw disable && if [[ ${XDG_CURRENT_DESKTOP-} ]]; then sudo apt-get remove --assume-yes gufw; else sudo apt-get remove --assume-yes ufw; fi; fi
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes firewall-config; fi
 
 #|install|fwupd-settings|#none|firmware updates settings
@@ -393,6 +393,7 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-relea
 #|install|kvm|pc06 pc07|virtualization
 # -----------------------------------------------------------------------------
 # Kernel-based Virtual Machine
+# -----------------------------------------------------------------------------
 # Images are in: /var/lib/libvirt/images/
 # -----------------------------------------------------------------------------
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes bridge-utils libvirt-clients libvirt-daemon-system qemu-system virtinst; if [[ ${XDG_CURRENT_DESKTOP-} ]]; then sudo apt-get install --assume-yes virt-manager; fi; fi
@@ -496,8 +497,6 @@ if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --as
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes nmap; fi
 
 #|install|ntfs-3g|#none|ntfs utilities
-if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes ntfs-3g; fi
-if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes ntfs-3g ntfsprogs; fi
 # -----------------------------------------------------------------------------
 # Usage:
 # $ findmnt
@@ -513,6 +512,8 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assum
 # $ sudo ntfsfix -b /dev/sda1 # Clear the bad sector list.
 # $ sudo ntfsfix -d /dev/sda1 # Clear the volume dirty flag.
 # -----------------------------------------------------------------------------
+if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes ntfs-3g; fi
+if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes ntfs-3g ntfsprogs; fi
 
 #|remove|ntfs-3g|#none|ntfs utilities
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes ntfs-3g; fi
@@ -521,9 +522,6 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assume
 #|install|ntfsprogs-plus|#none|ntfs utilities
 # -----------------------------------------------------------------------------
 # Conflicts with ntfs-3g
-# -----------------------------------------------------------------------------
-if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes ntfsprogs-plus; fi
-if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes ntfsprogs-plus; fi
 # -----------------------------------------------------------------------------
 # Usage:
 # $ findmnt
@@ -539,6 +537,8 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assum
 # ntfsck -n /dev/sda1 # Check the filesystem without making any changes.
 # ntfsck -C /dev/sda1 # Return if the volume is dirty or clean.
 # -----------------------------------------------------------------------------
+if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes ntfsprogs-plus; fi
+if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes ntfsprogs-plus; fi
 
 #|remove|ntfsprogs-plus|#none|ntfs utilities
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes ntfsprogs-plus; fi
@@ -686,12 +686,12 @@ if systemctl is-enabled --quiet ufw && type ssh &> /dev/null; then sudo ufw dele
 if systemctl is-enabled --quiet firewalld && type ssh &> /dev/null; then sudo firewall-cmd --permanent --remove-service=ssh && sudo firewall-cmd --reload; fi
 
 #|install|sushi|#none|quick preview
-if grep --quiet --regexp='debian' /etc/os-release && type gnome-session &> /dev/null; then sudo apt-get install --assume-yes gnome-sushi; fi
-if grep --quiet --regexp='fedora' /etc/os-release && type gnome-session &> /dev/null; then sudo dnf install --assumeyes sushi; fi
 # -----------------------------------------------------------------------------
 # Usage:
 # Select a file, press the space bar, and a preview will appear.
 # -----------------------------------------------------------------------------
+if grep --quiet --regexp='debian' /etc/os-release && type gnome-session &> /dev/null; then sudo apt-get install --assume-yes gnome-sushi; fi
+if grep --quiet --regexp='fedora' /etc/os-release && type gnome-session &> /dev/null; then sudo dnf install --assumeyes sushi; fi
 
 #|remove|sushi|#none|quick preview
 if grep --quiet --regexp='debian' /etc/os-release && type gnome-session &> /dev/null; then sudo apt-get remove --assume-yes gnome-sushi; fi
