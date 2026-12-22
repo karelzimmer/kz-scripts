@@ -7,8 +7,7 @@
 # #############################################################################
 #
 # =============================================================================
-# Use "man kz install.sh" and "man kz install.sh.gpg" to learn more about the
-# format of this file.
+# Use "man kz install.sh" to learn more about the format of this file.
 # =============================================================================
 
 #|install|aer-settings|#none|advanced error reporting settings

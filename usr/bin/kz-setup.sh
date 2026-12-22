@@ -7,8 +7,7 @@
 # #############################################################################
 #
 # =============================================================================
-# Use "man kz setup.sh" and "man kz setup.sh.gpg" to learn more about the
-# format of this file.
+# Use "man kz setup.sh" to learn more about the format of this file.
 # =============================================================================
 
 #|setup|bitwarden|*|password manager
