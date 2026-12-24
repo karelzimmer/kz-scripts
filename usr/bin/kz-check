@@ -318,8 +318,7 @@ check_scripts() {
     done < <(
             find    .                                               \
                     -type f                                         \
-                    -not -name kz-install.sh.gpg                    \
-                    -not -name kz-setup.sh.gpg                      \
+                    -not -name 'kz-*.sh.gpg'                        \
                     -not -name kz.pot                               \
                     -not -name LICENSE                              \
                     -not -name README.md                            \
@@ -335,8 +334,8 @@ check_scripts() {
             sort
             )
 
-    # Check the decrypted GPG-signed installation and settings files.
-    for script in $HOME/kz-install-gpg.sh $HOME/kz-setup-gpg.sh; do
+    # Check the decrypted GPG-signed files.
+    for script in "$HOME"/kz-*-gpg.sh; do
         if [[ ! -f "$script" ]]; then
             continue
         fi

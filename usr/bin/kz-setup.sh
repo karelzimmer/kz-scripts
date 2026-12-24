@@ -251,7 +251,7 @@ kz-desktop --addaft=libreoffice-writer
 #|reset|libreoffice|*|office suite
 kz-desktop --delete=libreoffice-writer
 
-#|setup|lynis|#none|security auditing & hardening
+#|setup|lynis|pc06 pc07|security auditing & hardening
 # -----------------------------------------------------------------------------
 # Usage:
 # $ cd ~/lynis
@@ -259,7 +259,7 @@ kz-desktop --delete=libreoffice-writer
 # -----------------------------------------------------------------------------
 git clone https://github.com/CISOfy/lynis.git "$HOME/lynis"
 
-#|reset|lynis|#none|security auditing & hardening
+#|reset|lynis|pc06 pc07|security auditing & hardening
 rm --force --recursive "$HOME/lynis"
 
 #|setup|microsoft-edge|pc06 pc07|browser
@@ -307,11 +307,17 @@ touch /tmp/kz-setup-need-logout
 sed --in-place --expression='/^alias bin/d; /^alias kzdeb/d; /^alias kzdocs/d; /^alias kzrpm/d; /^alias kzscripts/d; /^alias kzuploads/d' ~/.bashrc && kz-desktop --delete=org.gnome.Terminal
 touch /tmp/kz-setup-need-logout
 
-#|setup|thumbnails-cache|#none|restore thumbnails
+#|setup|thumbnails|#none|restore thumbnails
+# -----------------------------------------------------------------------------
+# Empty the thumbnails cache so the thumbnails will be regenerated when needed.
+# -----------------------------------------------------------------------------
 rm --force --recursive ~/.cache/thumbnails/
 
-#|reset|thumbnails-cache|#none|restore thumbnails
-rm --force --recursive ~/.cache/thumbnails/
+#|reset|thumbnails|#none|restore thumbnails
+# -----------------------------------------------------------------------------
+# The thumbnails will be regenerated when needed.
+# -----------------------------------------------------------------------------
+:
 
 #|setup|thunderbird|*|email & agenda
 kz-desktop --addbef=thunderbird

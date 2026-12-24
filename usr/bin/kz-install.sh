@@ -55,10 +55,16 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assum
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes ansible; fi
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes ansible-core; fi
 
-#|install|apport-settings|#none|apport settings
+#|install|apport-settings|*|apport settings
+# -----------------------------------------------------------------------------
+# Disable apport on Ubuntu.
+# -----------------------------------------------------------------------------
 if [[ -e /etc/default/apport ]]; then sudo systemctl disable --now apport.service && sudo systemctl mask apport.service && sudo sed --in-place --expression='s/enabled=.*$/enabled=0/' /etc/default/apport && sudo rm --force --verbose /var/crash/*; fi
 
-#|remove|apport-settings|#none|apport settings
+#|remove|apport-settings|*|apport settings
+# -----------------------------------------------------------------------------
+# Enable apport on Ubuntu.
+# -----------------------------------------------------------------------------
 if [[ -e /etc/default/apport ]]; then sudo sed --in-place --expression='s/enabled=.*$/enabled=1/' /etc/default/apport && sudo systemctl unmask apport.service && sudo systemctl enable --now apport.service; fi
 
 #|install|backintime|#none|backup & snapshot system
@@ -229,16 +235,22 @@ if grep --quiet --regexp='debian' /etc/os-release; then sudo ufw disable && if [
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes firewall-config; fi
 
 #|install|fwupd-settings|#none|firmware updates settings
+# -----------------------------------------------------------------------------
+# Disable FirmWare UPDate daemon.
+# -----------------------------------------------------------------------------
 sudo systemctl disable --now fwupd.service && sudo systemctl mask fwupd.service
 
 #|remove|fwupd-settings|#none|firmware updates settings
+# -----------------------------------------------------------------------------
+# Enable FirmWare UPDate daemon.
+# -----------------------------------------------------------------------------
 sudo systemctl unmask fwupd.service && sudo systemctl enable --now fwupd.service
 
-#|install|gdebi|#none|install deb files
+#|install|gdebi|#none|view and install deb files
 if grep --quiet --regexp='debian' /etc/os-release && type gnome-session &> /dev/null; then sudo apt-get install --assume-yes gdebi; fi
 # This app is not available on Fedora and Fedora-based systems.
 
-#|remove|gdebi|#none|install deb files
+#|remove|gdebi|#none|view and install deb files
 if grep --quiet --regexp='debian' /etc/os-release && type gnome-session &> /dev/null; then sudo apt-get remove --assume-yes gdebi; fi
 # This app is not available on Fedora and Fedora-based systems.
 
@@ -497,6 +509,8 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assume
 
 #|install|ntfs-3g|#none|ntfs utilities
 # -----------------------------------------------------------------------------
+# On modern distro (kernel 7.1+), ntfsprogs-plus is recommended.
+# -----------------------------------------------------------------------------
 # Usage:
 # $ findmnt
 # TARGET SOURCE FSTYPE OPTIONS
@@ -520,7 +534,7 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assume
 
 #|install|ntfsprogs-plus|#none|ntfs utilities
 # -----------------------------------------------------------------------------
-# Conflicts with ntfs-3g
+# Conflicts with ntfs-3g, for modern distro (kernel 7.1+).
 # -----------------------------------------------------------------------------
 # Usage:
 # $ findmnt
@@ -684,7 +698,7 @@ if [[ 'pc01 pc06 pc07' =~ $HOSTNAME ]]; then sudo sed --in-place --expression='/
 if systemctl is-enabled --quiet ufw && type ssh &> /dev/null; then sudo ufw delete allow ssh && sudo ufw reload; fi
 if systemctl is-enabled --quiet firewalld && type ssh &> /dev/null; then sudo firewall-cmd --permanent --remove-service=ssh && sudo firewall-cmd --reload; fi
 
-#|install|sushi|#none|quick preview
+#|install|sushi|*|quick preview
 # -----------------------------------------------------------------------------
 # Usage:
 # Select a file, press the space bar, and a preview will appear.
@@ -692,7 +706,7 @@ if systemctl is-enabled --quiet firewalld && type ssh &> /dev/null; then sudo fi
 if grep --quiet --regexp='debian' /etc/os-release && type gnome-session &> /dev/null; then sudo apt-get install --assume-yes gnome-sushi; fi
 if grep --quiet --regexp='fedora' /etc/os-release && type gnome-session &> /dev/null; then sudo dnf install --assumeyes sushi; fi
 
-#|remove|sushi|#none|quick preview
+#|remove|sushi|*|quick preview
 if grep --quiet --regexp='debian' /etc/os-release && type gnome-session &> /dev/null; then sudo apt-get remove --assume-yes gnome-sushi; fi
 if grep --quiet --regexp='fedora' /etc/os-release && type gnome-session &> /dev/null; then sudo dnf remove --assumeyes sushi; fi
 

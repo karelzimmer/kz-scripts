@@ -489,7 +489,7 @@ msgstr ""
 msgid "Please note: the development version of the kz package is installed"
 msgstr ""
 
-#: kz-build:652 kz-check:607 kz-deploy:324
+#: kz-build:652 kz-check:606 kz-deploy:324
 msgid "Please check all the messages above and fix them."
 msgstr ""
 
@@ -536,52 +536,52 @@ msgstr ""
 msgid "Check scripts (this may take a while)..."
 msgstr ""
 
-#: kz-check:378
+#: kz-check:377
 msgid "Unknown script. Function check_code cannot check script code."
 msgstr ""
 
-#: kz-check:402
+#: kz-check:401
 #, sh-format
 msgid "Script $scriptname --usage returned an error."
 msgstr ""
 
-#: kz-check:414
+#: kz-check:413
 #, sh-format
 msgid "Desktop configuration file $dir/$scriptname.desktop not found."
 msgstr ""
 
-#: kz-check:425
+#: kz-check:424
 #, sh-format
 msgid "Tab completion script $dir/$scriptname not found."
 msgstr ""
 
-#: kz-check:436
+#: kz-check:435
 #, sh-format
 msgid ""
 "Polkit action definition file $dir/nl.karelzimmer.$scriptname.policy not "
 "found."
 msgstr ""
 
-#: kz-check:458 kz-check:468
+#: kz-check:457 kz-check:467
 #, sh-format
 msgid "Manual $dir{1,5}/$scriptname.{1,5} not found."
 msgstr ""
 
-#: kz-check:481
+#: kz-check:480
 #, sh-format
 msgid "lexgrog/mandb: manual is incorrect"
 msgstr ""
 
-#: kz-check:518
+#: kz-check:517
 #, sh-format
 msgid "One or more lines are too long (>79):"
 msgstr ""
 
-#: kz-check:572
+#: kz-check:571
 msgid "Flagged annotation found."
 msgstr ""
 
-#: kz-check:591
+#: kz-check:590
 msgid "End spaces found."
 msgstr ""
 
@@ -1137,11 +1137,11 @@ msgid ""
 "system settings."
 msgstr ""
 
-#: kz-install.sh:746 kz-install.sh:747 kz-install.sh:750
+#: kz-install.sh:760 kz-install.sh:761 kz-install.sh:764
 msgid "guest"
 msgstr ""
 
-#: kz-install.sh:746
+#: kz-install.sh:760
 msgid "Guest_user"
 msgstr ""
 
@@ -1697,7 +1697,7 @@ msgstr ""
 msgid "Execute the nmcli command requiring root privileges"
 msgstr ""
 
-#: kz-build:656 kz-check:611 kz-deploy:328 kz-dev:387 kz-post-migrate:71
+#: kz-build:656 kz-check:610 kz-deploy:328 kz-dev:387 kz-post-migrate:71
 #: kz-update:341
 msgid "Complete!"
 msgstr ""

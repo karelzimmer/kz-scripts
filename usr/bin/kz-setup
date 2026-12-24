@@ -320,8 +320,8 @@ process_option_list() {
     text=$(gettext 'The following apps are available:')
     title=$text
 
-    # From (app record): #|ACTION|APP|HOST|DESCRIPTION
-    # To (app list row): APP DESCRIPTION
+    # From app record: #|ACTION|APP|HOST|DESCRIPTION
+    # To app list row: APP DESCRIPTION
     app_records=$(
         grep    --regexp="#|$SETUP|.*|.*|.*"    \
                 "${settings_files[@]}"          |
@@ -474,8 +474,8 @@ process_option_select() {
         text=$(gettext 'Select apps to reset')':'
     fi
 
-    # From (app record): #|ACTION|APP|HOST|DESCRIPTION
-    # To (app list row): APP DESCRIPTION
+    # From app record: #|ACTION|APP|HOST|DESCRIPTION
+    # To app list row: APP DESCRIPTION
     app_records=$(
         grep    --regexp="#|$SETUP|.*|.*|.*"    \
                 "${settings_files[@]}"          |
@@ -630,10 +630,10 @@ process_settings_files_by_app_argument() {
     local no_app_match=true
     local setup_record=''
 
+    # App record: #|ACTION|APP|HOST|DESCRIPTION
     while read -r setup_record; do
         case $setup_record in
-            # App record (#|ACTION|APP|HOST|DESCRIPTION).
-            # APP: equal specified app (|$app_argument|).
+            # APP: equal specified app, |$app_argument|
             "#|$SETUP|$app_argument|"*'|'* )
                 # Add record to command file.
                 printf '%s\n' "$setup_record"
@@ -668,14 +668,14 @@ process_settings_files_by_hostname() {
     local host_match=false
     local setup_record=''
 
+    # App record: #|ACTION|APP|HOST|DESCRIPTION
     while read -r setup_record; do
         case $setup_record in
-            # App record (#|ACTION|APP|HOST|DESCRIPTION).
-            # HOST: any host (|*|),
-            # HOST: the only host (|$HOSTNAME|),
-            # HOST: the first one of multiple hosts (|$HOSTNAME ...|),
-            # HOST: the middle one of multiple hosts (|... $HOSTNAME ...|),
-            # HOST: the last one of multiple hosts (|... $HOSTNAME|).
+            # HOST: any host, |*|
+            # HOST: the only host, |$HOSTNAME|
+            # HOST: the first one of multiple hosts, |$HOSTNAME ...|
+            # HOST: the middle one of multiple hosts, |... $HOSTNAME ...|
+            # HOST: the last one of multiple hosts, |... $HOSTNAME|
             "#|$SETUP|"*'|*|'*                  | \
             "#|$SETUP|"*"|$HOSTNAME|"*          | \
             "#|$SETUP|"*"|$HOSTNAME "*'|'*      | \
