@@ -757,7 +757,7 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-relea
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes usbutils; fi
 
 #|install|user-guest|#none|user guest
-if ! id "$(TEXTDOMAIN=kz gettext 'guest')" &> /dev/null; then sudo useradd --create-home --shell /usr/bin/bash --comment "$(TEXTDOMAIN=kz gettext 'Guest_user')" "$(TEXTDOMAIN=kz gettext 'guest')"; fi
+if ! id "$(TEXTDOMAIN=kz gettext 'guest')" &> /dev/null; then sudo useradd --create-home --shell /usr/bin/bash --comment "'$(TEXTDOMAIN=kz gettext 'Guest user')'" "$(TEXTDOMAIN=kz gettext 'guest')"; fi
 if id "$(TEXTDOMAIN=kz gettext 'guest')" &> /dev/null; then sudo passwd --delete "$(TEXTDOMAIN=kz gettext 'guest')"; fi
 
 #|remove|user-guest|#none|user guest

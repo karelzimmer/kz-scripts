@@ -1187,7 +1187,7 @@ msgid "guest"
 msgstr "gast"
 
 #: kz-install.sh:760
-msgid "Guest_user"
+msgid "Guest user"
 msgstr "Gastgebruiker"
 
 #: kz-menu:22 kz-menu.desktop:11
