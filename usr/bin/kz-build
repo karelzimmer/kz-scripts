@@ -465,7 +465,7 @@ build_deb_package_create_deb() {
     local to_build=''
 
     if $OPTION_DEV; then
-        build_id+=' *** DEV ***'
+        build_id+=' [DEV]'
     fi
     printf '%s' "$build_id" > "$DEB_REPO_DISTDIR/usr/share/doc/kz/build.id"
 
