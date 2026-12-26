@@ -402,7 +402,7 @@ msgid "The USB medium $volume_name could not be detached."
 msgstr "Het USB-medium $volume_name kon niet worden losgekoppeld."
 
 #: kz-backup:867 kz-restore:645
-msgid "A USB medium cannot be detached when it is 'busy' - for example,"
+msgid "A USB medium cannot be detached when it is 'busy' -- for example,"
 msgstr ""
 "Een USB-medium kan niet worden ontkoppeld wanneer het 'bezig' is, "
 "bijvoorbeeld"
@@ -1143,7 +1143,7 @@ msgstr ""
 "wijzigen"
 
 #: kz-install:836 kz-setup:794
-msgid "NUM/TOT  APP - DESCRIPTION"
+msgid "NUM/TOT  APP -- DESCRIPTION"
 msgstr "NUM/TOT  APP - BESCHRIJVING"
 
 #: kz-install:837 kz-setup:795
@@ -1182,11 +1182,11 @@ msgstr ""
 "De computer zal nu opnieuw opstarten om de installatie van de apps en het "
 "wijzigen van de systeeminstellingen te voltooien."
 
-#: kz-install.sh:745 kz-install.sh:746 kz-install.sh:749
+#: kz-install.sh:723 kz-install.sh:724 kz-install.sh:727
 msgid "guest"
 msgstr "gast"
 
-#: kz-install.sh:745
+#: kz-install.sh:723
 msgid "Guest user"
 msgstr "Gastgebruiker"
 

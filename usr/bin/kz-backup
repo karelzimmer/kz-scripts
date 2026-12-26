@@ -864,7 +864,7 @@ $(eval_gettext "The USB medium \$volume_name can be removed.")"
 $(eval_gettext "The USB medium \$volume_name could not be detached.")
 
 $(gettext 'Possible causes:')
-$(gettext "A USB medium cannot be detached when it is 'busy' - for example,")
+$(gettext "A USB medium cannot be detached when it is 'busy' -- for example,")
 $(gettext "when there are open files on it, or when some process has its \
 working directory there.")
 

@@ -833,7 +833,7 @@ process_command_file() {
 
     if [[ $UI_MODE = 'cli' ]]; then
         sudo --validate
-        text="$(gettext 'NUM/TOT  APP - DESCRIPTION')
+        text="$(gettext 'NUM/TOT  APP -- DESCRIPTION')
 $(gettext '         COMMAND...')"
         printf '%s\n' "$text"
     fi

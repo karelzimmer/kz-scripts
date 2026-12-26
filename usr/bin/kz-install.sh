@@ -559,17 +559,6 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-relea
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes poedit; fi
 
 #|install|pst-utils|pc06 pc07|export MS Outlook PST files
-# -----------------------------------------------------------------------------
-# This package contains tools based on libpst to read data from Microsoft
-# Outlook PST files:
-# readpst   - export data from PST files to a variety of formats, including
-#               mbox, MH and KMail. Other packages like mb2md are available for
-#               subsequent conversions to Maildir and other formats.
-# lspst     - list data in PST files.
-# pst2ldif  - extract contacts from a PST file and prepare them for input in
-#               LDAP
-# pst2dii   - export data from PST files to Summation dii load file format
-# -----------------------------------------------------------------------------
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes pst-utils; fi
 # For Fedora and Fedora-based systems download pst-utils.rpm from https://www.rpmfind.net/ and install with "sudo dnf install sudo apt-get install --assume-yes ./pst-utils-*.x86_64.rpm".
 
@@ -611,14 +600,6 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-relea
 # -----------------------------------------------------------------------------
 # Enhancing virtualized guest systems by the use of SPICE (Simple Protocol for
 # Independent Computing Environments) system.
-# Its feature includes:
-# - Client mouse mode (no need to grab mouse by client, no mouse lag)
-#   this is handled by the daemon by feeding mouse events into the kernel
-#   via uinput. This will only work if the active X-session is running a
-#   spice-vdagent process so that its resolution can be determined.
-# - Automatic adjustment of the X-session resolution to the client resolution
-# - Support of copy and paste (text and images) between the active X-session
-#   and the client
 # -----------------------------------------------------------------------------
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes spice-vdagent; fi
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes spice-vdagent; fi
@@ -731,9 +712,6 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-relea
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes tree; fi
 
 #|install|usbutils|pc06 pc07|usb utilities
-# -----------------------------------------------------------------------------
-# This package contains the lsusb utility.
-# -----------------------------------------------------------------------------
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes usbutils; fi
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes usbutils; fi
 

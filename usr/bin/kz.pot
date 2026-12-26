@@ -396,7 +396,7 @@ msgid "The USB medium $volume_name could not be detached."
 msgstr ""
 
 #: kz-backup:867 kz-restore:645
-msgid "A USB medium cannot be detached when it is 'busy' - for example,"
+msgid "A USB medium cannot be detached when it is 'busy' -- for example,"
 msgstr ""
 
 #: kz-backup:868 kz-restore:646
@@ -1100,7 +1100,7 @@ msgid "Authentication is required to install apps and change system settings"
 msgstr ""
 
 #: kz-install:836 kz-setup:794
-msgid "NUM/TOT  APP - DESCRIPTION"
+msgid "NUM/TOT  APP -- DESCRIPTION"
 msgstr ""
 
 #: kz-install:837 kz-setup:795
@@ -1137,11 +1137,11 @@ msgid ""
 "system settings."
 msgstr ""
 
-#: kz-install.sh:745 kz-install.sh:746 kz-install.sh:749
+#: kz-install.sh:723 kz-install.sh:724 kz-install.sh:727
 msgid "guest"
 msgstr ""
 
-#: kz-install.sh:745
+#: kz-install.sh:723
 msgid "Guest user"
 msgstr ""
 
