@@ -1100,7 +1100,7 @@ msgid "Authentication is required to install apps and change system settings"
 msgstr ""
 
 #: kz-install:836 kz-setup:794
-msgid "NUM/TOT  APP -- DESCRIPTION"
+msgid "NUM/TOT  APP - DESCRIPTION"
 msgstr ""
 
 #: kz-install:837 kz-setup:795

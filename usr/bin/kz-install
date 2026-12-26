@@ -833,7 +833,7 @@ process_command_file() {
 
     if [[ $UI_MODE = 'cli' ]]; then
         sudo --validate
-        text="$(gettext 'NUM/TOT  APP -- DESCRIPTION')
+        text="$(gettext 'NUM/TOT  APP - DESCRIPTION')
 $(gettext '         COMMAND...')"
         printf '%s\n' "$text"
     fi
@@ -854,7 +854,7 @@ $(gettext '         COMMAND...')"
                         "%3d/%-3d  %s"              \
                         "$app_seq_num"              \
                         "$app_tot_num"              \
-                        "$app_name -- $app_desc"
+                        "$app_name - $app_desc"
                 if [[ $UI_MODE = 'cli' ]]; then
                     printf '%s\n' "$app_line"
                 fi
