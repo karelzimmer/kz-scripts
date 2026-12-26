@@ -1144,7 +1144,7 @@ msgstr ""
 
 #: kz-install:836 kz-setup:794
 msgid "NUM/TOT  APP -- DESCRIPTION"
-msgstr "NUM/TOT  APP - BESCHRIJVING"
+msgstr "NUM/TOT  APP -- BESCHRIJVING"
 
 #: kz-install:837 kz-setup:795
 msgid "         COMMAND..."
