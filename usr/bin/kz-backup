@@ -612,7 +612,7 @@ backup_settings_favorites() {
 
     kz.logmsg info 'Save the favorite apps...'
 
-    if type gsettings &> /dev/null; then
+    if type gnome-session &> /dev/null; then
         gsettings   get                             \
                     org.gnome.shell favorite-apps   \
                     > "$output_file"                |& $PROGRAM_LOGS
