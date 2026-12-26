@@ -206,7 +206,7 @@ term() {
     local text=''
 
     filler=$(printf -- ' %.0s' {1..6})
-    line=$(printf -- '*%.0s' {1..79})
+    line=$(printf -- '=%.0s' {1..79})
 
     text="\n$line\n"
 
