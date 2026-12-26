@@ -257,7 +257,7 @@ def logmsg(PROGRAM_NAME: str, PRIORITY: str, TEXT: str) -> None:
     priority: str = ''
 
     # If the log message contains unexpected characters such as line breaks,
-    # the parser may consider the log line corrupt and *silently* ignore it.
+    # the parser may consider the log line corrupt and SILENTLY ignore it.
     # Hence, replace all Line Feeds (\n) with [LF], all Carriage Returns (\r)
     # with [CR], and all Tabs (\t) with [TAB].
     message = TEXT.replace('\n', '[LF]').replace('\r', '[CR]')
