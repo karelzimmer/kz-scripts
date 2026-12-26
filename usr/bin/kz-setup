@@ -812,7 +812,7 @@ $(gettext '         COMMAND...')"
                         "%3d/%-3d  %s"              \
                         "$app_seq_num"              \
                         "$app_tot_num"              \
-                        "$app_name - $app_desc"
+                        "$app_name -- $app_desc"
                 if [[ $UI_MODE = 'cli' ]]; then
                     printf '%s\n' "$app_line"
                 fi
