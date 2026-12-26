@@ -436,11 +436,6 @@ if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --as
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes lftp; fi
 
 #|install|libreoffice|*|office suite
-# -----------------------------------------------------------------------------
-# This install includes:
-# - Microsoft TrueType core fonts like Arial, Times New Roman, and Verdana, and
-# - MS Word fonts like Calibri, Cambria, and Arial, for better compatibility
-# -----------------------------------------------------------------------------
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes fonts-croscore fonts-crosextra-caladea fonts-crosextra-carlito fonts-recommended fonts-liberation libreoffice libreoffice-gtk3; fi
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes flatpak fontconfig google-carlito-fonts google-crosextra-caladea-fonts liberation-fonts && sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && sudo flatpak install --assumeyes flathub app/org.libreoffice.LibreOffice; fi
 
@@ -449,16 +444,6 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-relea
 if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes flatpak fontconfig google-carlito-fonts google-crosextra-caladea-fonts liberation-fonts && sudo flatpak uninstall --assumeyes app/org.libreoffice.LibreOffice && sudo dnf remove --assumeyes msttcore-fonts-installer && sudo fc-cache -fv; fi
 
 #|install|linters|pc06 pc07|analyse scripts
-# -----------------------------------------------------------------------------
-# This install includes:
-# MyPy              - Optional static typing for Python
-# pycodestyle       - Python style guide checker (formerly called pep8)
-# python3-autopep8  - Tool that automatically formats Python code to conform to
-#                       PEP 8
-# Bashate           - Bash script style checker
-# Shellcheck        - Lint tool for shell scripts,
-#                       Web app: https://www.shellcheck.net
-# -----------------------------------------------------------------------------
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes mypy pycodestyle python3-autopep8 python3-bashate shellcheck; fi
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes pycodestyle python3-autopep8 python3-bashate python3-mypy shellcheck; fi
 
@@ -534,7 +519,7 @@ if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assume
 
 #|install|ntfsprogs-plus|#none|ntfs utilities
 # -----------------------------------------------------------------------------
-# Conflicts with ntfs-3g, for modern distro (kernel 7.1+).
+# For modern distro (kernel 7.1+), conflicts with ntfs-3g.
 # -----------------------------------------------------------------------------
 # Usage:
 # $ findmnt

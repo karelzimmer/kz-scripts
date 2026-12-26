@@ -1137,11 +1137,11 @@ msgid ""
 "system settings."
 msgstr ""
 
-#: kz-install.sh:760 kz-install.sh:761 kz-install.sh:764
+#: kz-install.sh:745 kz-install.sh:746 kz-install.sh:749
 msgid "guest"
 msgstr ""
 
-#: kz-install.sh:760
+#: kz-install.sh:745
 msgid "Guest user"
 msgstr ""
 
