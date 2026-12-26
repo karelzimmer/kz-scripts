@@ -1335,7 +1335,7 @@ msgstr "Voer uit nummer [1-$MENU2_LINES]: "
 msgid "The following will be executed:"
 msgstr "Het volgende zal worden uitgevoerd:"
 
-#: kz-menu:660 kz-menu:681 kz-menu:698 kz-restore:176
+#: kz-menu:660 kz-menu:681 kz-menu:698
 msgid "Proceed?"
 msgstr "Verder gaan?"
 
@@ -1399,8 +1399,12 @@ msgid "                 Use backup in specified directory"
 msgstr "                 Gebruik de back-up in de opgegeven map"
 
 #: kz-restore:174
-msgid "The backup will be restored"
-msgstr "De back-up zal worden teruggezet."
+msgid "The backup will be RESTORED!"
+msgstr "De back-up zal worden TERUGGEZET!"
+
+#: kz-restore:176
+msgid "Continue with RESTORING the backup?"
+msgstr "Doorgaan met het TERUGZETTEN van de back-up?"
 
 #: kz-restore:281 kz-restore:290
 #, sh-format

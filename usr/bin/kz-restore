@@ -171,9 +171,9 @@ ask_confirmation() {
     local title=''
 
     title=$(gettext 'Restore backup')
-    text="$(gettext 'The backup will be restored')
+    text="$(gettext 'The backup will be RESTORED!')
 
-$(gettext 'Proceed?')"
+$(gettext 'Continue with RESTORING the backup?')"
 
     if [[ $UI_MODE = 'gui' ]]; then
         ask_confirmation_gui

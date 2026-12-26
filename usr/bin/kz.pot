@@ -1289,7 +1289,7 @@ msgstr ""
 msgid "The following will be executed:"
 msgstr ""
 
-#: kz-menu:660 kz-menu:681 kz-menu:698 kz-restore:176
+#: kz-menu:660 kz-menu:681 kz-menu:698
 msgid "Proceed?"
 msgstr ""
 
@@ -1351,7 +1351,11 @@ msgid "                 Use backup in specified directory"
 msgstr ""
 
 #: kz-restore:174
-msgid "The backup will be restored"
+msgid "The backup will be RESTORED!"
+msgstr ""
+
+#: kz-restore:176
+msgid "Continue with RESTORING the backup?"
 msgstr ""
 
 #: kz-restore:281 kz-restore:290
