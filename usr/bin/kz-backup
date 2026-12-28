@@ -670,7 +670,7 @@ create_backup() {
         )
 
     cat <<EOF > "$exclude_file"
-# --- Git-managed directories ---
+# --- Git-managed directories (anchored to $HOME) ---
 $(find "$HOME" -type d -name ".git" -printf "/%P\n" | sed 's|/.git|/|')
 
 # --- System & Desktop (anchored to $HOME) ---
@@ -679,9 +679,9 @@ $(find "$HOME" -type d -name ".git" -printf "/%P\n" | sed 's|/.git|/|')
 /.gvfs/
 /.local/share/flatpak/
 /.local/share/gvfs-metadata/
+/.Private
 /.thumbnails/
 /.var/app/*/cache/
-/.Private
 /snap/
 
 # --- Browsers (anchored to $HOME) ---
