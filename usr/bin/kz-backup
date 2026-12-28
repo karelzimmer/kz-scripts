@@ -706,13 +706,9 @@ $(find "$HOME" -type d -name ".git" -printf "/%P\n" | sed 's|/.git|/|')
 
 # --- Python (anchored for pipx, everywhere for project environments) ---
 /.local/pipx/
-.venv/
-venv/
 __pycache__/
-*.py[cod]
 .pytest_cache/
 .mypy_cache/
-.ruff_cache/
 
 # --- Temp & Swap (everywhere in every folder) ---
 *.swp
