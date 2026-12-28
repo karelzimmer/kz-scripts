@@ -670,10 +670,10 @@ create_backup() {
         )
 
     cat <<EOF > "$exclude_file"
-# --- Git-managed directories (anchored to $HOME) ---
+# --- Git-managed directories (anchored to \$HOME) ---
 $(find "$HOME" -type d -name ".git" -printf "/%P\n" | sed 's|/.git|/|')
 
-# --- System & Desktop (anchored to $HOME) ---
+# --- System & Desktop (anchored to \$HOME) ---
 /.cache/
 /.dbus/
 /.gvfs/
@@ -684,14 +684,14 @@ $(find "$HOME" -type d -name ".git" -printf "/%P\n" | sed 's|/.git|/|')
 /.var/app/*/cache/
 /snap/
 
-# --- Browsers (anchored to $HOME) ---
+# --- Browsers (anchored to \$HOME) ---
 /.config/chromium/*/Cache*
 /.config/google-chrome/*/Cache*
 /.config/google-chrome/*/Code Cache*
 /.mozilla/firefox/*/Cache*
 /.mozilla/firefox/*/storage/default/
 
-# --- VS Code (anchored to $HOME) ---
+# --- VS Code (anchored to \$HOME) ---
 /.config/Code/Cache/
 /.config/Code/CachedData/
 /.config/Code/CachedExtensionVSIXs/
@@ -704,8 +704,7 @@ $(find "$HOME" -type d -name ".git" -printf "/%P\n" | sed 's|/.git|/|')
 /.config/Code/User/workspaceStorage/
 /.vscode/extensions/
 
-# --- Python (anchored for pipx, everywhere for project environments) ---
-/.local/pipx/
+# --- Python (everywhere in every folder) ---
 __pycache__/
 .pytest_cache/
 .mypy_cache/

@@ -144,7 +144,7 @@ msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 "Ondersteunde Linux-bestandssystemen zijn bijvoorbeeld ext4, XFS of Btrfs."
 
-#: kz-backup:241 kz-backup:923 kz-desktop:294 kz-install:1021 kz-install:1073
+#: kz-backup:241 kz-backup:922 kz-desktop:294 kz-install:1021 kz-install:1073
 #: kz-menu:357 kz-menu:560 kz-restore:321 kz-restore:696 kz-setup:918
 #: kz-setup:989
 msgid "Press the Enter key to continue [Enter]: "
@@ -336,78 +336,78 @@ msgstr ""
 "    of een ander afbeeldingsbestand, en kies Instellen als "
 "bureaubladachtergrond."
 
-#: kz-backup:294 kz-backup:725 kz-menu:77 kz-backup.desktop:10
+#: kz-backup:294 kz-backup:724 kz-menu:77 kz-backup.desktop:10
 msgid "Make backup"
 msgstr "Back-up maken"
 
-#: kz-backup:726
+#: kz-backup:725
 msgid "Preparing backup (this may take a while)"
 msgstr "Back-up voorbereiden (dit kan even duren)"
 
-#: kz-backup:760 kz-backup:794 kz-backup:820 kz-restore:500 kz-restore:531
+#: kz-backup:759 kz-backup:793 kz-backup:819 kz-restore:500 kz-restore:531
 #: kz-restore:554
 msgid "Writing data from memory (this may take a while)"
 msgstr "Gegevens uit geheugen wegschrijven (dit kan even duren)"
 
-#: kz-backup:895 kz-install:1044 kz-restore:668 kz-setup:960
+#: kz-backup:894 kz-install:1044 kz-restore:668 kz-setup:960
 msgid "Error messages"
 msgstr "Foutmeldingen"
 
-#: kz-backup:896
+#: kz-backup:895
 msgid "Backup ended with errors."
 msgstr "Back-up maken is geëindigd met fouten."
 
-#: kz-backup:872 kz-backup:898 kz-restore:644 kz-restore:671
+#: kz-backup:871 kz-backup:897 kz-restore:644 kz-restore:671
 msgid "Possible causes:"
 msgstr "Mogelijke oorzaken:"
 
-#: kz-backup:899
+#: kz-backup:898
 msgid "Were any files added or deleted during the backup, or"
 msgstr "Zijn er tijdens de back-up bestanden toegevoegd of verwijderd, of"
 
-#: kz-backup:900 kz-restore:673
+#: kz-backup:899 kz-restore:673
 msgid "some files may not be readable or changeable, or"
 msgstr "sommige bestanden zijn mogelijk niet leesbaar of veranderbaar, of"
 
-#: kz-backup:901
+#: kz-backup:900
 #, sh-format
 msgid "is there not enough space on $TARGET."
 msgstr "is er te weinig ruimte op $TARGET."
 
-#: kz-backup:877 kz-backup:903 kz-install:1048 kz-restore:649 kz-restore:676
+#: kz-backup:876 kz-backup:902 kz-install:1048 kz-restore:649 kz-restore:676
 #: kz-setup:964
 msgid "Actions to take:"
 msgstr "Te nemen acties:"
 
-#: kz-backup:904 kz-install:1049 kz-restore:677 kz-setup:965
+#: kz-backup:903 kz-install:1049 kz-restore:677 kz-setup:965
 msgid "Check the error messages after this."
 msgstr "Controleer de foutmeldingen hierna."
 
-#: kz-backup:905
+#: kz-backup:904
 msgid "Try creating the back up again."
 msgstr "Probeer de back-up opnieuw te maken."
 
-#: kz-backup:858
+#: kz-backup:857
 msgid "The backup has been made."
 msgstr "De back-up is gemaakt."
 
-#: kz-backup:866 kz-restore:638
+#: kz-backup:865 kz-restore:638
 #, sh-format
 msgid "The USB medium $volume_name can be removed."
 msgstr "Het USB-medium $volume_name kan worden verwijderd."
 
-#: kz-backup:870 kz-restore:642
+#: kz-backup:869 kz-restore:642
 #, sh-format
 msgid "The USB medium $volume_name could not be detached."
 msgstr "Het USB-medium $volume_name kon niet worden losgekoppeld."
 
-#: kz-backup:873 kz-restore:645
+#: kz-backup:872 kz-restore:645
 msgid "A USB medium cannot be detached when it is 'busy' -- for example,"
 msgstr ""
 "Een USB-medium kan niet worden ontkoppeld wanneer het 'bezig' is, "
 "bijvoorbeeld"
 
-#: kz-backup:874 kz-restore:646
+#: kz-backup:873 kz-restore:646
 msgid ""
 "when there are open files on it, or when some process has its working "
 "directory there."
@@ -415,18 +415,18 @@ msgstr ""
 "wanneer er bestanden op geopend zijn of wanneer een proces zijn werkmap daar "
 "heeft staan."
 
-#: kz-backup:878 kz-restore:650
+#: kz-backup:877 kz-restore:650
 #, sh-format
 msgid "Leave the $MEDIUM folder."
 msgstr "Verlaat de map $MEDIUM."
 
-#: kz-backup:879 kz-restore:651
+#: kz-backup:878 kz-restore:651
 #, sh-format
 msgid "Close apps and windows related to the $volume_name medium."
 msgstr ""
 "Sluit apps en vensters die met het medium $volume_name te maken hebben."
 
-#: kz-backup:881 kz-restore:653
+#: kz-backup:880 kz-restore:653
 msgid "Remember to safely(!) remove the USB medium."
 msgstr "Vergeet niet het USB-medium veilig(!) te verwijderen."
 
