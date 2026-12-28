@@ -1182,11 +1182,11 @@ msgstr ""
 "De computer zal nu opnieuw opstarten om de installatie van de apps en het "
 "wijzigen van de systeeminstellingen te voltooien."
 
-#: kz-install.sh:723 kz-install.sh:724 kz-install.sh:727
+#: kz-install.sh:725 kz-install.sh:726 kz-install.sh:729
 msgid "guest"
 msgstr "gast"
 
-#: kz-install.sh:723
+#: kz-install.sh:725
 msgid "Guest user"
 msgstr "Gastgebruiker"
 

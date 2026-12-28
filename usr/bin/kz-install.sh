@@ -603,10 +603,12 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]] && grep --quiet --regexp='debian' /etc/os-relea
 # -----------------------------------------------------------------------------
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes spice-vdagent; fi
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes spice-vdagent; fi
+sudo touch /tmp/kz-install-need-reboot
 
 #|remove|spice-vdagent|pc06 pc07|spice agent
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes spice-vdagent; fi
 if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes spice-vdagent; fi
+sudo touch /tmp/kz-install-need-reboot
 
 #|install|spotify|pc01 pc06 pc07|streaming music
 # -----------------------------------------------------------------------------
