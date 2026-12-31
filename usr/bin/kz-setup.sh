@@ -300,11 +300,11 @@ sed --in-place --expression='s/^ alias /#alias /g; s/^     alias /    #alias /g;
 touch /tmp/kz-setup-need-logout
 
 #|setup|terminal|pc06 pc07|terminal
-sed --in-place --expression='/^alias bin/d; /^alias kzdeb/d; /^alias kzdocs/d; /^alias kzrpm/d; /^alias kzscripts/d; /^alias kzuploads/d' ~/.bashrc && echo -e "alias bin='cd $HOME/bin'\nalias kzdeb='cd $(xdg-user-dir PROJECTS)/kz-deb/src'\nalias kzdocs='cd $(xdg-user-dir PROJECTS)/kz-docs'\nalias kzrpm='cd $(xdg-user-dir PROJECTS)/kz-rpm/src'\nalias kzscripts='cd $(xdg-user-dir PROJECTS)/kz-scripts/usr/bin'\nalias kzuploads='cd $(xdg-user-dir PROJECTS)/kz-uploads/src'" >> ~/.bashrc && kz-desktop --addbef=org.gnome.Terminal
+sed --in-place --expression='/^alias bin/d; /^alias cbin/d; /^alias kzdeb/d; /^alias kzdocs/d; /^alias kzrpm/d; /^alias kzscripts/d; /^alias kzuploads/d' ~/.bashrc && echo -e "alias bin='cd $HOME/bin'\nalias cbin='cd $HOME/C/bin'\nalias kzdeb='cd $(xdg-user-dir PROJECTS)/kz-deb/src'\nalias kzdocs='cd $(xdg-user-dir PROJECTS)/kz-docs'\nalias kzrpm='cd $(xdg-user-dir PROJECTS)/kz-rpm/src'\nalias kzscripts='cd $(xdg-user-dir PROJECTS)/kz-scripts/usr/bin'\nalias kzuploads='cd $(xdg-user-dir PROJECTS)/kz-uploads/src'" >> ~/.bashrc && kz-desktop --addbef=org.gnome.Terminal
 touch /tmp/kz-setup-need-logout
 
 #|reset|terminal|pc06 pc07|terminal
-sed --in-place --expression='/^alias bin/d; /^alias kzdeb/d; /^alias kzdocs/d; /^alias kzrpm/d; /^alias kzscripts/d; /^alias kzuploads/d' ~/.bashrc && kz-desktop --delete=org.gnome.Terminal
+sed --in-place --expression='/^alias bin/d; /^alias cbin/d; /^alias kzdeb/d; /^alias kzdocs/d; /^alias kzrpm/d; /^alias kzscripts/d; /^alias kzuploads/d' ~/.bashrc && kz-desktop --delete=org.gnome.Terminal
 touch /tmp/kz-setup-need-logout
 
 #|setup|thumbnails|#none|restore thumbnails
