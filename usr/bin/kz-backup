@@ -699,8 +699,14 @@ $(find "$HOME"                      \
 /.config/chromium/*/Cache*
 /.config/google-chrome/*/Cache*
 /.config/google-chrome/*/Code Cache*
+/.config/microsoft-edge/*/Cache*
+/.config/microsoft-edge/*/Code Cache*
+/.config/microsoft-edge/*/GPUCache*
+/.config/microsoft-edge/*/Service Worker/
+/.config/microsoft-edge/Crashpad/
 /.mozilla/firefox/*/Cache*
 /.mozilla/firefox/*/storage/default/
+
 
 # --- VS Code ---
 /.config/Code/Cache/
