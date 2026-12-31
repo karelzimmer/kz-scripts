@@ -342,7 +342,8 @@ process_option_list() {
         cut     --delimiter='|'                 \
                 --fields=3,5                    |
         sed     --expression='s/|/ /'           |
-        sort    --unique                        || true
+        sort    --key=1,1                       \
+                --unique                        || true
         )
 
     readarray -t app_list <<< "$app_records"
@@ -499,7 +500,8 @@ process_option_select() {
         cut     --delimiter='|'                 \
                 --fields=3,5                    |
         sed     --expression='s/|/ /'           |
-        sort    --unique                        || true
+        sort    --key=1,1                       \
+                --unique                        || true
         )
 
     readarray -t app_list <<< "$app_records"
