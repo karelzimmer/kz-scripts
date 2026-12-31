@@ -103,11 +103,11 @@ sudo touch /tmp/kz-install-need-reboot
 
 #|install|c|pc06 pc07|programming language
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes gcc gcc-doc c++; fi
-if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes gcc gcc-doc c++; fi
+if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes gcc c++; fi
 
 #|remove|c|pc06 pc07|programming language
 if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes gcc gcc-doc c++; fi
-if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes gcc gcc-doc c++; fi
+if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes gcc c++; fi
 
 #|install|cockpit|pc06|server management
 # -----------------------------------------------------------------------------
