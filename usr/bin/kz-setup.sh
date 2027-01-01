@@ -22,6 +22,12 @@ kz-desktop --addaft=com.usebottles.bottles
 #|reset|bottles|pc06 pc07|run Windows software
 kz-desktop --delete=com.usebottles.bottles
 
+#|setup|c|pc06 pc07|De programmeertaal C
+git clone https://github.com/jesseopdenbrouw/book_c.git "$HOME/De programmeertaal C"
+
+#|reset|c|pc06 pc07|De programmeertaal C
+rm --force --recursive "$HOME/De programmeertaal C"
+
 #|setup|cockpit|pc06|server management
 # -----------------------------------------------------------------------------
 # Web app: https://localhost:9090
