@@ -327,6 +327,7 @@ process_option_list() {
                 "${settings_files[@]}"          |
         cut     --delimiter='|'                 \
                 --fields=3,5                    |
+        sed     --expression='s/|/ /'           |
         sort    --key=1,1                       \
                 --unique                        || true
         )
@@ -487,6 +488,7 @@ process_option_select() {
         )
 
     readarray -t app_list <<< "$app_records"
+
     if [[ ! ${app_list[*]} ]]; then
             text+="
 $(gettext 'No apps found.')"

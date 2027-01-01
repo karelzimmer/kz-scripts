@@ -505,6 +505,7 @@ process_option_select() {
         )
 
     readarray -t app_list <<< "$app_records"
+
     if [[ ! ${app_list[*]} ]]; then
             text+="
 $(gettext 'No apps found.')"

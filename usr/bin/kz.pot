@@ -142,9 +142,9 @@ msgstr ""
 msgid "Supported Linux filesystems include, for example, ext4, XFS, or Btrfs."
 msgstr ""
 
-#: kz-backup:241 kz-backup:939 kz-desktop:294 kz-install:1023 kz-install:1075
-#: kz-menu:357 kz-menu:560 kz-restore:321 kz-restore:696 kz-setup:919
-#: kz-setup:990
+#: kz-backup:241 kz-backup:939 kz-desktop:294 kz-install:1024 kz-install:1076
+#: kz-menu:357 kz-menu:560 kz-restore:321 kz-restore:696 kz-setup:921
+#: kz-setup:992
 msgid "Press the Enter key to continue [Enter]: "
 msgstr ""
 
@@ -179,13 +179,13 @@ msgstr ""
 msgid "No USB medium selected."
 msgstr ""
 
-#: kz-backup:328 kz-backup:349 kz-install:553 kz-install:576 kz-menu:203
+#: kz-backup:328 kz-backup:349 kz-install:554 kz-install:577 kz-menu:203
 #: kz-menu:239 kz-menu:413 kz-menu:449 kz-restore:385 kz-restore:406
-#: kz-setup:535 kz-setup:558
+#: kz-setup:537 kz-setup:560
 msgid "Continue"
 msgstr ""
 
-#: kz-backup:329 kz-install:554 kz-restore:386 kz-setup:536
+#: kz-backup:329 kz-install:555 kz-restore:386 kz-setup:538
 msgid "SELECT"
 msgstr ""
 
@@ -343,7 +343,7 @@ msgstr ""
 msgid "Writing data from memory (this may take a while)"
 msgstr ""
 
-#: kz-backup:911 kz-install:1046 kz-restore:668 kz-setup:961
+#: kz-backup:911 kz-install:1047 kz-restore:668 kz-setup:963
 msgid "Error messages"
 msgstr ""
 
@@ -368,12 +368,12 @@ msgstr ""
 msgid "is there not enough space on $TARGET."
 msgstr ""
 
-#: kz-backup:893 kz-backup:919 kz-install:1050 kz-restore:649 kz-restore:676
-#: kz-setup:965
+#: kz-backup:893 kz-backup:919 kz-install:1051 kz-restore:649 kz-restore:676
+#: kz-setup:967
 msgid "Actions to take:"
 msgstr ""
 
-#: kz-backup:920 kz-install:1051 kz-restore:677 kz-setup:966
+#: kz-backup:920 kz-install:1052 kz-restore:677 kz-setup:968
 msgid "Check the error messages after this."
 msgstr ""
 
@@ -801,7 +801,7 @@ msgstr ""
 msgid "To complete the set up of the development environment, please run:"
 msgstr ""
 
-#: kz-get:103 kz-install:765
+#: kz-get:103 kz-install:766
 msgid "Already performed by the administrator."
 msgstr ""
 
@@ -990,11 +990,11 @@ msgstr ""
 msgid "The following apps are available:"
 msgstr ""
 
-#: kz-install:353 kz-install:510 kz-setup:338 kz-setup:492
+#: kz-install:353 kz-install:511 kz-setup:339 kz-setup:494
 msgid "No apps found."
 msgstr ""
 
-#: kz-install:450 kz-install:611
+#: kz-install:450 kz-install:612
 msgid ""
 "Use \"kz install APP...\" or \"kz install --select\" to install the self-"
 "selected apps."
@@ -1012,7 +1012,7 @@ msgid ""
 "information."
 msgstr ""
 
-#: kz-install:459 kz-install:617
+#: kz-install:459 kz-install:618
 msgid ""
 "Use \"kz install --remove APP...\" or \"kz install --remove --select\" to "
 "remove the self-selected apps."
@@ -1034,7 +1034,7 @@ msgstr ""
 msgid "Use \"kz install --browse\" to view all commands and information."
 msgstr ""
 
-#: kz-install:488 kz-install:800 kz-menu:79 kz-install.desktop:10
+#: kz-install:488 kz-install:801 kz-menu:79 kz-install.desktop:10
 #: nl.karelzimmer.kz-install.policy:21
 msgid "Install apps"
 msgstr ""
@@ -1043,7 +1043,7 @@ msgstr ""
 msgid "Select apps to install"
 msgstr ""
 
-#: kz-install:491 kz-install:803
+#: kz-install:491 kz-install:804
 msgid "Remove apps"
 msgstr ""
 
@@ -1051,87 +1051,87 @@ msgstr ""
 msgid "Select apps to remove"
 msgstr ""
 
-#: kz-install:382 kz-install:409 kz-install:444 kz-install:555 kz-install:605
-#: kz-setup:366 kz-setup:393 kz-setup:427 kz-setup:537 kz-setup:587
+#: kz-install:382 kz-install:409 kz-install:444 kz-install:556 kz-install:606
+#: kz-setup:367 kz-setup:394 kz-setup:428 kz-setup:539 kz-setup:589
 msgid "APP"
 msgstr ""
 
-#: kz-install:382 kz-install:409 kz-install:444 kz-install:556 kz-install:605
-#: kz-menu:208 kz-menu:268 kz-menu:418 kz-menu:478 kz-setup:366 kz-setup:393
-#: kz-setup:427 kz-setup:538 kz-setup:587
+#: kz-install:382 kz-install:409 kz-install:444 kz-install:557 kz-install:606
+#: kz-menu:208 kz-menu:268 kz-menu:418 kz-menu:478 kz-setup:367 kz-setup:394
+#: kz-setup:428 kz-setup:540 kz-setup:589
 msgid "DESCRIPTION"
 msgstr ""
 
-#: kz-install:613
+#: kz-install:614
 msgid "Use \"kz install\" to install the automatically selected apps."
 msgstr ""
 
-#: kz-install:619
+#: kz-install:620
 msgid "Use \"kz install\" to remove the automatically selected apps."
 msgstr ""
 
-#: kz-install:524 kz-setup:506
+#: kz-install:525 kz-setup:508
 msgid "No app selected."
 msgstr ""
 
-#: kz-install:678 kz-setup:661
+#: kz-install:679 kz-setup:663
 #, sh-format
 msgid "App '$app_argument' not found."
 msgstr ""
 
-#: kz-install:727 kz-setup:710
+#: kz-install:728 kz-setup:712
 msgid "Selected commands and information"
 msgstr ""
 
-#: kz-install:787 kz-setup:749
+#: kz-install:788 kz-setup:751
 msgid "No commands to execute."
 msgstr ""
 
-#: kz-install:801 kz-menu:55
+#: kz-install:802 kz-menu:55
 msgid "Prepare installation"
 msgstr ""
 
-#: kz-install:804
+#: kz-install:805
 msgid "Prepare removal"
 msgstr ""
 
-#: kz-install:928 nl.karelzimmer.kz-install.policy:22
+#: kz-install:929 nl.karelzimmer.kz-install.policy:22
 msgid "Authentication is required to install apps and change system settings"
 msgstr ""
 
-#: kz-install:838 kz-setup:795
+#: kz-install:839 kz-setup:797
 msgid "NUM/TOT  APP - DESCRIPTION"
 msgstr ""
 
-#: kz-install:839 kz-setup:796
+#: kz-install:840 kz-setup:798
 msgid "         COMMAND..."
 msgstr ""
 
-#: kz-install:912 kz-install:939
+#: kz-install:913 kz-install:940
 msgid "Authentication is required to continue."
 msgstr ""
 
-#: kz-install:1047
+#: kz-install:1048
 msgid "The installation of the following apps contains errors:"
 msgstr ""
 
-#: kz-install:1054
+#: kz-install:1055
 msgid "Try to install the apps again."
 msgstr ""
 
-#: kz-install:1056
+#: kz-install:1057
 msgid "Try to remove the apps again."
 msgstr ""
 
-#: kz-install:1005
+#: kz-install:1006
 msgid "Apps install completed."
 msgstr ""
 
-#: kz-install:1007 kz-install:1011
+#: kz-install:1008 kz-install:1012
 msgid "Apps remove completed."
 msgstr ""
 
-#: kz-install:1017
+#: kz-install:1018
 msgid ""
 "The computer will now reboot to finish installing the apps and changing "
 "system settings."
@@ -1223,7 +1223,7 @@ msgstr ""
 msgid "Restore backup"
 msgstr ""
 
-#: kz-menu:81 kz-setup:470 kz-setup:761 kz-setup.desktop:10
+#: kz-menu:81 kz-setup:471 kz-setup:763 kz-setup.desktop:10
 msgid "Set up apps"
 msgstr ""
 
@@ -1435,107 +1435,107 @@ msgstr ""
 msgid "Settings file '$settings_file' not found."
 msgstr ""
 
-#: kz-setup:433 kz-setup:593
+#: kz-setup:434 kz-setup:595
 msgid ""
 "Use \"kz setup APP...\" or \"kz setup --select\" to set up the self-selected "
 "apps."
 msgstr ""
 
-#: kz-setup:435
+#: kz-setup:436
 msgid ""
 "Use \"kz setup --cat APP...\" to view the self-selected commands and "
 "information."
 msgstr ""
 
-#: kz-setup:437
+#: kz-setup:438
 msgid ""
 "Use \"kz setup --cat\" to view the automatically selected commands and "
 "information."
 msgstr ""
 
-#: kz-setup:442 kz-setup:599
+#: kz-setup:443 kz-setup:601
 msgid ""
 "Use \"kz setup --reset APP...\" or \"kz setup --select --reset\" to reset "
 "the self-selected apps."
 msgstr ""
 
-#: kz-setup:444
+#: kz-setup:445
 msgid ""
 "Use \"kz setup --cat --reset APP...\" to view the self-selected commands and "
 "information."
 msgstr ""
 
-#: kz-setup:446
+#: kz-setup:447
 msgid ""
 "Use \"kz setup --cat --reset\" to view the automatically selected commands "
 "and information."
 msgstr ""
 
-#: kz-setup:450
+#: kz-setup:451
 msgid "Use \"kz setup --browse\" to view all commands and information."
 msgstr ""
 
-#: kz-setup:471 kz-setup.desktop:11
+#: kz-setup:472 kz-setup.desktop:11
 msgid "Select apps to set up"
 msgstr ""
 
-#: kz-setup:473 kz-setup:764
+#: kz-setup:474 kz-setup:766
 msgid "Reset apps"
 msgstr ""
 
-#: kz-setup:474
+#: kz-setup:475
 msgid "Select apps to reset"
 msgstr ""
 
-#: kz-setup:595
+#: kz-setup:597
 msgid "Use \"kz setup\" to set up the automatically selected apps."
 msgstr ""
 
-#: kz-setup:601
+#: kz-setup:603
 msgid "Use \"kz setup --reset\" to reset the automatically selected apps."
 msgstr ""
 
-#: kz-setup:762
+#: kz-setup:764
 msgid "Preparing set up"
 msgstr ""
 
-#: kz-setup:765
+#: kz-setup:767
 msgid "Preparing reset"
 msgstr ""
 
-#: kz-setup:962
+#: kz-setup:964
 msgid "The set up of the following apps contains errors:"
 msgstr ""
 
-#: kz-setup:969
+#: kz-setup:971
 msgid "Try to set up the apps again."
 msgstr ""
 
-#: kz-setup:971
+#: kz-setup:973
 msgid "Try to reset the apps again."
 msgstr ""
 
-#: kz-setup:899
+#: kz-setup:901
 msgid "Apps set up completed."
 msgstr ""
 
-#: kz-setup:901
+#: kz-setup:903
 msgid "Apps reset completed."
 msgstr ""
 
-#: kz-setup:908
+#: kz-setup:910
 msgid ""
 "You will now be logged out of the computer to finish setting up the apps and "
 "changing user settings."
 msgstr ""
 
-#: kz-setup:913
+#: kz-setup:915
 msgid ""
 "Type 'logout' to log out of the computer to finish setting up the apps and "
 "changing user settings."
 msgstr ""
 
-#: kz-setup:947
+#: kz-setup:949
 msgid "Log out of the computer yourself."
 msgstr ""
 
