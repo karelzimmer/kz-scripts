@@ -102,12 +102,12 @@ if [[ ${XDG_CURRENT_DESKTOP-} ]]; then sudo flatpak uninstall --assumeyes com.us
 sudo touch /tmp/kz-install-need-reboot
 
 #|install|c|pc06 pc07|programming language
-if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes gcc gcc-doc c++; fi
-if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes gcc c++; fi
+if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get install --assume-yes gcc gcc-doc g++ make; fi
+if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf install --assumeyes gcc g++ make; fi
 
 #|remove|c|pc06 pc07|programming language
-if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes gcc gcc-doc c++; fi
-if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes gcc c++; fi
+if grep --quiet --regexp='debian' /etc/os-release; then sudo apt-get remove --assume-yes gcc gcc-doc g++ make; fi
+if grep --quiet --regexp='fedora' /etc/os-release; then sudo dnf remove --assumeyes gcc g++ make; fi
 
 #|install|cockpit|pc06|server management
 # -----------------------------------------------------------------------------
